@@ -18,13 +18,13 @@
 ***
 ## oInventory
 
-**Create**
-slots            = 27; - Počet polí (int16)  
-draw_inventory   = 0;  - Vykreslování inventáře (bool)  
-draw_equipment   = 0;  - Vykreslování equipmentu (bool)  
-draw             = 1;  - Obecná kontrola pro celkové vykreslení (bool)  
-drag_alpha       = 1;  - Opacita taženého předmětu z inventáře (0-1 --> 0 - 255)  
-drag_controll    = 0;  - Kontrola taženého předmětu (bool)  
+**Create**  
+slots            = 27; - _Počet polí (int16)_  
+draw_inventory   = 0;  - _Vykreslování inventáře (bool)_  
+draw_equipment   = 0;  - _Vykreslování equipmentu (bool)_  
+draw             = 1;  - _Obecná kontrola pro celkové vykreslení (bool)_  
+drag_alpha       = 1;  - _Opacita taženého předmětu z inventáře (0-1 --> 0 - 255)_  
+drag_controll    = 0;  - _Kontrola taženého předmětu (bool)_  
 
 close_text       = "Zavřít"; - V možnostech optionboxu text pro zavření nabídky (string)  
 drop_text        = "Zahoď"; - V možnostech optionboxu text pro odhození předmětu (string)  

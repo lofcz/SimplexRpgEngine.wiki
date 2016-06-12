@@ -19,7 +19,7 @@
 ## oInventory
 
 **Create**
-```c#
+```gml
 slots            = 27; - _Počet polí (int16)_  
 draw_inventory   = 0;  - _Vykreslování inventáře (bool)_  
 draw_equipment   = 0;  - _Vykreslování equipmentu (bool)_  

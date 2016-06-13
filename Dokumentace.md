@@ -1,1 +1,6 @@
-Vítejte v oficiální dokumentaci Platinumenginu 2
+# Vítejte v oficiální dokumentaci SimplexEnginu  
+
+
+## Sekce:  
+### Komponenty  
+### API  

@@ -1,1 +1,1 @@
-Menu
+### [Dokumentace](https://github.com/kocourmatej/DragonRise3/wiki/Dokumentace)

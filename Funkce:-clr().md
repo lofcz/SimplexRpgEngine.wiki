@@ -21,6 +21,6 @@ draw_set_alpha(alpha);
 Vykreslí na souřadnice objektu, ze kterého je kód volán text červenou barvou a poloviční průhledností, následně uvede vykreslování do základního stavu.
 ```gml
 clr(c_red, 0.5);
-draw_text(x, y, "Tento text bude vykreslen červeně);
+draw_text(x, y, "Tento text bude vykreslen červeně");
 clr();
 ```

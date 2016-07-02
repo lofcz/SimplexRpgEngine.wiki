@@ -1,6 +1,19 @@
 ![](https://s32.postimg.org/9ow1wea3p/Logo_Makr_1.png)
 
-**Vítejte v projektu Simplex engine a přidružené playground hře Dragon Rise 3.**  
-K dispozici je dokumentace enginu, ukázky kódu a použití nástrojů. 
+Vítej v referenční dokumentaci Simplex Enginu a uživatelském manuálu. Dokument je rozdělen do tří částí, které tě provedou enginem od vytvoření tvé první hry až po pokročilé použití a modifikace enginu. 
 
-![](https://s31.postimg.org/bebxwbv9n/Bezejmenn.png)
+## Představení Simplexu
+* [Úvod, schopnosti enginu, proč používat Simplex.](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* Tvoje první hra poháněná Simplexem. 
+* Představení jednotlivých komponent.
+
+## Pokročilé využití
+* Modifikace komponent jádra.
+* Vytvoření vlastní komponenty.
+* Práce s externími nástroji enginu.
+
+## Referenční dokumentace
+* Komponenty.
+* Funkce. 
+* API.
+* Externality.

@@ -1,1 +1,1 @@
-![](https://s32.postimg.org/g86uwvj85/Logo_Makr_4.png)
+![](https://s32.postimg.org/gdepd1mdx/Logo_Makr_5.png)

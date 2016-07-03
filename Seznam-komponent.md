@@ -1,5 +1,7 @@
 ![](https://s31.postimg.org/wg61lvdob/Logo_Makr_13.png)
 
+### Dokončené
+
 * Inventář
 * Truhly
 * Předměty
@@ -21,4 +23,8 @@
 * Počasí
 * Talenty / kouzla
 * Ovlivnění
+
+### Ve vývoji
+
+### Plánované
 

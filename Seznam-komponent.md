@@ -1,6 +1,6 @@
 ![](https://s31.postimg.org/wg61lvdob/Logo_Makr_13.png)
 
-### Dokončené
+### K produkčnímu použití
 
 * [Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99)
 * Truhly

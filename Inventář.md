@@ -1,3 +1,5 @@
+![](https://s31.postimg.org/557vbkc8b/Logo_Makr_14.png)
+
 ## Objekty
 * oInventory
 

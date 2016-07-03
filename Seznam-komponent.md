@@ -2,7 +2,7 @@
 
 ### Dokončené
 
-* Inventář
+* [Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99)
 * Truhly
 * Předměty
 * Výstroj

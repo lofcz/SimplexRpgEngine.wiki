@@ -5,7 +5,7 @@ Vítej v referenční dokumentaci Simplex Enginu a uživatelském manuálu. Doku
 ## Představení Simplexu
 * [Úvod, schopnosti enginu, proč používat Simplex.](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
 * [Tvoje první hra poháněná Simplexem. ](https://github.com/lofcz/SimplexRpgEngine/wiki/Prvn%C3%AD-hra-v-Simplexu)
-* Představení jednotlivých komponent.
+* [Seznam komponent.](https://github.com/lofcz/SimplexRpgEngine/wiki/Seznam-komponent)
 
 ## Pokročilé využití
 * Modifikace komponent jádra.

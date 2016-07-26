@@ -23,8 +23,18 @@
 * Počasí
 * Talenty / kouzla
 * Ovlivnění
+* Rozbitelné předměty
+* Háčkování zámků
+* Stezka
+* Kombinování a výroba předmětů
+* Portály
+* Změna kamery
 
 ### Ve vývoji
 
+* Obchod
+
 ### Plánované
 
+*Status
+*Výběr kouzel

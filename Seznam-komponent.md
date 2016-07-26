@@ -36,5 +36,5 @@
 
 ### Plánované
 
-*Status
-*Výběr kouzel
+* Status
+* Výběr kouzel

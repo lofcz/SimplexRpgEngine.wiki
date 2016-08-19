@@ -1,6 +1,6 @@
 # Matěj "lof" Štágl
 
-![](https://s3.postimg.org/m9zo4f8df/image.jpg)
+<img src="https://s3.postimg.org/m9zo4f8df/image.jpg" width="128" height="128"></img>
 
 CEO, programátor. 
 

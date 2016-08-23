@@ -29,6 +29,12 @@
 * Kombinování a výroba předmětů
 * Portály
 * Změna kamery
+* Status
+* Časovače
+* Ocenění
+* View shake
+* Výstavba v reálném čase
+
 
 ### Ve vývoji
 
@@ -36,5 +42,4 @@
 
 ### Plánované
 
-* Status
 * Výběr kouzel

@@ -8,7 +8,13 @@ CEO, programátor.
 
 Junior programátor, tester a updater.
 
+### Otto Halmén
+<img src="https://s13.postimg.org/g85m9adfr/photo.jpg" width="128" height="128"></img>
+
+Music composer.
+
 ### Tomáš "kvejk" Schmied
 <img src="https://s3.postimg.org/7b830tp43/image.jpg" width="128" height="128"></img>
 
 Zvukař.
+

@@ -34,12 +34,13 @@
 * Ocenění
 * View shake
 * Výstavba v reálném čase
-
+* Obchod
 
 ### Ve vývoji
 
-* Obchod
+* BFS Pathfinding
+* Výběr kouzel
 
 ### Plánované
 
-* Výběr kouzel
+

@@ -37,7 +37,11 @@
 * Obchod
 * Nápovědy
 * Výběr kouzel
-* Upgradování kouzel
+* Upgradování a výběr kouzel
+* Vylepšování předmětů
+* Zušlechťování materiálů
+* Craftění předmětů
+* Těžba přírodních materiálů - Dřevo, kamenní, železo, zlato
 
 ### Ve vývoji
 

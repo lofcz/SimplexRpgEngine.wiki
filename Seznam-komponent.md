@@ -38,10 +38,12 @@
 * Nápovědy
 * Výběr kouzel
 * Upgradování a výběr kouzel
-* Vylepšování předmětů
-* Zušlechťování materiálů
-* Craftění předmětů
+* Výroba, zlepšování předmětů a materiálů
 * Persistentní model objektů
+* Ukládání a načítání
+* Pop-up
+* Oblastní události
+* Vrhatelné předměty
 
 ### Ve vývoji
 

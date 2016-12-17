@@ -44,6 +44,9 @@
 * Pop-up
 * Oblastní události
 * Vrhatelné předměty
+* Ukládání a načítání
+* Záblesk obrazovky
+* Notifikace
 
 ### Ve vývoji
 

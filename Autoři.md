@@ -1,14 +1,20 @@
 ### Matěj "lof" Štágl
 <img src="https://s3.postimg.org/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 
-CEO, programátor. 
+CEO, programmer. 
 
 ### Vašek "Václav" Valenta
 <img src="https://s3.postimg.org/cfi2s5oub/image.jpg" width="128" height="128"></img>
 
-Programátor, map creator, tester a updater.
+Programmer, map creator, tester & updater.
 
 ### Otto Halmén
 <img src="https://s13.postimg.org/g85m9adfr/photo.jpg" width="128" height="128"></img>
 
 Music composer.
+
+### Filip Ajksner
+<img src="https://s28.postimg.org/x9dd0tpzx/image.jpg" width="128" height="128"></img>
+
+Graphic designer.
+

@@ -1,1 +1,1 @@
-[Vývojový tým](https://github.com/lofcz/SimplexRpgEngine/wiki/Auto%C5%99i)
+[Development team](https://github.com/lofcz/SimplexRpgEngine/wiki/Development-team)

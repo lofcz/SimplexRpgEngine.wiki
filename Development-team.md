@@ -16,5 +16,7 @@ Music composer.
 ### Filip Ajksner
 <img src="https://s28.postimg.org/x9dd0tpzx/image.jpg" width="128" height="128"></img>
 
-Graphic designer.
-
+Graphic designer.  
+  
+**Other notable names:**  
+- Mounir Tohami - _Animated some items for the sprint animation, thanks pal!_ 

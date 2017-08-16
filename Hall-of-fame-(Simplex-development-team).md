@@ -20,4 +20,5 @@ Graphic designer.
   
 **Other notable names:**  
 - Mounir Tohami - _Animated some items for the sprint animation, thanks pal!_ 
+- Tomáš Schmiedt - _Helped to translate readme and some stuff to English, back in times programmed few lines on simplex1._ 
 - Natalie Radičová - _Drawn fanart logo and made us laugh._ 

@@ -1,12 +1,12 @@
 ### Matěj "lof" Štágl
 <img src="https://s3.postimg.org/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 
-CEO, programmer. 
+CEO, programmer, mastermind behind the project. 
 
 ### Vašek "Václav" Valenta
 <img src="https://s3.postimg.org/cfi2s5oub/image.jpg" width="128" height="128"></img>
 
-Programmer, map creator, tester & updater.
+Community manager, also did some programming stuff in Simplex1.
 
 ### Otto Halmén
 <img src="https://s13.postimg.org/g85m9adfr/photo.jpg" width="128" height="128"></img>

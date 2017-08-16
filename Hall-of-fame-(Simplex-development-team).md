@@ -20,3 +20,4 @@ Graphic designer.
   
 **Other notable names:**  
 - Mounir Tohami - _Animated some items for the sprint animation, thanks pal!_ 
+- Natalie Radičová - Drawn fanart logo and made us laugh. 

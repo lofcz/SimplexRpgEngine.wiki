@@ -1,0 +1,10 @@
+# Best Simplex community art submissions
+
+![](https://s2.postimg.org/hw96ro3nt/image.png)  
+_Idea for enemy by Mounir Tohami_  
+  
+<img width="256px" height="300px" src="https://s2.postimg.org/3r3dpuumh/20731343_1877848679099054_910755264_n.jpg"></img>  
+_Idea for Simplex mascot character by Natalie Radičová_  
+  
+![](https://s2.postimg.org/oci5hrc7d/ert.png)  
+_Character creation pad by Filip Ajskner_

@@ -1,6 +1,6 @@
 # Best Simplex community art submissions
 
-![](https://s2.postimg.org/hw96ro3nt/image.png)  
+![](https://s28.postimg.org/9mln4hfp9/image.png)  
 _Idea for enemy by Mounir Tohami_  
   
 <img width="256px" height="300px" src="https://s2.postimg.org/3r3dpuumh/20731343_1877848679099054_910755264_n.jpg"></img>  

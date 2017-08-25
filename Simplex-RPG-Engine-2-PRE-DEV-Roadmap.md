@@ -1,17 +1,23 @@
 # Roadmap
 
 _Note:  
-Due to fact Simplex2 is being rewritten from the scratch we don't have to keep old standards of Simplex1 in mind while creating Simplex2. Therefore we changed everything including archetypal signs and ideas of old Simplex. Below is list of Simplex1 components and their current merge / rework state. Even many of them are gone we are keeping and extending their functionality in some other way. Also, pre-dev version is meant only to be a starting point for Simplex2 so huge changes may happen until 2.0 RC1. Do not use this version for starting serious projects.  
+Due to Simplex2 being rewritten entirely from scratch, it is no longer neccessary to keep Simplex1 
+standards in mind. Therefore, everything has been changed, including archetypal sings and out-of-date
+techniques. Below is a list of old components and their current rewrite state. Although some have been
+removed, their functionality is still being kept and/or extended is one way or another. Please note,
+that the pre-dev version is only meant to be a starting point for the stable release of Simplex2
+and thus, huge changes will most likely be made until 2.0 RC1 is released. Using this version for serious
+projects in therefore unadvised.  
  -Matěj "lof" Štágl_
 
 - ✔️ ******************Inventory******************    
-Ported all existing functionality, added weight, lerp atribute.
+Ported all existing functionality, added weight and lerp atributes.
 - ❌ ******************Chests******************  
 Replaced with component named Containers, utilizing IContainer interface.
 - 🚧 ******************Items******************   
-Currently porting API, don't expect heavy changes here, focusing on improving intelligibility. Also, item options DB moved here.
+Currently being ported, no heavy changes should be expected here - focusing more on improving intelligibility. The item options DB has been moved here.
 - ✔️ ******************Equipment******************  
-Done porting, simplified to equip / unequip functions. Inventory is now true owner of equipment and renders it as a subform.
+Done porting, simplified equip and unequip functions. Equipment now falls under the Inventory, being rendered as a subform.
 - ******************Speech******************   
 In queue, I have major changes of this in mind. 
 - ******************Action log******************   

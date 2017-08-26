@@ -16,9 +16,10 @@ Music composer.
 ### Filip Ajksner
 <img src="https://s28.postimg.org/x9dd0tpzx/image.jpg" width="128" height="128"></img>
 
-Graphic designer.  
+Lead graphic designer.  
   
 **Other notable names:**  
-- Mounir Tohami - _Animated some items for the sprint animation, thanks pal!_ 
+- Mounir Tohami - _Animated some items, author of the Charge beast, thanks pal!_ 
+- Letholdus Writingham - _Created stone dagger item and animated it._ 
 - Tomáš Schmiedt - _Helped to translate readme and some stuff to English, back in times programmed few lines on simplex1._ 
 - Natalie Radičová - _Drawn fanart logo and made us laugh._ 

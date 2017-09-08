@@ -32,8 +32,8 @@ Logic is working so far, API is still unimported.
 Merged into Cutscenes component.
 - ******************Bestiary******************  
 In queue.
-- ******************Status menu******************  
-In queue.
+- 🚧 ******************Status menu******************  
+WIP. Status menu is now general container that handles collection, quests, talents, perks, reputation, spells and optionally any other similiar forms. Menu now comes in min / max states and **is no longer ontop form**. This change has been made due to need of d&d interaction with other HUD elements.
 - ******************Minimap******************  
 In queue.
 - ******************Day&Night cycle******************  
@@ -90,8 +90,6 @@ In queue.
 Merged into World Matrix component.
 - ❌  ******************Notifications******************  
 Merged into WinApi component.
-
-
 
 
 

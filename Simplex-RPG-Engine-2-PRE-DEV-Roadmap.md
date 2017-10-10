@@ -91,5 +91,10 @@ Merged into World Matrix component.
 - ❌  ******************Notifications******************  
 Merged into WinApi component.
 
+_New components:  
+Introducing several new components which are either replacing obsolete ones or providing brand new functionality._
+
+
+
 
 

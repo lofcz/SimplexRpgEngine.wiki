@@ -1,3 +1,5 @@
+_Note: All author rights are held by Matěj Štágl. Contributors listed below agreed to pass up their rights in favour of Engine._
+
 ### Matěj "lof" Štágl
 <img src="https://s3.postimg.org/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 
@@ -22,4 +24,5 @@ Lead graphic designer.
 - Mounir Tohami - _Animated some items, author of the Charge beast, thanks pal!_ 
 - Letholdus Writingham - _Created stone dagger item and animated it._ 
 - Tomáš Schmiedt - _Helped to translate readme and some stuff to English, back in times programmed few lines on simplex1._ 
-- Natalie Radičová - _Drawn fanart logo and made us laugh._ 
+- Natalie Radičová - _Author of unofficial logo version._
+- Michaela Grulyová - _Author of our mascot._

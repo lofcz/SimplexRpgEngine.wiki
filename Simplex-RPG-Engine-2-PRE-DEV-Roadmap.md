@@ -96,6 +96,33 @@ Merged into Splash component as "Note" subcomponent, porting done.
 _New components:  
 Introducing several new components which are either replacing obsolete ones or providing brand new functionality._
 
+- World
+Dock for all globally scoped room functions. 
+
+- Splash 
+Provides ISplash interface for any pop-up components. 
+Currently contains Message and Note subcomponents. 
+
+- World Matrix 
+Locally scoped room functions handler. Weather, overlay shaders have been moved here. 
+
+- WinApi 
+Windows exclusive component filled with tools from SimplexC folder. Goods like video player, hw diagnostics, 
+screen capture, desktop modifier can be accessed from here. 
+
+- Entity 
+Base for any game object provides function to initialize, update, render and clean an instance. Enables whole 
+project modification on fly. 
+
+_Libraries:
+Among with Components and Functions, Simplex2 introduces new resource type called "library" 
+libraries serve as cross component / object services unifying standard calls. Their more 
+or less equivalent in Simplex1 were APIs._
+
+
+
+
+
 
 
 

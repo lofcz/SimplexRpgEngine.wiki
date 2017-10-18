@@ -26,3 +26,4 @@ Lead graphic designer.
 - Tomáš Schmiedt - _Helped to translate readme and some stuff to English, back in times programmed few lines on simplex1._ 
 - Natalie Radičová - _Author of unofficial logo version._
 - Michaela Grulyová - _Author of our mascot._
+- Stanislav Kinzl - _Author of platformer demo graphics._

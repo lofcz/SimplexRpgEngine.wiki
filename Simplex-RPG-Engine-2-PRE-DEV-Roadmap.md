@@ -32,8 +32,8 @@ Logic is working so far, API is still unimported.
 Merged into Cutscenes component.
 - ******************Bestiary******************  
 In queue.
-- 🚧 ******************Status menu******************  
-WIP. Status menu is now general container that handles collection, quests, talents, perks, reputation, spells and optionally any other similiar forms. Menu now comes in min / max states and **is no longer ontop form**. This change has been made due to need of d&d interaction with other HUD elements. Shield has been removed due to sanity reasons. This mechanic has always been kinda shady. On the other hand there are 10 attributes instead of 8.
+- ✔️  ******************Status menu******************  
+Done. Status menu is now general container that handles collection, quests, talents, perks, reputation, spells and optionally any other similiar forms. Menu now comes in min / max states and **is no longer ontop form**. This change has been made due to need of d&d interaction with other HUD elements. Shield has been removed due to sanity reasons. This mechanic has always been kinda shady. On the other hand there are 10 attributes instead of 8.
 - ******************Minimap******************  
 In queue.
 - ******************Day&Night cycle******************  

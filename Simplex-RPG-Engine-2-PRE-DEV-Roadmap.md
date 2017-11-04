@@ -24,8 +24,8 @@ In queue, I have major changes of this in mind.
 In queue. Not much gonna change I guess. Will improve rendering with edges-blurred surface.
 - ✔️ ******************Gore******************  
 Ported, improved, simplified. Processing blood is now done via pseudoinstances, meaning only one real instance is needed to render whole effect. 
--  ******************Collisions******************  
-In queue, I'm trying to automatize things here as much as possible.
+- ✔️  ******************Collisions******************  
+Done. Using of collision masks is now much more unlike and it's no longer core feature to generate tiles behaviour. For that STAG language and *.prefab files have been introduced.
 - 🚧 ******************Combat******************  
 Logic is working so far, API is still unimported.
 - ❌ ******************Map intro******************  

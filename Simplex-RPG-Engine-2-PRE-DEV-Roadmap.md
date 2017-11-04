@@ -14,8 +14,8 @@ projects in therefore unadvised.
 Ported all existing functionality, added weight and lerp atributes.
 - ❌ ******************Chests******************  
 Replaced with component named Containers, utilizing IContainer interface.
-- 🚧 ******************Items******************   
-Currently being ported, no heavy changes should be expected here - focusing more on improving intelligibility. The item options DB has been moved here.
+- ✔️  ******************Items******************   
+The item options DB has been moved here. Improved a lot on visual side. Logic is quite similiar to previous version.
 - ✔️ ******************Equipment******************  
 Done porting, simplified equip and unequip functions. Equipment now falls under the Inventory, being rendered as a subform.
 - ******************Speech******************   

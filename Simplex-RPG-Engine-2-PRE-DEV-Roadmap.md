@@ -75,7 +75,7 @@ In queue.
 - ❌ ******************Tooltips******************  
 Merged into draw library.
 - ❌ ******************Spells selection******************  
-Obsolete since Simplex1 RC4
+Obsolete since Simplex1 RC4. Now spell selection is direct part of StatusMenu, newly supporting intelligent binding.
 - ❌  ******************Persistent object model******************  
 Merged into core Entity model.
 - ******************Save&load******************

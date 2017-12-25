@@ -114,6 +114,10 @@ screen capture, desktop modifier can be accessed from here.
 Base for any game object provides function to initialize, update, render and clean an instance. Enables whole 
 project modification on fly. 
 
+- **Traits**  
+Affect hero with irreversible effects! Part of StatusMenu now.
+
+
 _Libraries:  
 Among with Components and Functions, Simplex2 introduces new resource type called "library" 
 libraries serve as cross component / object services unifying standard calls. Their more 

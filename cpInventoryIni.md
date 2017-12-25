@@ -14,7 +14,7 @@ cpInventoryIni();
 
 ## Příklad: 
 ```gml
-// oInventory, create:
+// oInventory, create;
 
 cpInventoryIni();
 ``` 

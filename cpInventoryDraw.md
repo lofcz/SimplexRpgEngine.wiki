@@ -14,7 +14,7 @@ cpInventoryDraw();
 
 ## Příklad: 
 ```gml
-// oInventory, draw:
+// oInventory, draw;
 
 cpInventoryDraw();
 ``` 

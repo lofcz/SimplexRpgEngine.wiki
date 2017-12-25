@@ -9,7 +9,7 @@ cpInventoryDropSlot(slot);
 
 Argument | Typ |Popis
 --- | --- | --- 
-arg0 | var | Proměnná slotu
+slot| int | Index slotu
 
 ## Návrat: 
 ```text

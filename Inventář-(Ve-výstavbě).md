@@ -1,9 +1,8 @@
-# Inventář
 Komponenta utilizující rozhraní _iContainer_, drží a umožňuje interakce s předměty hráče. 
 
 ## Vývojářské:
 * [cpInventoryIni](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryIni)
-* [cpInventoryDraw](UrlOdkazuNaDokumentaciFunkce2)
+* [cpInventoryDraw](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryDraw)
 * [cpInventoryAdd](UrlOdkazuNaDokumentaciFunkce3)
 * [cpInventoryDropSlot](UrlOdkazuNaDokumentaciFunkce4)
 

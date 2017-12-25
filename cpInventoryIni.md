@@ -24,4 +24,4 @@ Skript vepisujeme do eventu Create.
 
 
 ***
-[odkaz na kapitolu](urlComesHere)
+[Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99-(Ve-v%C3%BDstavb%C4%9B))

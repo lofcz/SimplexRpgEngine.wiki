@@ -28,4 +28,4 @@ Lead graphic designer.
 - Michaela Grulyová - _Author of our mascot._
 - Stanislav Kinzl - _Author of platformer demo graphics._
 - Lorc - _Author of our talents graphics db, 700+ icons should satisfy anyone, we thank you!_
-- Radek Wojnar - _Vřelé díky za pomoc s dokumentací, dobrá práce._
+- Radek Wojnar - _Helped a lot with writing the manual. Blame him for the mistakes!_

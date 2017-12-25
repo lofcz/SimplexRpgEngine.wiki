@@ -29,4 +29,4 @@ Pokud bude objekt zničen, přidá do inventáře _item_ Health Potion 5x.
 
 
 ***
-[odkaz na kapitolu](urlComesHere)
+[odkaz na kapitolu](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99-(Ve-v%C3%BDstavb%C4%9B))

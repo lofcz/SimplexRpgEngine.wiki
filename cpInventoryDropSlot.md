@@ -1,5 +1,5 @@
 ## Popis:  
-Skript vyhodí předmět z inventáře na zem a vyčistí slot.
+Skript vyhodí předmět z inventáře (ve směru direkce hráče) na zem a vyčistí slot.
 
 ## Syntax:
 ```gml

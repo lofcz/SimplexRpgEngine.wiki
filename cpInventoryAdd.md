@@ -1,5 +1,5 @@
 ## Popis:  
-Skript přidá do inventáře objekt, který je definován jako _item_ 
+Skript přidá do inventáře předmět (item). Parametr number má výchozí hodnotu 1 a může být využit k specifikaci počtu přidaných předmětů. 
 
 ## Syntax:
 ```gml
@@ -15,17 +15,17 @@ number| int| Počet předmětů, které mají být přidány do inventáře.
 
 ## Návrat: 
 ```text
-1: Úspěšně přidán předmět
-0: Přidání předmětu selhalo
+1: Předmět vložen do inventáře
+0: V inventáři není volné místo
 ``` 
 
 ## Příklad: 
 ```gml
-// oBarell, Instance Destroy;
+// oEnemy, Instance Destroy:
 
-cpInventoryAdd(oHealthPotion,5);
+cpInventoryAdd(oHealthPotion, 5);
 ``` 
-Pokud bude objekt zničen, přidá do inventáře _item_ Health Potion 5x.
+Při zničení nepřítele se hráči přidá do inventáře 5x elixír zdraví.
 
 
 ***

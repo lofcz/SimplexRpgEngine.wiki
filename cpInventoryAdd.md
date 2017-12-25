@@ -21,7 +21,7 @@ arg1 | int| Počet předmětů, které mají být přidány do inventáře.
 
 ## Příklad: 
 ```gml
-// oChest, Instance Destroy;
+// oBarell, Instance Destroy;
 
 cpInventoryAdd(oHealthPotion,5);
 ``` 

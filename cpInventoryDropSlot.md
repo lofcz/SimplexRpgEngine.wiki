@@ -19,14 +19,13 @@ slot| int | Index slotu
 
 ## Příklad: 
 ```gml
-// oCleanInventoryIco, Left Pressed
 
-for (var i = 0; i < v_slots; i++) // Vyčistí veškeré sloty v inventáři
+// Vyčistí veškeré sloty v inventáři
+for (var i = 0; i < oInventory.v_slots; i++) 
 {
   cpInventoryDropSlot(i);
 }
 ```
-Funkce, která za daných podmínek vyhazuje předmět ze slotu _v_menuItem_ a nasledně vyčistí slot
 
 ***
 [Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99-(Ve-v%C3%BDstavb%C4%9B))

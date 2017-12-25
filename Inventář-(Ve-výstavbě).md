@@ -3,7 +3,7 @@ Komponenta utilizující rozhraní _iContainer_, drží a umožňuje interakce s
 ## Vývojářské:
 * [cpInventoryIni](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryIni)
 * [cpInventoryDraw](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryDraw)
-* [cpInventoryAdd](UrlOdkazuNaDokumentaciFunkce3)
+* [cpInventoryAdd](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryAdd)
 * [cpInventoryDropSlot](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryDropSlot)
 
 ## Interní:

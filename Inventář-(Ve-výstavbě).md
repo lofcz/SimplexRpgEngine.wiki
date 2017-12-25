@@ -65,7 +65,8 @@ Pro zkoušku si u oInventory nastavíme event Key Press 0 a do něj napíšeme f
 Díky tomuto, když stisknete klávesu 0 tak Vám to do inventáře automaticky přidá 6x meč.
 
 `/// @desc Přidání mečů (zkouška)`
-`cpInventoryAdd(oItem1,6); // název objektu předmětu a počet.`
+
+`cpInventoryAdd(oItem1,6); //název objektu předmětu a počet.`
 
 Samozřejmě skript můžete propojit s různými funkcemi například `irandom` nebo `choose(x1,x2,x3);`
 

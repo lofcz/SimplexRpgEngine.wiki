@@ -3,15 +3,15 @@ Skript přidá do inventáře objekt, který je definován jako _item_
 
 ## Syntax:
 ```gml
-cpInventoryAdd(arg0, arg1);
+cpInventoryAdd(item, number);
 ```
 
 ## Argumenty:  
 
 Argument | Typ |Popis
 --- | --- | --- 
-arg0 | object | Objekt předmětu.
-arg1 | int| Počet předmětů, které mají být přidány do inventáře.
+item | object | Objekt předmětu.
+number| int| Počet předmětů, které mají být přidány do inventáře.
 
 ## Návrat: 
 ```text

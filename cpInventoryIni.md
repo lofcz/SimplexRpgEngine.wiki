@@ -1,27 +1,23 @@
-# cpInventoryIni 
-
 ## Popis:  
-Skript inicializace veškerých proměnných souvisejících s inventářem.  
+Skript inicializuje inventář, crafting a equipment. Obsahuje definice výčtů _e_items_, _e_inventoryProperties_ a _e_inventoryAtributes_. V nich lze upravovat stávající předměty, vnější statistiky (properties) a interní vlastnosti předmětů pro kumunikaci v IContainer interfacu (atributes). Skript umožňuje nastavit počet předmětů na stránku, celkový počet slotů inventáře, velikosti slotů, rendrovací pozici a další standardní atributy z iUI komponenty.
 
 ## Syntax:
 ```gml
 cpInventoryIni();
 ```
 
+## Návrat: 
+```text
+1: Úspěšně inicializováno
+0: Inicializace selhala
+``` 
+
 ## Příklad: 
 ```gml
-/// @desc Inicializace inventáře
-
-entityIni();
+// oInventory, create:
 
 cpInventoryIni();
-
-v_staticDepth = true;
-depth = -10000;
 ``` 
-Využívá se pro inicializaci proměnných inventáře. 
-Skript vepisujeme do eventu Create.
-
 
 ***
 [Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99-(Ve-v%C3%BDstavb%C4%9B))

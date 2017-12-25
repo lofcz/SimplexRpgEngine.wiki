@@ -2,7 +2,7 @@
 Komponenta utilizující rozhraní _iContainer_, drží a umožňuje interakce s předměty hráče. 
 
 ## Vývojářské:
-* [cpInventoryIni](UrlOdkazuNaDokumentaciFunkce1)
+* [cpInventoryIni](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryIni)
 * [cpInventoryDraw](UrlOdkazuNaDokumentaciFunkce2)
 * [cpInventoryAdd](UrlOdkazuNaDokumentaciFunkce3)
 * [cpInventoryDropSlot](UrlOdkazuNaDokumentaciFunkce4)

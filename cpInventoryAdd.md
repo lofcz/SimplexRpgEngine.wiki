@@ -1,5 +1,5 @@
 ## Popis:  
-Skript vyvolá akci při, které přidá do inventáře 
+Skript implementuje do inventáře  
 
 ## Syntax:
 ```gml

@@ -48,8 +48,8 @@ In queue.
 In queue.
 - ******************Weather******************  
 In queue.
-- 🚧 ******************Talents******************  
-WIP.
+- ✔️ ******************Talents******************  
+Done, simplified a lot. Now initialized with a single line of code! Awesome!
 - ******************Affections******************  
 In queue.
 - ❌ ******************Breakable containers******************  

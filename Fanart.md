@@ -10,4 +10,4 @@ _Idea for Simplex mascot character by Natalie Radičová_
 _Character creation pad by Filip Ajskner_
 
 ![](https://s14.postimg.org/dwyrrha69/scarlet.jpg)  
-_Our final mascot - Scarlet the Dragon_
+_Our final mascot - Scarlet the Dragon by Michaela Grulyová_

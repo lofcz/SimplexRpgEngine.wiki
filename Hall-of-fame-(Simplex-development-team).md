@@ -27,3 +27,4 @@ Lead graphic designer.
 - Natalie Radičová - _Author of unofficial logo version._
 - Michaela Grulyová - _Author of our mascot._
 - Stanislav Kinzl - _Author of platformer demo graphics._
+- Lorc - _Author of our talents graphics db, 700+ icons should satisfy anyone, we thank you!_

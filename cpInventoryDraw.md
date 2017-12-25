@@ -1,5 +1,5 @@
 ## Popis:  
-Skript renderuje inventář, crafting a equipment. Vyžaduje inicializaci pomocí _cpInventoryIni_ renderuje grafické zobrazení inventáře, craftingu a equipmentu.
+Skript renderuje inventář, crafting a equipment. Vyžaduje inicializaci pomocí _cpInventoryIni_ 
 
 ## Syntax:
 ```gml

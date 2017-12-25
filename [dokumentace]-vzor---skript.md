@@ -1,5 +1,3 @@
-# Název skriptu  
-
 ## Popis:  
 Sample text  
 

@@ -1,14 +1,10 @@
 # Inventář
-V této části se dozvíte k čemu slouží veškeré skripty spojené s inventářem. Tyto skripty zajišťují plnohodnotný funkční chod inventáře, kupříkladu jeho chod, přidání předmětu do inventáře a jiné funkce spojené s tímto systémem.
+Komponenta utilizující rozhraní _iContainer_, drží a umožňuje interakce s předměty hráče. 
 
-***
+## Vývojářské
+- [cpInventoryIni](urlOdkazu)
 
-## Objekty
-- `oInventory`
-_Z velké části práce se skripty pro inventář se vážou na objekt s názvem `oInventory`._
-
-## Skripty
-- `cpInventoryIni`
+--> Upravit, dodržovat syntax z [templatu](https://github.com/lofcz/SimplexRpgEngine/wiki/%5Bdokumentace%5D-vzor---kapitola):
 - `cpInventoryDraw`
 - `cpInventoryAdd`
 - `cpInventoryHelplsStringAtr`
@@ -22,6 +18,19 @@ _Z velké části práce se skripty pro inventář se vážou na objekt s názve
 - `cpInventoryDropSlot`
 - `cpInventoryHelperSwitch`
 - `cpInventoryHelperDrawItem`
+
+## Interní
+--> Helper skripty přijdou sem
+
+
+--> Každý skript má vlastní stránku. Dodržovat syntax z templatu! 
+--> https://github.com/lofcz/SimplexRpgEngine/wiki/%5Bdokumentace%5D-vzor---skript
+
+--> Odsud dál tady smazat, přesunout do jednotlivých stránek
+--> Není potřeba okecávat, ale poskytovat důležité informace, např: 
+cpInventoryIni: seznam enumů + maker, které definuje, stačí! Není potřeba vysvětlovat, že ini znamená inicializace.
+
+--> K cpInventoryAdd - o něco lepší podání, není potřeba tak user-dementně, nepoužívat 3 tečky, neříkat, že je něco díky skriptu snadné, pouze popsat funkcionalitu. Irandom / choose se dá uvést v examplu, ale ne samostatně -> zbytečné, nepůsobí to dobře. 
 
 ## Popis jednotlivých skriptů
 Každý skript má své využití, a nyní Vám bude vysvětleno, který co dělá.
@@ -65,8 +74,7 @@ Pro zkoušku si u oInventory nastavíme event Key Press 0 a do něj napíšeme f
 Díky tomuto, když stisknete klávesu 0 tak Vám to do inventáře automaticky přidá 6x meč.
 
 `/// @desc Přidání mečů (zkouška)`
-
-`cpInventoryAdd(oItem1,6); //název objektu předmětu a počet.`
+`cpInventoryAdd(oItem1,6); // název objektu předmětu a počet.`
 
 Samozřejmě skript můžete propojit s různými funkcemi například `irandom` nebo `choose(x1,x2,x3);`
 

@@ -19,13 +19,12 @@ slot| int | Index slotu
 
 ## Příklad: 
 ```gml
-// cpInventoryDraw();
+// oCleanInventoryIco, Left Pressed
 
-if (i == tmp_optionsCount + 1)
-  {
-     cpInventoryDropSlot(v_menuItem);
-     v_menuItem = -1;
-  }
+for (var i = 0; i < v_slots; i++) // Vyčistí veškeré sloty v inventáři
+{
+  cpInventoryDropSlot(i);
+}
 ```
 Funkce, která za daných podmínek vyhazuje předmět ze slotu _v_menuItem_ a nasledně vyčistí slot
 

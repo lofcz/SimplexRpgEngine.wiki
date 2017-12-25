@@ -1,31 +1,31 @@
 ## Popis:  
-Skript implementuje do inventáře  
+Skript přidá do inventáře objekt, který je definován jako _item_ 
 
 ## Syntax:
 ```gml
-scrAwpSucks(arg0, arg1);
+cpInventoryAdd(arg0, arg1);
 ```
 
 ## Argumenty:  
 
 Argument | Typ |Popis
 --- | --- | --- 
-arg0 | int | SSG sucks
-arg1 | string | AWP ftw
+arg0 | object | Objekt předmětu.
+arg1 | int| Počet předmětů, které mají být přidány do inventáře.
 
 ## Návrat: 
 ```text
-Real (-1 if u suck)
+1: Úspěšně přidán předmět
+0: Přidání předmětu selhalo
 ``` 
 
 ## Příklad: 
 ```gml
-if (uBad)
-{
-    uDie(); // Tabulátory
-}
+// oChest, Instance Destroy;
+
+cpInventoryAdd(oHealthPotion,5);
 ``` 
-Popis příkladu, vysvětlení jak funguje slovy.
+Pokud bude objekt zničen, přidá do inventáře _item_ Health Potion 5x.
 
 
 ***

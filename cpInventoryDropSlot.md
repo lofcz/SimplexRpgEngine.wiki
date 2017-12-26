@@ -13,8 +13,8 @@ slot| int | Index slotu
 
 ## Návrat: 
 ```text
-1: Předmět z inventáře vyhozen a slot vyčištěn
-0: Předmět nelze vyhodit a slot nelze vyčistit
+1: Úspěšně provedeno
+0: Skript selhal
 ``` 
 
 ## Příklad: 

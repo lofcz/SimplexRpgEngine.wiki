@@ -10,7 +10,7 @@ cpInventoryHelpIsStringAtr(index);
 
 Argument | Typ |Popis
 --- | --- | --- 
-index | int | Označení indexu 
+index | int | Hodnota z e_inventoryAtributes
 
 ## Návrat: 
 ```

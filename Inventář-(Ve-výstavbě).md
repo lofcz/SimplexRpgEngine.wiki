@@ -8,7 +8,7 @@ Komponenta utilizující rozhraní _iContainer_, drží a umožňuje interakce s
 
 ## Interní:
 * [cpInventoryHelpIsStringAtr](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryHelpStringAtr)
-* [cpInventoryHelpPick](UrlOdkazuNaDokumentaciFunkce2)
+* [cpInventoryHelpPick](https://github.com/lofcz/SimplexRpgEngine/wiki/cpInventoryHelpPick)
 * [cpInventoryHelperBakedAtr](UrlOdkazuNaDokumentaciFunkce3)
 * [cpInventoryHelperClearSlot](UrlOdkazuNaDokumentaciFunkce4)
 * [cpInventoryHelperDrawInfobox](UrlOdkazuNaDokumentaciFunkce5)

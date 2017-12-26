@@ -40,8 +40,8 @@ In queue.
 In queue.
 - ❌ ******************Basic transformations******************  
 Merged into Entity component.
-- ******************Quests******************  
-In queue.
+- 🚧 ******************Quests******************  
+Rendering done, newly added fractions, 5 columns layout. API still unimported.
 - ******************Cutscenes******************  
 In queue.
 - ******************Pause menu******************  
@@ -114,8 +114,8 @@ screen capture, desktop modifier can be accessed from here.
 Base for any game object provides function to initialize, update, render and clean an instance. Enables whole 
 project modification on fly. 
 
-- **Traits**  
-Affect hero with irreversible effects! Part of StatusMenu now.
+- 🚧 **Traits**  
+Affect hero with irreversible effects! Part of StatusMenu now. API needs to be written.
 
 
 _Libraries:  

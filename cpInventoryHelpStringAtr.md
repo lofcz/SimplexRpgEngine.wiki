@@ -33,4 +33,4 @@ Pokud je počet slotů menší a nebo roven 75 a _i_ je _string_ tak bude přid�
 
 
 ***
-[odkaz na kapitolu](urlComesHere)
+[Inventář](https://github.com/lofcz/SimplexRpgEngine/wiki/Invent%C3%A1%C5%99-(Ve-v%C3%BDstavb%C4%9B))

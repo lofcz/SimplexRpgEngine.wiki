@@ -1,5 +1,8 @@
 # Best Simplex community art submissions
 
+![](https://s18.postimg.org/44ke1tlq1/logo_Fanart.png)  
+_FanArt logo by Filip Ajskner_  
+
 ![](https://s28.postimg.org/9mln4hfp9/image.png)  
 _Idea for enemy by Mounir Tohami_  
   

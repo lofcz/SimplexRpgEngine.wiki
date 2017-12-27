@@ -1,19 +1,20 @@
-![](https://s32.postimg.org/9ow1wea3p/Logo_Makr_1.png)
+# Manuál
 
-Vítej v referenční dokumentaci Simplex Enginu a uživatelském manuálu. Dokument je rozdělen do tří částí, které tě provedou enginem od vytvoření tvé první hry až po pokročilé použití a modifikace enginu. 
+Vítej v uživatelském manuálu _Simplex RPG Enginu 2_. Dokument je rozdělen do tří částí, popisující základní nastavení enginu, rychlou příručku pro nové uživatele a referenční dokumentaci.
 
-## Představení Simplexu
-* [Úvod, schopnosti enginu, proč používat Simplex.](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
-* [Tvoje první hra poháněná Simplexem. ](https://github.com/lofcz/SimplexRpgEngine/wiki/Prvn%C3%AD-hra-v-Simplexu)
-* [Seznam komponent.](https://github.com/lofcz/SimplexRpgEngine/wiki/Seznam-komponent)
+## Základní nastavení
+* [Průvodce instalací](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* [Aktualizace, verze enginu](https://github.com/lofcz/SimplexRpgEngine/wiki/Prvn%C3%AD-hra-v-Simplexu)
+* [Licence](https://github.com/lofcz/SimplexRpgEngine/wiki/Seznam-komponent)
+* [Nastavení](https://github.com/lofcz/SimplexRpgEngine/wiki/Seznam-komponent)
+* [Technické požadavky](https://github.com/lofcz/SimplexRpgEngine/wiki/Seznam-komponent)
 
-## Pokročilé využití
-* Modifikace komponent jádra.
-* Vytvoření vlastní komponenty.
-* Práce s externími nástroji enginu.
+## Příručka pro nové uživatele
+* [Úvod](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* [Práce v enginu](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
 
 ## Referenční dokumentace
-* Komponenty.
-* Funkce. 
-* API.
-* Externality.
+* [Komponenty](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* [Knihovny](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* [SGML](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)
+* [Simplex C](https://github.com/lofcz/SimplexRpgEngine/wiki/P%C5%99edstaven%C3%AD-simplexu)

@@ -10,6 +10,10 @@ and thus, huge changes will most likely be made until 2.0 RC1 is released. Using
 projects in therefore unadvised.  
  -Matěj "lof" Štágl_
 
+Total components | To rework | Ported | WIP 
+--- | --- | --- | ---
+41 | 14 | 9 | 4  
+
 - ✔️ ******************Inventory******************    
 Ported all existing functionality, added weight and lerp atributes.
 - ❌ ******************Chests******************  

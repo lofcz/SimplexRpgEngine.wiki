@@ -50,8 +50,8 @@ In queue.
 In queue.
 - ✔️ ******************Talents******************  
 Done, simplified a lot. Now initialized with a single line of code! Awesome!
-- ******************Affections******************  
-In queue.
+- ✔️ ******************Affections******************  
+Reworked. Now supports color blending, name tags above the circles, tick effects and a lot of cool features. Also works as an propertyInterface member so monsters / NPC can have their affections too. 
 - ❌ ******************Breakable containers******************  
 Merged into Entity component.
 - ******************Lockpicking******************  

@@ -64,8 +64,8 @@ Mostly done, completly new system. Much easier and reliable to use.
 In queue.
 - ❓ ******************Timers******************  
 May or might not become obsolete. Required too much effort to work.
-- ******************Achievements******************  
-In queue.
+- ✔️ ******************Achievements******************  
+Ported, added DB procing once achievement is get. Should work better now with unlocked achievements form.
 - ❌  ******************Earthquake effect******************  
 Merged into World Matrix component.
 - ******************Real time building******************  

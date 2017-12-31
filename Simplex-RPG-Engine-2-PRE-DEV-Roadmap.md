@@ -12,7 +12,7 @@ projects in therefore unadvised.
 
 Total components | To rework | Ported | WIP 
 --- | --- | --- | ---
-41 | 14 | 9 | 4  
+41 | 13 | 9 | 5  
 
 - ✔️ ******************Inventory******************    
 Ported all existing functionality, added weight and lerp atributes.
@@ -34,8 +34,8 @@ Done. Using of collision masks is now much more unlike and it's no longer core f
 Logic is working so far, API is still unimported.
 - ❌ ******************Map intro******************  
 Merged into Cutscenes component.
-- ******************Bestiary******************  
-In queue.
+- 🚧 ******************Bestiary******************  
+WIP.
 - ✔️  ******************Status menu******************  
 Done. Status menu is now general container that handles collection, quests, talents, perks, reputation, spells and optionally any other similiar forms. Menu now comes in min / max states and **is no longer ontop form**. This change has been made due to need of d&d interaction with other HUD elements. Shield has been removed due to sanity reasons. This mechanic has always been kinda shady. On the other hand there are 10 attributes instead of 8.
 - ******************Minimap******************  

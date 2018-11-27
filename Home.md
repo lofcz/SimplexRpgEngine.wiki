@@ -1,1 +1,1 @@
-here comes the most awesome text ever
+## [Link to Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

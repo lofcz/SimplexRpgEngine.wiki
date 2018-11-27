@@ -16,7 +16,7 @@ All letters, digits, and symbols can be used within strings so long as your font
 `str1 = “There are 2-3 items in this room! :)”`
 
 ### String Functions:
-- ansi_char
+- [ansi_char](https://github.com/lofcz/SimplexRpgEngine/wiki/ansi_char)
 - chr
 - ord
 - real

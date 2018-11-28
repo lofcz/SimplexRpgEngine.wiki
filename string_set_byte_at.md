@@ -6,10 +6,10 @@ _Set a byte in a string._
 string_set_byte_at(str, pos, byte);
 ```
 
-| Argument | Description|
-|----------|------------|
-|   str   | The string to change the byte of. |
-| pos | | The position within the string (starting at 1) to change the byte of. 
+|   Argument   |   Description |
+|--------------|---------------|
+|   str    | The string to change the byte of. |
+| pos | The position within the string (starting at 1) to change the byte of.  
 | byte | The new byte value. |
 
 **Returns:** string 

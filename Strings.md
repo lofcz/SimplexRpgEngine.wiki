@@ -42,8 +42,8 @@ string myString = @"\folder\subfolder\file.txt";
 - [chr](https://github.com/lofcz/SimplexRpgEngine/wiki/chr)
 - [ord](https://github.com/lofcz/SimplexRpgEngine/wiki/ord)
 - [real](https://github.com/lofcz/SimplexRpgEngine/wiki/real)
-- is_string
-- string
+- [real](https://github.com/lofcz/SimplexRpgEngine/wiki/is_string)
+- [real](https://github.com/lofcz/SimplexRpgEngine/wiki/sstring)
 - string_byte_at
 - string_byte_length
 - string_set_byte_at

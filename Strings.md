@@ -53,23 +53,25 @@ string myString = @"\folder\subfolder\file.txt";
 - [string_count](https://github.com/lofcz/SimplexRpgEngine/wiki/string_count)
 - [string_delete](https://github.com/lofcz/SimplexRpgEngine/wiki/string_delete)
 - [string_digits](https://github.com/lofcz/SimplexRpgEngine/wiki/string_digits)
-- string_format
-- string_insert
-- string_length
-- string_letters
-- string_lettersdigits
-- string_lower
-- string_pos
-- string_repeat
-- string_replace
-- string_replace_all
-- string_upper
-- string_height
-- string_height_ext
-- string_width
-- string_width_ext
+- [string_format](https://github.com/lofcz/SimplexRpgEngine/wiki/string_format)
+- [string_insert](https://github.com/lofcz/SimplexRpgEngine/wiki/string_insert)
+- [string_length](https://github.com/lofcz/SimplexRpgEngine/wiki/string_length)
+- [string_letters](https://github.com/lofcz/SimplexRpgEngine/wiki/string_letters)
+- [string_lettersdigits](https://github.com/lofcz/SimplexRpgEngine/wiki/string_lettersdigits)
+- [string_lower](https://github.com/lofcz/SimplexRpgEngine/wiki/string_lower)
+- [string_pos](https://github.com/lofcz/SimplexRpgEngine/wiki/string_pos)
+- [string_repeat](https://github.com/lofcz/SimplexRpgEngine/wiki/string_repeat)
+- [string_replace](https://github.com/lofcz/SimplexRpgEngine/wiki/string_replace)
+- [string_replace_all](https://github.com/lofcz/SimplexRpgEngine/wiki/string_replace_all)
+- [string_upper](https://github.com/lofcz/SimplexRpgEngine/wiki/string_upper)
+- [string_height](https://github.com/lofcz/SimplexRpgEngine/wiki/string_height)
+- [string_height_ext](https://github.com/lofcz/SimplexRpgEngine/wiki/string_height_ext)
+- [string_width](https://github.com/lofcz/SimplexRpgEngine/wiki/string_width)
+- [string_width_ext](https://github.com/lofcz/SimplexRpgEngine/wiki/string_width_ext)
 
 Other functions can check what keyboard input has been pressed. These functions are as follows:
-- clipboard_has_text
-- clipboard_get_text
-- clipboard_set_text
+- [clipboard_has_text](https://github.com/lofcz/SimplexRpgEngine/wiki/clipboard_has_text)
+- [clipboard_get_text](https://github.com/lofcz/SimplexRpgEngine/wiki/clipboard_get_text)
+- [clipboard_set_text](https://github.com/lofcz/SimplexRpgEngine/wiki/clipboard_set_text)
+
+Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

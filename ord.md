@@ -6,12 +6,9 @@ _Returns unicode value of a single character in a string._
 ord(str);
 ```
 
-
-**Argument**
-* str
-
-**Description**
-* Character string to find the Unicode code.
+| Argument | Description|
+|----------|------------|
+| str | Character string to find the Unicode code. |
 
 **Returns:** Real
 

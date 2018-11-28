@@ -6,11 +6,9 @@ _Returns a string containing a character with given Unicode code._
 chr(val);
 ```
 
-
-**Argument**
-- val
-**Description**
-- Unicode code to get the string from.
+| Argument | Description|
+|----------|------------|
+| val | Unicode code to get the string from. |
 
 **Returns:** String
 

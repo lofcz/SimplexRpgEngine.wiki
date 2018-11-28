@@ -6,11 +6,9 @@ _Returns whether the given input is a string._
 is_string(n);
 ```
 
-**Argument:**
-- n
-
-**Description:**
-- The argument to check.
+| Argument | Description|
+|----------|------------|
+| n | The variable to check. |
 
 **Returns:** Boolean
 

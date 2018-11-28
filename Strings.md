@@ -1,21 +1,43 @@
-## Strings
-In SGML, to implement text into a game, you must use strings. Strings are lines of text stored within a variable which can be drawn on the screen or stored as data. Strings are always written within quotation marks. String functions in SGML allow you to check what text a string holds, the character count of a string, replace text in a string, change variables to strings, change the case of text, and so on. An example of the creation of a string is like this:
+<p align="center">
+  <img src="http://stagl.cz/imageHosting/simplex/untitled.png"/>
+</p>
 
-`str = “Hello World!”;`
+Text in SGML is stored as a sequence of characters, commonly referred to as a string. Characters within this sequence are of type char and can be accessed using array literals. Strings are always defined within double quotation marks, while single char is defined within apostrophes.  
 
-To force a line break, use the # symbol within the string, like so
+```csharp
+string myString = "Hello World!";
+char sequenceElement = myString[1]; //e
+char anotherChar = 'A';
+```
 
-`str = “This is line one.#This is line two.”;`
+Strings are immutable, meaning that unless a value is assigned to a string its value will never change. 
 
-To use the # symbol within the string, put a \ before it. 
+```csharp
+string myString = "Simplex engine";
+string_replace(myString, " engine", ""); // takes myString, looks for " engine" and removes is
+show_message_debug(myString); // Still returns "Simplex engine"
 
-`str “\#selfie”`
+myString = string_replace(myString, "engine", ""); // myString is now just "Simplex"
+```
 
-All letters, digits, and symbols can be used within strings so long as your font chosen supports them. Any unsupported characters within a font will be replaced with a ▯ symbol.
+Strings may contain special (escape) sequences to force behavior on demand. Escape sequences are defined as `\x` where x is represented by one or more characters. 
 
-`str1 = “There are 2-3 items in this room! :)”`
+- `\n` - Insert line feed (newer line break)
+- `\t` - Insert tab
+- `\r` - Insert carriage return (line break on older systems)
+- `\'` - Insert single quote 
+- `\"` - Insert double quote 
+- `\\` - Insert backslash
 
-### String Functions:
+If you'd prefer to omit insert functionality, prepend your string with `@`.
+
+```csharp
+string myString = @"\folder\subfolder\file.txt";
+```
+
+_Any font unsupported characters within a string will be replaced with a ▯ symbol. Easiest way to troubleshoot this is to increase glyph range of your font to include characters you are in need of. _
+
+# String Functions:
 - [ansi_char](https://github.com/lofcz/SimplexRpgEngine/wiki/ansi_char)
 - chr
 - ord

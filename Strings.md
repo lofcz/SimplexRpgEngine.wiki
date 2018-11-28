@@ -35,7 +35,7 @@ If you'd prefer to omit insert functionality, prepend your string with `@`.
 string myString = @"\folder\subfolder\file.txt";
 ```
 
-_Any font unsupported characters within a string will be replaced with a ▯ symbol. Easiest way to troubleshoot this is to increase glyph range of your font to include characters you are in need of. _
+<i>Any font unsupported characters within a string will be replaced with a **▯** symbol. Easiest way to troubleshoot this is to increase glyph range of your font to include characters you are in need of.</i>
 
 # String Functions:
 - [ansi_char](https://github.com/lofcz/SimplexRpgEngine/wiki/ansi_char)

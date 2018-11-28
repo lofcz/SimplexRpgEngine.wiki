@@ -39,9 +39,9 @@ string myString = @"\folder\subfolder\file.txt";
 
 # String Functions
 - [ansi_char](https://github.com/lofcz/SimplexRpgEngine/wiki/ansi_char)
-- chr
-- ord
-- real
+- [chr](https://github.com/lofcz/SimplexRpgEngine/wiki/chr)
+- [ord](https://github.com/lofcz/SimplexRpgEngine/wiki/ord)
+- [real](https://github.com/lofcz/SimplexRpgEngine/wiki/real)
 - is_string
 - string
 - string_byte_at

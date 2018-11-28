@@ -38,3 +38,5 @@ draw_text(0,0,str);
 }
 ```
 The above code checks if str is a string, and if so, draws the text on the screen. If not, it will convert str to a string and then draw it.
+
+Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

@@ -1,1 +1,6 @@
-## [Link to Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Getting started](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Language specification (manual)](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Game resources](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Level editor](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Code guideline](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Extending engine](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

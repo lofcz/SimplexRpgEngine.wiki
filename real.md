@@ -6,11 +6,9 @@ _Transforms a string into a real number._
 real(str);
 ```
 
-**Argument**
-- str
-
-**Description**
-- Character string to be converted.
+| Argument | Description|
+|----------|------------|
+| str | Character string to be converted. |
 
 **Returns:** Real number
 

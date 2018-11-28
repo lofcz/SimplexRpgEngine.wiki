@@ -29,7 +29,7 @@ Strings may contain special (escape) sequences to force behavior on demand. Esca
 - `\"` - Insert double quote 
 - `\\` - Insert backslash
 
-If you'd prefer to omit insert functionality, prepend your string with `@`.
+If you'd prefer to omit this functionality, prepend your string with `@`.
 
 ```csharp
 string myString = @"\folder\subfolder\file.txt";

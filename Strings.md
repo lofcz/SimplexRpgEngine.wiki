@@ -2,7 +2,7 @@
   <img src="http://stagl.cz/imageHosting/simplex/untitled.png"/>
 </p>
 
-Text in SGML is stored as a sequence of characters, commonly referred to as a string. Characters within this sequence are of type char and can be accessed using array literals. Strings are always defined within double quotation marks, while single char is defined within apostrophes.  
+Text in SGML is stored as a sequence of characters, commonly referred to as a string. Characters within this sequence are of type char and can be accessed using array literals. Strings are always defined within double quotation marks, while single character is defined within apostrophes.  
 
 ```csharp
 string myString = "Hello World!";

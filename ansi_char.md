@@ -6,12 +6,9 @@ _Returns string which contains a character with raw BYTE value._
 ansi_char(val);
 ```
 
-
-**Argument**
-* val
-
-**Description**
-* Raw byte value
+| Argument | Description|
+|----------|------------|
+|   val    | Raw byte value |
 
 **Outputs:** String (Single character only)
 

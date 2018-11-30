@@ -86,5 +86,5 @@ namespace SimplexResources.Objects
 Voilà, our new object is created! Next step is to add some code to the object, we will take a look at that here.
 
 <p align="center">
-<img src="http://stagl.cz/imageHosting/simplex/img3.png" height="400"></img>
+<img src="http://stagl.cz/imageHosting/simplex/img3.png"></img>
 </p>

@@ -88,3 +88,5 @@ Voilà, our new object is created! Next step is to add some code to the object, 
 <p align="center">
 <img src="http://stagl.cz/imageHosting/simplex/img3.png"></img>
 </p>
+
+[Back to getting started](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

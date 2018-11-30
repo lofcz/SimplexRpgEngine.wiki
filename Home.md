@@ -1,4 +1,4 @@
-## [Getting started](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Getting started](https://github.com/lofcz/SimplexRpgEngine/wiki/Getting-started)
 ## [Language specification (manual)](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
 ## [Game resources](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
 ## [Level editor](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

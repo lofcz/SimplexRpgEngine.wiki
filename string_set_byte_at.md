@@ -3,16 +3,16 @@ _Set a byte in a string._
 
 ### Syntax:
 ```csharp
-string_set_byte_at(str, pos, byte);
+string_set_byte_at(str, pos, b);
 ```
 
 |   Argument   |   Description |
 |--------------|---------------|
-|   str    | The string to change the byte of. |
-| pos | The position within the string (starting at 1) to change the byte of.  
-| byte | The new byte value. |
+|   `string str`    | The string to change the byte of. |
+| `int pos` | The position within the string (starting at 1) to change the byte of.  
+| `byte b` | The new byte value. |
 
-**Returns:** string 
+**Returns:** `string`
 
 ### Description:
 This function sets a byte directly in a string (based on the UTF8 format) and returns a copy of the string with the changes. 
@@ -21,7 +21,7 @@ _**NOTE:**_ _This function is incredibly slow so consider carefully whether it i
 
 ### Example:
 ```csharp
-str = string_set_byte_at("hello", 2, 97); 
+string str = string_set_byte_at("hello", 2, 97); 
 ```
 The above code would change the byte value of the second letter in the string, and so set the variable "str" to hold "hallo". 
 

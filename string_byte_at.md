@@ -9,13 +9,13 @@ string_byte_at(str, index);
 | Argument | Description |
 |----------|-------------|
 | `string str` | The string to check. |
-| `index` | The position to get the byte from. |
+| `pos` | The position to get the byte from. |
 
 **Returns:** `real`
 
 ### Example:
 ```csharp
-newbyte = string_byte_at("Hello, World!", 5);
+int newbyte = string_byte_at("Hello, World!", 5);
 ```
 
 This will set newbyte to the raw byte value of the sixth letter of "Hello World".

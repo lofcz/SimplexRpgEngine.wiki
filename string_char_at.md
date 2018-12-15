@@ -21,6 +21,6 @@ You can use this function to return a specific character at a specific position 
 string str1 = "Hello World";
 char chr = string_char_at(str1, 7); 
 ```
-This will set str2 to the seventh character ("H" counting as the 1st) in string str1, in this case "W". 
+This will set `chr` to the seventh character ("H" counting as the 1st) in string str1, in this case "W". 
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

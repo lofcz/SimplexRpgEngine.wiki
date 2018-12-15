@@ -8,15 +8,16 @@ string_byte_at(str, index);
 
 | Argument | Description |
 |----------|-------------|
-| str | The string to check. |
-| index | The position to get the byte from. |
+| `string str` | The string to check. |
+| `index` | The position to get the byte from. |
 
-**Outputs:** Real
+**Returns:** `real`
 
 ### Example:
 ```csharp
-byte1 = string_byte_at("Hello, World!", 4);
+newbyte = string_byte_at("Hello, World!", 5);
 ```
-This will set newbyte to the value of the fourth byte of "Hello, World!".
+
+This will set newbyte to the raw byte value of the sixth letter of "Hello World".
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

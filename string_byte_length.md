@@ -8,9 +8,9 @@ string_byte_length( str );
 
 | Argument | Description |
 |----------|-------------|
-| str | The string to measure the number of bytes of. |
+| `string str` | The string to measure the number of bytes of. |
 
-**Returns:** Real
+**Returns:** `int`
 
 
 
@@ -20,8 +20,8 @@ This function returns the number of bytes in a string, but you should note that 
 
 ### Example:
 ```csharp
-bytesize = string_byte_length("Hello World"); 
+int bytelength = string_byte_length("Hello World"); 
 ```
-This would set bytesize to the number of bytes in "Hello World". 
+This would set bytelength to the number of bytes in "Hello World". 
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

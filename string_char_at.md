@@ -8,10 +8,10 @@ string_char_at(str, index);
 
 | Argument | Description|
 |----------|------------|
-|   str    | The string to check.  |
-|   index  | The position to get the character from. |
+|   `string str`    | The string to check.  |
+|  `int index`  | The position to get the character from. |
 
-**Returns:** String
+**Returns:** `char`
 
 ### Description
 You can use this function to return a specific character at a specific position within a string, with the index starting at 1 for the first character. If no character is found or the string is shorter than the value given to index, an empty string "" is returned. 

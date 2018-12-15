@@ -11,7 +11,7 @@ string_byte_at(str, index);
 | `string str` | The string to check. |
 | `int pos` | The position to get the byte from. |
 
-**Returns:** `int32`
+**Returns:** `int`
 
 ### Example:
 ```csharp

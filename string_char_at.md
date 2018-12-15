@@ -18,8 +18,8 @@ You can use this function to return a specific character at a specific position 
 
 ### Example:
 ```csharp
-str1 = "Hello World";
-str2 = string_char_at(str1, 7); 
+string str1 = "Hello World";
+char chr = string_char_at(str1, 7); 
 ```
 This will set str2 to the seventh character ("H" counting as the 1st) in string str1, in this case "W". 
 

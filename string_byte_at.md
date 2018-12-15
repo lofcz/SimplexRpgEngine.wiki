@@ -9,7 +9,7 @@ string_byte_at(str, index);
 | Argument | Description |
 |----------|-------------|
 | `string str` | The string to check. |
-| `pos` | The position to get the byte from. |
+| `int pos` | The position to get the byte from. |
 
 **Returns:** `real`
 

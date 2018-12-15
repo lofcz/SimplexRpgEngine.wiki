@@ -11,13 +11,13 @@ string_byte_at(str, index);
 | `string str` | The string to check. |
 | `int pos` | The position to get the byte from. |
 
-**Returns:** `real`
+**Returns:** `int32`
 
 ### Example:
 ```csharp
-int newbyte = string_byte_at("Hello, World!", 5);
+int byte1 = string_byte_at("Hello, World!", 5);
 ```
 
-This will set newbyte to the raw byte value of the sixth letter of "Hello World".
+This will set byte1 to the raw byte value of the sixth letter of "Hello World".
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

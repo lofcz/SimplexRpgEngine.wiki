@@ -15,4 +15,12 @@ Type | Length | Used for
 `double` | ±5.0 × 10<sup>−324</sup> to ±1.7 × 10<sup>308</sup> | Standard for most of math operations
 `decimal` | ±1.0 x 10<sup>–28</sup> k ±7.9228 x 10<sup>28</sup> | Generally not used in Simplex
 
+# Sections
+- [Number functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions)
+- [Interpolations](https://github.com/lofcz/SimplexRpgEngine/wiki/interpolations)
+- [Vectors](https://github.com/lofcz/SimplexRpgEngine/wiki/vectors)
+- [Matrices](https://github.com/lofcz/SimplexRpgEngine/wiki/matrices)
+- [Date & time](https://github.com/lofcz/SimplexRpgEngine/wiki/date_time)
+
+
 Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

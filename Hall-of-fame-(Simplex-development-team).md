@@ -3,22 +3,28 @@ _Note: All author rights are held by Matěj Štágl. Contributors listed below a
 ### Matěj "lof" Štágl
 <img src="https://s3.postimg.cc/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 
-CEO, programmer, mastermind behind the project. 
+CEO, programmer, mastermind behind the project
+
+### Drew McCluskey
+<img src="https://i.postimg.cc/8CrWFBp9/drew.jpg" width="128" height="128"></img> 
+
+Author of many entries in manual of Simplex3
+
 
 ### Vašek "Václav" Valenta
 <img src="https://s3.postimg.cc/cfi2s5oub/image.jpg" width="128" height="128"></img>
 
-Community manager, also did some programming stuff in Simplex1.
+Community manager, also did some programming stuff in Simplex1
 
 ### Otto Halmén
 <img src="https://s13.postimg.cc/g85m9adfr/photo.jpg" width="128" height="128"></img>
 
-Music composer.
+Music composer
 
 ### Filip Ajksner
 <img src="https://s28.postimg.cc/x9dd0tpzx/image.jpg" width="128" height="128"></img>
 
-Lead graphic designer.  
+Lead graphic designer  
   
 **Other notable names:**  
 - Mounir Tohami - _Animated some items, author of the Charge beast, thanks pal!_ 

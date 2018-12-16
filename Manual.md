@@ -5,6 +5,6 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)
 * [Synth](https://github.com/lofcz/SimplexRpgEngine/wiki/Synth)
 * [The Game Window](https://github.com/lofcz/SimplexRpgEngine/wiki/The-Game-Window)
-* Mouse
+* [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)
 * Keyboard
 * Movement

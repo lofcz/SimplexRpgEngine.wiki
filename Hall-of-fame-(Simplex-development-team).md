@@ -1,22 +1,22 @@
 _Note: All author rights are held by Matěj Štágl. Contributors listed below agreed to pass up their rights in favour of the Engine._
 
 ### Matěj "lof" Štágl
-<img src="https://s3.postimg.org/m9zo4f8df/image.jpg" width="128" height="128"></img> 
+<img src="https://s3.postimg.cc/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 
 CEO, programmer, mastermind behind the project. 
 
 ### Vašek "Václav" Valenta
-<img src="https://s3.postimg.org/cfi2s5oub/image.jpg" width="128" height="128"></img>
+<img src="https://s3.postimg.cc/cfi2s5oub/image.jpg" width="128" height="128"></img>
 
 Community manager, also did some programming stuff in Simplex1.
 
 ### Otto Halmén
-<img src="https://s13.postimg.org/g85m9adfr/photo.jpg" width="128" height="128"></img>
+<img src="https://s13.postimg.cc/g85m9adfr/photo.jpg" width="128" height="128"></img>
 
 Music composer.
 
 ### Filip Ajksner
-<img src="https://s28.postimg.org/x9dd0tpzx/image.jpg" width="128" height="128"></img>
+<img src="https://s28.postimg.cc/x9dd0tpzx/image.jpg" width="128" height="128"></img>
 
 Lead graphic designer.  
   

@@ -23,6 +23,6 @@ Keyboard is the oldest input device that is still in use. This section provides 
 - [keyboard_string](https://github.com/lofcz/SimplexRpgEngine/wiki/keyboard_string)
 
 # Keyboard enums
-- [keys](https://github.com/lofcz/SimplexRpgEngine/wiki/keys)
+- [Keys](https://github.com/lofcz/SimplexRpgEngine/wiki/keys)
 
 Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

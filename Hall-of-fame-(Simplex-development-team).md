@@ -1,5 +1,3 @@
-_Note: All author rights are held by Matěj Štágl. Contributors listed below agreed to pass up their rights in favour of the Engine._
-
 ### Matěj "lof" Štágl
 <img src="https://s3.postimg.cc/m9zo4f8df/image.jpg" width="128" height="128"></img> 
 

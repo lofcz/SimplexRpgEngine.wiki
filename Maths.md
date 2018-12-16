@@ -2,7 +2,7 @@
   <img src="http://stagl.cz/imageHosting/simplex/maths.png"/>
 </p>
 
-Maths component in Simplex serves a simple purpose - to provide a large library of number related functions, dealing with vectors, interpolations, trigonometry, time, matrices and other. Due to SGML being a strongly typed language, types are a very important topic when speaking about numbers. A different amount of memory is needed to hold different types of numbers, depending on whether the number is whole and how long it is. Float, double and decimal types have fractional part. Not all types are listed below, just the most significant ones:
+Maths component in Simplex serves a simple purpose - to provide a large library of number related functions, dealing with vectors, interpolations, trigonometry, time, matrices and other. Due to SGML being a strongly typed language, types are a very important topic when speaking about numbers. A different amount of memory is needed to hold different types of numbers, depending on whether the number is whole and how long it is. `float`, `double` and `decimal` types have fractional part. Not all types are listed below, just the most significant ones:
 
 Type | Range | Used for
 --- | --- | ---

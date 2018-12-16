@@ -4,7 +4,7 @@
 
 Maths component in Simplex serves a simple purpose - to provide a large library of number related functions, dealing with vectors, interpolations, trigonometry, time, matrices and other. Due to SGML being a strongly typed language, types are a very important topic when speaking about numbers. A different amount of memory is needed to hold different types of numbers, depending on whether the number is whole and how long it is. Not all types are listed below, just the most significant ones:
 
-Type | Length | Used for
+Type | Range | Used for
 --- | --- | ---
 `bool` | true & false | Logical switch
 `byte` | -256 to 256 | <0..1> is often mapped to <0..256>

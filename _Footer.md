@@ -1,1 +1,1 @@
-[Development team](https://github.com/lofcz/SimplexRpgEngine/wiki/Development-team)
+[Development team](https://github.com/lofcz/SimplexRpgEngine/wiki/Hall-of-fame-(Simplex-development-team))

@@ -2,7 +2,7 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 
 * [Strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)
 * [Drawing](https://github.com/lofcz/SimplexRpgEngine/wiki/Drawing)
-* [Math](https://github.com/lofcz/SimplexRpgEngine/wiki/Math)
+* [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)
 * [Synth](https://github.com/lofcz/SimplexRpgEngine/wiki/Synth)
 * Window
 * Mouse

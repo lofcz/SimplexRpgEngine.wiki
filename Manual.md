@@ -3,3 +3,8 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)
 * Drawing
 * Math
+* Synth
+* Window
+* Mouse
+* Keyboard
+* Movement

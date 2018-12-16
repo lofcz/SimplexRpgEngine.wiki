@@ -29,9 +29,9 @@ Lead graphic designer
 **Other notable names:**  
 - Mounir Tohami - _Animated some items, author of the Charge beast, thanks pal!_ 
 - Letholdus Writingham - _Created stone dagger item and animated it._ 
-- Tomáš Schmiedt - _Helped to translate readme and some stuff to English, back in times programmed few lines on simplex1._ 
+- Tomáš Schmiedt - _Helped to translate readme and some stuff to English (Simplex2), back in times programmed few lines on simplex1._ 
 - Natalie Radičová - _Author of unofficial logo version._
 - Michaela Grulyová - _Author of our mascot._
 - Stanislav Kinzl - _Author of platformer demo graphics._
 - Lorc - _Author of our talents graphics db, 700+ icons should satisfy anyone, we thank you!_
-- Radek Wojnar - _Helped a lot with writing the manual. Blame him for the mistakes!_
+- Radek Wojnar - _Helped a lot with writing the manual of Simplex2. Blame him for the mistakes!_

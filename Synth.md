@@ -7,7 +7,7 @@ Speech synthesizer is a brand new feature to SGML. It allows for converting stri
 ```csharp
 SpeechSynthesizer mySynth = new SpeechSynthesizer();
 synth_speak_async("Hello world"); // Will be executed on a synth default to SGML
-synth_speak_async("One more sound", mySynth); // Will be executed on mySynth, resulting to both sounds being played at once
+synth_speak_async("One more sound", mySynth); // Will be executed on mySynth, resulting in both sounds being played at once
 ``` 
 
 Synthesizers are **disposable** so remember to clear them from memory once they are not needed: 

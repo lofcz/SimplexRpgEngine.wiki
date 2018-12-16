@@ -9,7 +9,7 @@ Type | Range | Used for
 `bool` | true & false | Logical switch
 `byte` | -256 to 256 | <0..1> is often mapped to <0..256>
 `short (int16)` | -32,768 to 32,767 | Generally not used in Simplex
-`int (int32)` | -2,147,483,648 to 2,147,483,647 | Used where even number expected most often
+`int (int32)` | -2,147,483,648 to 2,147,483,647 | Used where whole numbers are expected most often
 `long (int64)` | -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 | Generally not used in Simplex
 `float (single)` | ±1.5 x 10<sup>−45</sup> to ±3.4 x 10<sup>38</sup> | Used for vector operations
 `double` | ±5.0 × 10<sup>−324</sup> to ±1.7 × 10<sup>308</sup> | Standard for most of math operations

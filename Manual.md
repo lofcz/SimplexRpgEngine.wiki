@@ -8,4 +8,4 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)
 * [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)
 * [Instances](https://github.com/lofcz/SimplexRpgEngine/wiki/Instances)
-* Movement
+* [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)

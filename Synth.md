@@ -2,7 +2,7 @@
   <img src="http://stagl.cz/imageHosting/simplex/synth.png"/>
 </p>
 
-Speech synthesizer is a brand new feature to SGML. It allows for converting strings to voice output, wav files and several other formats. Synth speak functions can be executed either on the main thread which will result in lock of this thread in the same way `show_message` work, or asynchronously on a new thread created especially for the function call. Only one speak function can be executed on a single Synthesizer at time, function calls will be automatically queued. In case you need multiple speak functions to be executed you need to instantiate more instances of Synthesizer:
+Speech synthesizer is a brand new feature to SGML. It allows for converting strings to voice output, wav files and several other formats. Synth speak functions can be executed either on the main thread which will result in lock of this thread in the same way `show_message` works, or asynchronously on a new thread created especially for the function call. Only one speak function can be executed on a single Synthesizer at time, function calls will be automatically queued. In case you need multiple speak functions to be executed you need to instantiate more instances of Synthesizer:
 
 ```csharp
 SpeechSynthesizer mySynth = new SpeechSynthesizer();

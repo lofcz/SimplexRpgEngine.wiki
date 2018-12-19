@@ -13,6 +13,7 @@ Draw functions are essential to render sprites, text, particles, shapes and cont
 - [Particles](https://github.com/lofcz/SimplexRpgEngine/wiki/particles)
 - [Textures](https://github.com/lofcz/SimplexRpgEngine/wiki/textures)
 - [Shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/shaders)
+- [Text](https://github.com/lofcz/SimplexRpgEngine/wiki/text)
 
 
 Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

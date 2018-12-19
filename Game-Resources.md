@@ -16,4 +16,4 @@ General term for all game assets - sprites, objects, rooms, sounds, shaders and 
 - [Included Files](https://github.com/lofcz/SimplexRpgEngine/wiki/Included-Files)
 
 
-Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+Back to [Home](https://github.com/lofcz/SimplexRpgEngine/wiki)

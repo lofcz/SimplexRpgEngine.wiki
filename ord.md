@@ -3,26 +3,23 @@ _Returns unicode value of a single character in a string._
 
 ### Syntax:
 ```csharp
-ord(key)
+ord(ch)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `Keys key` | A key to be checked |
+| `char ch` | A character to be converted |
 
-**Returns:** `real`
+**Returns:** `int`
 
 ### Description:
-This function takes a string (single character only) and returns the Unicode value. You can use this function to store integers of key presses. Because of this, it is often used in the case of keyboard_check() functions to gather keyboard input.
+This function takes a single character and return its Unicode value. You can use this function to store integers of key presses. 
 
 ### Example :
 ```csharp
-//step event
-if (keyboard_check(Keys.R))
-{
- game_restart();
-}
+int value = ord('A'); // returns 65
+value = ord('A'); // 66
+
 ```
-This will restart the game when the user presses the R key.
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

@@ -13,7 +13,7 @@ ord(ch)
 **Returns:** `int`
 
 ### Description:
-This function takes a single character and return its Unicode value. You can use this function to store integers of key presses. 
+This function takes a single character and return its Unicode value. You can use this function to store integers of key presses. Function is identical to cast of `char` to `int`.
 
 ### Example :
 ```csharp

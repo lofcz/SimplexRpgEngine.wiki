@@ -9,4 +9,5 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)
 * [Instances](https://github.com/lofcz/SimplexRpgEngine/wiki/Instances)
 * [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)
+* [Surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)
 * Rooms

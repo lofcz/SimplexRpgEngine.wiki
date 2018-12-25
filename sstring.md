@@ -8,7 +8,7 @@ sstring(n)
 
 | Argument | Description|
 |----------|------------|
-|     `object t`    | The variable to transform into a string |
+|     `object n`    | The variable to transform into a string |
 
 **Returns:** `string`
 

@@ -3,7 +3,7 @@ _Returns unicode value of a single character in a string._
 
 ### Syntax:
 ```csharp
-ord(str);
+Keys.str;
 ```
 
 | Argument | Description|
@@ -18,7 +18,7 @@ This function takes a string (single character only) and returns the Unicode val
 ### Example :
 ```csharp
 //step event
-if keyboard_check_pressed(ord("R"))
+if (keyboard_check(Keys.R))
 {
  game_restart();
 }

@@ -8,7 +8,7 @@ real(str);
 
 | Argument | Description|
 |----------|------------|
-| `string str` | Character string to be converted. |
+| `string str` | String to be converted |
 
 **Returns:** `double`
 

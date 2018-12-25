@@ -1,4 +1,4 @@
-# Ord
+# ord
 _Returns unicode value of a single character in a string._
 
 ### Syntax:

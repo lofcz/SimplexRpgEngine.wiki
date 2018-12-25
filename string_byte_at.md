@@ -3,7 +3,7 @@ _Returns the raw byte value as a real value at a given position in the given str
 
 ### Syntax:
 ```csharp
-string_byte_at(str, index);
+string_byte_at(str, pos);
 ```
 
 | Argument | Description |

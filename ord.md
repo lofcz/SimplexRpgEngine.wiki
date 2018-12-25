@@ -3,7 +3,7 @@ _Returns unicode value of a single character in a string._
 
 ### Syntax:
 ```csharp
-Keys.str;
+ord(key);
 ```
 
 | Argument | Description|

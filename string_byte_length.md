@@ -3,7 +3,7 @@ _Returns the number of bytes in a string._
 
 ### Syntax:
 ```csharp
-string_byte_length( str );
+string_byte_length(str)
 ```
 
 | Argument | Description |

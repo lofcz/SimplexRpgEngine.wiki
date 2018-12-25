@@ -3,7 +3,7 @@ _Set a byte in a string._
 
 ### Syntax:
 ```csharp
-string_set_byte_at(str, pos, b);
+string_set_byte_at(str, pos, b)
 ```
 
 |   Argument   |   Description |

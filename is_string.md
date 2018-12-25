@@ -3,12 +3,12 @@ _Returns whether the given input is a string._
 
 ### Syntax:
 ```csharp
-is_string(n);
+is_string(n)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `object t` | The variable to check. |
+| `object n` | The variable to check. |
 
 **Returns:** `bool`
 
@@ -17,10 +17,10 @@ This function returns if the input variable is a string or not. If so, it return
 
 ### Example:
 ```csharp
-var1 = "Hello, World!"
+string var1 = "Hello, World!";
 if (is_string(var1))
 {
- string message = "var1 is a string!"
+ string message = "var1 is a string!";
 }
 ```
 The above code checks to see if var1 is a string, and if it is, sets the variable message to "var1 is a string!". This can be used to make sure a variable is a string before printing it, and if not, converting it into a string.

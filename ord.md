@@ -8,7 +8,7 @@ ord(key)
 
 | Argument | Description|
 |----------|------------|
-| `Keys key` | Character string to find the Unicode code. |
+| `Keys key` | A key to be checked |
 
 **Returns:** `real`
 

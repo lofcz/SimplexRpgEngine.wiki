@@ -3,14 +3,14 @@ _Returns the width in pixels of a given string._
 
 ### Syntax:
 ```csharp 
-string_width(string);
+string_width(str)
 ```
 
 | Argument | Description|
 |----------|------------|
-| string | The string to measure the width of. |
+| string `str` | The string to measure the width of |
 
-**Returns:** Real
+**Returns:** `Real`
 
 ### Description
 This function will return the width (in pixels) of the input string. It is very handy for calculating distances between text elements based on the total width of the letters that make up the string as it would be drawn with draw_text using the currently defined font. 

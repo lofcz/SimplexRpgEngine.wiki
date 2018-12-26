@@ -3,13 +3,13 @@ _Returns the height in pixels of a string._
 
 ### Syntax:
 ```csharp
-string_height(string);
+string_height(str)
 ```
 | Argument | Description|
 |----------|------------|
-| string | The string to measure the height of. |
+| `string` str | The string to measure the height of |
 
-**Returns:** Real
+**Returns:** `Real`
 
 ### Description
 This function will return the height (in pixels) of the input string. It is very handy for calculating distances between text elements based on the tallest of the letters that make up the string as it would be drawn with draw_text using the currently defined font. 

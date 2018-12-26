@@ -8,9 +8,9 @@ string_set_byte_at(str, pos, b)
 
 |   Argument   |   Description |
 |--------------|---------------|
-|   `string str`    | The string to change the byte of. |
-| `int pos` | The position within the string (starting at 1) to change the byte of.  
-| `byte b` | The new byte value. |
+|   `string str`    | The `string` to change the byte of |
+| `int pos` | The position within the `string` (starting at 1) to change the byte of 
+| `byte b` | The new byte value |
 
 **Returns:** `string`
 

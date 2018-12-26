@@ -8,9 +8,9 @@ string_copy(str, index, count)
 
 | Argument | Description|
 |----------|------------|
-| string str | The string to copy from. |
-| int index | The position of the first character in the string to copy from (numbered from 1). | 
-| int count | (Optional) The number of characters, starting from the position of the first, to copy. | 
+| `string` str | The `string` to copy from |
+| `int` index | The position of the first character in the `string` to copy from (numbered from 1) | 
+| `int` count | (Optional) The number of characters, starting from the position of the first, to copy | 
 
 **Returns:** string
 
@@ -22,7 +22,7 @@ With this function you can easily select a number of characters from within a st
 string name = keyboard_string;
 if string_length(name) > 15 )
 {
-      keyboard_string = string_copy(name, 1, 15 );
+    keyboard_string = string_copy(name, 1, 15 );
 }
 ```
 The above code will allow the player to input a string through the keyboard which is then stored in the variable "name". This variable is then checked to see if it exceeds the maximum length of 15 characters and if it does, the keyboard_string is replaced by a 15 character copy of the "name" string. This effectively limits the player input to 15 characters. 

@@ -3,7 +3,7 @@ _Turns a real number into a string using your own formatting._
 
 ### Syntax:
 ```csharp
-string_format(val, tot, dec);
+string_format(val, tot, dec)
 ```
 
 | Argument | Description|
@@ -20,8 +20,8 @@ Turns a real number into a string using your own formatting, where you can choos
 ### Example:
 ```csharp
 str1 = string_format(1234, 8, 0);
- str2 = string_format(pi, 1, 10);
- str3 = string_format(pi, 5, 5);
+str2 = string_format(pi, 1, 10);
+str3 = string_format(pi, 5, 5);
 ```
 This will set str1 to "    1234", str2 to "3.1415926535" and str3 to "    3.14159". 
 

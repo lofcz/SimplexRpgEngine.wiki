@@ -3,14 +3,14 @@ _Returns a copy of a given string repeated a given number of times._
 
 ### Syntax:
 ```csharp
-string_repeat(str, count);
+string_repeat(str, count)
 ```
 | Argument | Description|
 |----------|------------|
-| str | The string to repeat. |
-| count | The number of times to repeat the string. | 
+| `string` str | The string to repeat |
+| `string` count | The number of times to repeat the string | 
 
-**Returns:** String
+**Returns:** `string`
 
 ### Description
 This function simply returns the same string repeated a given number of times over itself. 

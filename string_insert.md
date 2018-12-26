@@ -3,7 +3,7 @@ _Returns a copy of a given string with a substring inserted into a chosen positi
 
 ### Syntax:
 ```csharp
-string_insert(substr, str, index);
+string_insert(substr, str, index)
 ```
 
 | Argument | Description|

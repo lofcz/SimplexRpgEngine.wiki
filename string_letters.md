@@ -10,7 +10,7 @@ string_letters(str)
 |----------|------------|
 | `string` str | The string to convert to letters |
 
-**Returns:** `String`
+**Returns:** `string`
 
 ### Description
 With this function you can remove all characters that are not classed as letters. This is handy for preventing people from entering unwanted characters into a text entry (like entering "#" to force a new line). 

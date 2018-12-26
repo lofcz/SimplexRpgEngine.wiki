@@ -3,12 +3,12 @@ _Returns a copy of a given string with everything but its letters removed._
 
 ### Syntax:
 ```csharp
-string_letters(str);
+string_letters(str)
 ```
 
 | Argument | Description|
 |----------|------------|
-| str | The string to convert to letters. |
+| str | The string to convert to letters |
 
 **Returns:** String
 

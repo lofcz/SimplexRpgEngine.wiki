@@ -17,7 +17,6 @@ This function returns a string which contains a character with raw BYTE value se
 
 ### Example:
 ```csharp    
-//any event
 char chr = ansi_char(50);
 ```
 This code sets variable char to '2'.

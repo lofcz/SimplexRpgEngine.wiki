@@ -8,7 +8,7 @@ ansi_char(val);
 
 | Argument | Description|
 |----------|------------|
-|   `int val`    | Raw byte value |
+|   `int` val    | Raw byte value |
 
 **Returns:** `char`
 

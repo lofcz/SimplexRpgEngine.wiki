@@ -8,11 +8,11 @@ string_copy(str, index, count)
 
 | Argument | Description|
 |----------|------------|
-| `string` str | The `string` to copy from |
-| `int` index | The position of the first character in the `string` to copy from (numbered from 1) | 
+| `string` str | The string to copy from |
+| `int` index | The position of the first character in the string to copy from (numbered from 1) | 
 | `int` count | (Optional) The number of characters, starting from the position of the first, to copy | 
 
-**Returns:** string
+**Returns:** `string`
 
 ### Description
 With this function you can easily select a number of characters from within a string to be copied to another one. The first character in a `string` is always numbered as "1", so to copy (for example) the first five characters of `string` you would have `string_copy(str, 1, 5)`. In SGML, the third parameter is optional. Without it, the runner will only copy the index position character. A further example is provided below. 

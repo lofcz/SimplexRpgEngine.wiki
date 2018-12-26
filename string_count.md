@@ -9,7 +9,7 @@ string_count(substr, str)
 | Argument | Description|
 |----------|------------|
 | `string` substr | The substring to check the string for | 
-| `string` str | The string to check`` | 
+| `string` str | The string to check | 
 
 **Returns:** `Real`
 

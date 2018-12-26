@@ -3,7 +3,7 @@ _Returns string which contains a character with raw BYTE value._
 
 ### Syntax:
 ```csharp
-ansi_char(val);
+ansi_char(val)
 ```
 
 | Argument | Description|

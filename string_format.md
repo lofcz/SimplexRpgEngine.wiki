@@ -8,9 +8,9 @@ string_format(val, tot, dec)
 
 | Argument | Description|
 |----------|------------|
-| int val | The real number to be turned into a string. |
-| int tot | The total number of places of the main number to be shown. Zeroes or spaces will be inserted to match this. |
-| int dec | The number of decimal places to be included. |
+| `int` val | The real number to be turned into a string. |
+| `int` tot | The total number of places of the main number to be shown. Zeroes or spaces will be inserted to match this. |
+| `int` dec | The number of decimal places to be included. |
 
 **Returns:** String
 

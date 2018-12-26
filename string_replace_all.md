@@ -8,12 +8,11 @@ string_replace_all(str, substr, newstr);
 
 | Argument | Description|
 |----------|------------|
-| str | The string to be copied. |
-| substr | The substring within the string to be replaced in all instances. |
-| newstr | The new substring to replace the previous one(s). |
+| `string` str | The string to be copied |
+| `string` substr | The substring within the string to be replaced in all instances |
+| `string` newstr | The new substring to replace the previous one(s) |
 
-**Returns:** String 
-
+**Returns:** `string`
 ### Description
 You can use this function to parse a string looking for specific parts, which can then be replaced by the new string that you have specified in all places that they occur. 
 

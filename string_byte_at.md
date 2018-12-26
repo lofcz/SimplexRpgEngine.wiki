@@ -8,8 +8,8 @@ string_byte_at(str, pos)
 
 | Argument | Description |
 |----------|-------------|
-| `string str` | The string to check. |
-| `int pos` | The position to get the byte from. |
+| `string str` | The `string` to check |
+| `int pos` | The position to get the byte from |
 
 **Returns:** `int`
 

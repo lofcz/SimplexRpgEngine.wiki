@@ -8,9 +8,9 @@ string_insert(substr, str, index)
 
 | Argument | Description|
 |----------|------------|
-| substr | The substring to be inserted. |
-| str | The string to be copied. |
-| index | The position in characters of the string to insert the substring. |
+| string substr | The substring to be inserted. |
+| string str | The string to be copied. |
+| int index | The position in characters of the string to insert the substring. |
 
 **Returns:** String
 
@@ -19,7 +19,8 @@ With this function you can create a new string made up of two strings, where one
 
 ### Example:
 ```csharp
-str2 = string_insert(username, "Hello, , how are you?", 7); 
+string username = "Bob";
+string str = string_insert(username, "Hello, , how are you?", 7); 
 ```
 This will insert the string in the "username" variable into the given phrase with the resulting string looking like this: "Hello, NAME, how are you?". 
 

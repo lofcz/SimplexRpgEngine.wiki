@@ -8,8 +8,8 @@ string_char_at(str, index)
 
 | Argument | Description|
 |----------|------------|
-|   `string str`    | The string to check  |
-|  `int index`  | The position to get the character from |
+|   `string` str    | The string to check  |
+|  `int` index  | The position to get the character from |
 
 **Returns:** `char`
 

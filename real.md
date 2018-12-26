@@ -3,7 +3,7 @@ _Transforms a string into a real number._
 
 ### Syntax
 ```csharp
-real(str, evaluate = false);
+real(str, evaluate = false)
 ```
 
 | Argument | Description|

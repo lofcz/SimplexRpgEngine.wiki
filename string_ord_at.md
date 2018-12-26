@@ -3,13 +3,13 @@ _Checks a given string and returns the character code for the character at a giv
 
 ### Syntax:
 ```csharp
-string_ord_at(str, index);
+string_ord_at(str, index)
 ```
 
 | Argument | Description |
 |----------|-------------|
-| str | The string to check. | 
-| index | The position to get the character code from. | 
+| string str | The string to check. | 
+| int index | The position to get the character code from. | 
 
 **Returns:** String
 
@@ -18,8 +18,8 @@ You can use this function to return a specific character code at a specific posi
 
 Example:
 ```csharp
-str = "Hello World";
-char_code = string_ord_at(str1, 7); 
+string str = "Hello World";
+char char_code = string_ord_at(str1, 7); 
 ```
 This will get the character code for the seventh character (where "H" counts as the first) in string "str" and store it in the variable "char_code". 
 

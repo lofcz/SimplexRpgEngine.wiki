@@ -22,6 +22,6 @@ With this function you can create a new string made up of two strings, where one
 string username = "Bob";
 string str = string_insert(username, "Hello, , how are you?", 7); 
 ```
-This will insert the string in the "username" variable into the given phrase with the resulting string looking like this: "Hello, NAME, how are you?". 
+This will insert the string in the "username" variable into the given phrase with the resulting string looking like this: "Hello, Bob, how are you?". 
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

@@ -3,14 +3,14 @@ _Returns a copy of a given string in all lowercase letters._
 
 ### Syntax:
 ```csharp 
-string_lower( str );
+string_lower(str)
 ```
 
 | Argument | Description|
 |----------|------------|
-| str | The string to convert to lowercase. |
+| `string` str | The string to convert to lowercase |
 
-**Returns:** String
+**Returns:** `string`
 
 ### Description
 With this function you can force a string to contain only lower case characters.

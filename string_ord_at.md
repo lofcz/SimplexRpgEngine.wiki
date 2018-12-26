@@ -14,7 +14,7 @@ string_ord_at(str, index)
 **Returns:** `string`
 
 ### Description
-You can use this function to return a specific character code at a specific position within a string, with the index starting at 1 for the first character. If no character is found or the string is shorter than the value given to index, an empty string "" is returned. 
+You can use this function to return a specific character code at a specific position within a `string`, with the index starting at 1 for the first character. If no character is found or the `string` is shorter than the value given to index, an empty `string` "" is returned. 
 
 Example:
 ```csharp

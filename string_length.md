@@ -3,12 +3,12 @@ _Returns the number of characters comprising a given string._
 
 ### Syntax:
 ```csharp
-string_length(str);
+string_length(str)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `string str` | The string to measure the number of characters of. |
+| `string` str | The string to measure the number of characters of |
 
 **Returns:** `int` 
 

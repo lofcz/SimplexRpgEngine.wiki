@@ -9,7 +9,7 @@ real(str, evaluate = false)
 | Argument | Description|
 |----------|------------|
 | `string str` | String to be converted |
-| `bool evaluate` | If set to `true`, mathematical parser will be applied |
+| `bool evaluate` | If set to true, mathematical parser will be applied |
 
 **Returns:** `double`
 

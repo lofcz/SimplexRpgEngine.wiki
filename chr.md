@@ -3,12 +3,12 @@ _Returns a string containing a character with given Unicode code._
 
 ### Syntax:
 ```csharp
-chr(val);
+chr(val)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `int val` | Unicode code to get the string from. |
+| `int val` | Unicode code to get the string from |
 
 **Returns:** `string`
 

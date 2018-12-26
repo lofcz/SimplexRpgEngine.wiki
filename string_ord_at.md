@@ -8,8 +8,8 @@ string_ord_at(str, index)
 
 | Argument | Description |
 |----------|-------------|
-| `string` str | The string to check. | 
-| `int` index | The position to get the character code from. | 
+| `string` str | The string to check | 
+| `int` index | The position to get the character code from | 
 
 **Returns:** `string`
 

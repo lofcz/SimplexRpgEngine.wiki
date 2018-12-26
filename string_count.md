@@ -8,10 +8,10 @@ string_count(substr, str)
 
 | Argument | Description|
 |----------|------------|
-| string substr | The substring to check the string for. | 
-| string str | The string to check. | 
+| `string` substr | The substring to check the string for | 
+| `string` str | The string to check`` | 
 
-**Returns:** Real
+**Returns:** `Real`
 
 ### Description
 This function will return the amount of times the given substring appears within a specific string. In this way you can check for how many times a single letter or a phrase is repeated in a section of stored text. 

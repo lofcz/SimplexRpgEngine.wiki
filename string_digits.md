@@ -10,7 +10,7 @@ string_digits(str)
 |----------|------------|
 | `string` str | The string to get the digits from. | 
 
-**Returns:** `String`
+**Returns:** `string`
 
 ### Description
 You can use this function to parse a given string and get any numbers from it. For example, say you have this text - "I am 81 years old". With this function you would get a return string of "81". 

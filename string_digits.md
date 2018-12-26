@@ -3,12 +3,12 @@ _Returns a copy of a given string with everything but its digits removed._
 
 ### Syntax:
 ```csharp
-string_digits( str );
+string_digits(str)
 ```
 
 | Argument | Description|
 |----------|------------|
-| str | The string to get the digits from. | 
+| string str | The string to get the digits from. | 
 
 **Returns:** String
 
@@ -17,10 +17,10 @@ You can use this function to parse a given string and get any numbers from it. F
 
 ### Example:
 ```csharp
-var t_str;
-t_str = string_digits(input_str);
-age = real(t_str);
+string str1 = "We have 64 eggs";
+string str2 = string_digits(str1);
+int eggs = real(str2);
 ```
-The above code will take the input string, strip it of all characters other than numbers and then set the variable "age" to hold the real number value of the return string. 
+The above code will take the str1, strip it of all characters other than numbers and then set the variable "eggs" to hold the real number value of the return string. 
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

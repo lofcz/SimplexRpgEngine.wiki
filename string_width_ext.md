@@ -3,16 +3,16 @@ _Returns the maximum width in pixels of a string based on the given separation a
 
 ### Syntax:
 ```csharp
-string_width_ext(string, sep, w);
+string_width_ext(str, sep, w)
 ```
 
 | Argument | Description|
 |----------|------------|
-| string | The string to measure the width of. | 
-| sep | The distance in pixels between lines of text as if the string was being drawn. |
-| w | The maximum width (in pixels) of the string before a line break as if the string was being drawn. |
+| `string` str| The string to measure the width of | 
+| `int` sep | The distance in pixels between lines of text as if the string was being drawn |
+| `int` w | The maximum width (in pixels) of the string before a line break as if the string was being drawn |
 
-**Returns:** Real
+**Returns:** `Real`
 
 ### Description
 This function will return the maximum width (in pixels) of the input string, taking into account the line separation and line-break width (which is defined as the number of pixels that the string can occupy before a line break is inserted). It is very handy for calculating distances between text elements based on the maximum width of a string that is split over several lines as it would be drawn with draw_text_ext using the currently defined font. Separation and width can be set to -1 to get the default spacing. 

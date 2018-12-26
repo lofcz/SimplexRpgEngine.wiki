@@ -8,7 +8,7 @@ string_byte_length(str)
 
 | Argument | Description |
 |----------|-------------|
-| `string str` | The string to measure the number of bytes of. |
+| `string str` | The `string` to measure the number of bytes of |
 
 **Returns:** `int`
 

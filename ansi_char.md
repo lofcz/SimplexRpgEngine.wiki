@@ -18,9 +18,8 @@ This function returns a string which contains a character with raw BYTE value se
 ### Example:
 ```csharp    
 //any event
-char chr = ansi_char($EF); 
-file_text_write_string(global.save_file, str);
+char chr = ansi_char(50);
 ```
-This code writes the character $EF to the save file.
+This code sets variable char to '2'.
 
 Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

@@ -3,4 +3,5 @@
 ## [Game resources](https://github.com/lofcz/SimplexRpgEngine/wiki/Game-Resources)
 ## [Level editor](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
 ## [Code guideline](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
-## [Extending engine](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)
+## [Writing extensions](https://github.com/lofcz/SimplexRpgEngine/wiki/Extensions)
+## [Contribution to the engine](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

@@ -8,11 +8,11 @@ string_insert(substr, str, index)
 
 | Argument | Description|
 |----------|------------|
-| string substr | The substring to be inserted. |
-| string str | The string to be copied. |
-| int index | The position in characters of the string to insert the substring. |
+| `string` substr | The substring to be inserted |
+| `string` str | The string to be copied |
+| `int` index | The position in characters of the string to insert the substring |
 
-**Returns:** String
+**Returns:** `String`
 
 ### Description
 With this function you can create a new string made up of two strings, where one has been inserted into the other at a given position. It can be useful, for example, to add a user name into a predefined text and so make the player of your game feel more involved in the action. 

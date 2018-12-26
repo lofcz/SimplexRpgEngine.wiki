@@ -12,7 +12,7 @@ string_format(val, tot, dec)
 | `int` tot | The total number of places of the main number to be shown. Zeroes or spaces will be inserted to match this. |
 | `int` dec | The number of decimal places to be included. |
 
-**Returns:** String
+**Returns:** `String`
 
 ### Description
 Turns a real number into a string using your own formatting, where you can choose how many "places" are saved to the string and how many decimal places are saved also. Both can be very handy, some games prefer to display a score as a set number of digits, while control over decimal places can be good for a high accuracy the two decimal places of string() cannot provide. If the number of places specified is greater than the value to be shown and/or the number plus the decimal places that have been specified is less than the total places, then spaces will be added before the value to make up the difference (see the example below). Zeros will be added to the right of the decimal point if the value given is less than the total and the number of decimal places to include. 

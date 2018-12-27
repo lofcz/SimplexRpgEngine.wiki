@@ -21,6 +21,7 @@ _**NOTE:**_  _This function will return the same value every time the game is ru
 ```csharp
 image_xscale = choose(-1,1);
 ```
-This code will choose image_xscale = -1 or image_xscale = 1 so if we will use it in the create event in enemy, it will choose where will enemy looking.
+This code will choose image_xscale = -1 or image_xscale = 1 so if we will use it in the create event in enemy, it will 
+ randomly choose where will enemy looking.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions)

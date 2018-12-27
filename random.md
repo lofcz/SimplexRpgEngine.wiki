@@ -8,7 +8,7 @@ random(n)
 
 | Argument | Description|
 |----------|------------|
-|    `string` n | The upper range from which the random number will be selected. |
+|    `int` n | The upper range from which the random number will be selected. |
 
 **Returns:** Real
 

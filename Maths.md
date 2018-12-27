@@ -16,11 +16,11 @@ Type | Range | Used for
 `decimal` | ±1.0 x 10<sup>–28</sup> k ±7.9228 x 10<sup>28</sup> | Generally not used in Simplex
 
 # Sections
-- [Number functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions)
+- [Number functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
 - [Interpolations](https://github.com/lofcz/SimplexRpgEngine/wiki/interpolations)
 - [Vectors](https://github.com/lofcz/SimplexRpgEngine/wiki/vectors)
 - [Matrices](https://github.com/lofcz/SimplexRpgEngine/wiki/matrices)
-- [Date & time](https://github.com/lofcz/SimplexRpgEngine/wiki/date_time)
+- [Date & time](https://github.com/lofcz/SimplexRpgEngine/wiki/Date-Time)
 
 
 Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

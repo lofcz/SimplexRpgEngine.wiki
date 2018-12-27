@@ -67,4 +67,4 @@ string curDate = DateTime.Now.ToString("yyyy-dd-MM");
 ```
 This would set string curDate value to current date in your timezone.
 
-Back to [strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)
+Back to [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)

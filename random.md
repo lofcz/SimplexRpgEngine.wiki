@@ -23,4 +23,4 @@ direction = random(360);
 ```
 This code will return random direction from angle 0° to angle 360°.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions)
+Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

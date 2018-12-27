@@ -57,3 +57,5 @@
 * [log2](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions/log2)
 * [log10](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions/log10)
 * [logn](https://github.com/lofcz/SimplexRpgEngine/wiki/number_functions/logn)
+
+Back to [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)

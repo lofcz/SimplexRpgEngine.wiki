@@ -1,5 +1,5 @@
 # DateTime
-_Returns a string containing a time or date. _
+_Returns a string containing a time or date._
 
 ### Syntax:
 ```csharp

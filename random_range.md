@@ -20,6 +20,7 @@ _**NOTE:**_  _This function will return the same value every time the game is ru
 
 ### Example:
 ```csharp
+int money = 0;
 money += random_range(2,4);
 ```
 This code will give to player random amount of money from 2 to 4.

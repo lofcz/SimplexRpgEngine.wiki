@@ -10,7 +10,7 @@ round(val)
 |----------|------------|
 |    `double` val    | The number to round |
 
-**Returns:** `int`
+**Returns:** Real
 
 ### Description:
 This function will round your number, this function is usefull when you have decimal number but you want whole number like 5.82 to 6.

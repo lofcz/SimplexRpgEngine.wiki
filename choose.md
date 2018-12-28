@@ -3,12 +3,12 @@ _Randomly choose given parameter._
 
 ### Syntax:
 ```csharp
-choose(arg0, arg1, ..max_args)
+choose(ObjArray)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `string` arg0 ..max args    | The variable to choose between others |
+|    `object[]` objArray    | The variables to choose |
 
 **Returns:** One of the given arguments
 

@@ -11,7 +11,7 @@ irandom_range(n1, n2)
 | `int` n1 | The lower range from which the random number will be selected |
 | `int` n2 | The upper range from which the random number will be selected |
 
-**Returns:** Real
+**Returns:** `int`
 
 ### Description:
 This function will return number from your selected lower range number to your selected upper range, it's similar like random_range but this will return whole number.

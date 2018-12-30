@@ -10,7 +10,7 @@ sign(n)
 |----------|------------|
 |    Real n    | The value to sign |
 
-**Returns:** Real
+**Returns:** `int`
 
 ### Description:
 This function returns whether a number is positive, negative or neither and returns 1, -1, 0 respectively.

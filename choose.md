@@ -3,14 +3,15 @@ _Randomly choose given parameter._
 
 ### Syntax:
 ```csharp
-choose(ObjArray)
+choose(item1, item2..)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `object[]` objArray    | The variables to choose |
+|    item1    | The variable to choose |
+|    item2    | Another variable to choose |
 
-**Returns:** One of the given arguments
+**Returns:** T
 
 ### Description:
 This function will randomly choose one of the given arguments, an input value can be string, integer, variable or constant. Its very usefull when you want spawn enemies in random angle or make game Rock–paper–scissors.

@@ -10,7 +10,7 @@ floor(val)
 |----------|------------|
 |    `double` val    | The value to round down |
 
-**Returns:** Real
+**Returns:** `int`
 
 ### Description:
 This function will round your number down, it's similar like `round();` but this will everytime round down.

@@ -10,7 +10,7 @@ irandom(n)
 |----------|------------|
 |    `int` n | The upper range from which the random number will be selected. |
 
-**Returns:** Real
+**Returns:** `int`
 
 ### Description:
 This function will return number from 0 to your choosen upper range, it's similar like `random(n);` but this will return whole number.

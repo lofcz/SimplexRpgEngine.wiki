@@ -3,14 +3,15 @@ _This function returns highest value from array._
 
 ### Syntax:
 ```csharp
-choose(values[])
+max(item1, item2..)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `int` values[]    | List of numbers to search in for highest value |
+|    `T` item1    | One of the numbers to search for highest value |
+|    `T` item2    | One of the numbers to search for highest value |
 
-**Returns:** Real
+**Returns:** `T`
 
 ### Description:
 This function will find highest value from array. 

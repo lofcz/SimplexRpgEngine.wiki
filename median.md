@@ -10,7 +10,7 @@ median(item1, item2, item3..);
 |----------|------------|
 |    item1    | First value to compare |
 |    item2    | Second value to compare |
-|    item2    | Another value to compare |
+|    item3    | Another value to compare |
 
 **Returns:** T
 

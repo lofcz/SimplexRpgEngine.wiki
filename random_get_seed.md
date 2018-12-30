@@ -6,7 +6,7 @@ _Returns current seed_
 random_get_seed()
 ```
 
-**Returns:** `Real`
+**Returns:** `int`
 
 ### Description:
 The seed reproduces a specific series of random events. Simply when you want create somethink random and want same generation use more times or share it with your friend, you can use seed number.

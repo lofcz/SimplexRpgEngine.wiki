@@ -3,15 +3,15 @@ _Returns the mean (average) of a set of real value arguments._
 
 ### Syntax:
 ```csharp
-mean(val1, val2..)
+mean(item1, item2..)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `val` 1 | First value to compare |
-|    `val` 2 | Another value to compare |
+|    `T` item1 | First value to compare |
+|    `T` item2 | Another value to compare |
 
-**Returns:** `double`
+**Returns:** `T`
 
 ### Description:
 This function works by adding up all the input values and then dividing them by their own number. 
@@ -19,7 +19,7 @@ This function works by adding up all the input values and then dividing them by 
 
 ### Example:
 ```csharp
-var mean = mean(3,8,5);
+var mean = mean(3,8,5); // return 5,333334
 ```
 This function return the mean (average) of a set of real value arguments (3,8,5).
 

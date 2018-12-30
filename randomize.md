@@ -6,7 +6,7 @@ _This function will sets a seed to random value_
 randomize()
 ```
 
-**Returns:** int
+**Returns:** `int`
 
 ### Description:
 This function will randomize your seed, so when you start your game more times, everytime your random values will not be the same.

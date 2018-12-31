@@ -31,7 +31,6 @@
 * [radtodeg](https://github.com/lofcz/SimplexRpgEngine/wiki/radtodeg)
 * [lengthdir_x](https://github.com/lofcz/SimplexRpgEngine/wiki/lengthdir_x)
 * [lengthdir_y](https://github.com/lofcz/SimplexRpgEngine/wiki/lengthdir_y)
-* [degtorad](https://github.com/lofcz/SimplexRpgEngine/wiki/degtorad)
 
 ### Rounding
 * [round](https://github.com/lofcz/SimplexRpgEngine/wiki/round)

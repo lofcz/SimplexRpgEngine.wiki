@@ -3,12 +3,12 @@ _Desc_
 
 ### Syntax:
 ```csharp
-arcsin(value)
+arcsin(x)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `double` value    | Value to arcsin |
+|    `double` x    | Value to arcsin |
 
 **Returns:** `double`
 

@@ -3,12 +3,12 @@ _Desc_
 
 ### Syntax:
 ```csharp
-arctan(value)
+arctan(x)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `double` value    | The value to arctan |
+|    `double` x    | The value to arctan |
 
 **Returns:** `double`
 

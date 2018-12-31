@@ -3,12 +3,12 @@ _Desc_
 
 ### Syntax:
 ```csharp
-log2(x)
+log2(n)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to log2 |
+|    `double` n    | The value to log2 |
 
 **Returns:** `double`
 

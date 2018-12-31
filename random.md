@@ -8,14 +8,14 @@ random(n)
 
 | Argument | Description|
 |----------|------------|
-|    `double` n | The upper range from which the random number will be selected. |
+|  n | The upper range from which the random number will be selected. |
 
 **Returns:** `double`
 
 ### Description:
-This function will return number from 0 to your choosen upper range, it can return number like 289,920834549666
+This function will return a number between a range of 0 and your chosen upper range. 
 
-_**NOTE:**_  _This function will return the same value every time the game is run afresh due to the fact that SimplexRpgEngine generates the same initial random seed every time to make debugging code a far easier task. To avoid this behaviour use randomize at the start of your game._
+_**NOTE:**_  _This function will return the same value every time the game is run due to the fact that SimplexRpgEngine generates the same initial random seed every time to make debugging code a far easier task. To avoid this behavior, use randomize at the start of your game._
 
 ### Example:
 ```csharp

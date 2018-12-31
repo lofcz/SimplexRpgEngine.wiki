@@ -1,5 +1,5 @@
 # randomize
-_This function will sets a seed to random value_
+_This function will set the game seed to a random value_
 
 ### Syntax:
 ```csharp
@@ -9,7 +9,7 @@ randomize()
 **Returns:** `int`
 
 ### Description:
-This function will randomize your seed, so when you start your game more times, everytime your random values will not be the same.
+This function will randomize your seed, so that each time you start your game, your random values will not be the same as previous times run.
 
 ### Example:
 ```csharp

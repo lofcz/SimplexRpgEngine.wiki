@@ -1,5 +1,5 @@
 # choose
-_Randomly choose given parameter._
+_Randomly choose given parameter_
 
 ### Syntax:
 ```csharp

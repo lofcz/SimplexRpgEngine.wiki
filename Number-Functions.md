@@ -43,7 +43,6 @@
 * [mean](https://github.com/lofcz/SimplexRpgEngine/wiki/mean)
 * [median](https://github.com/lofcz/SimplexRpgEngine/wiki/median)
 * [min](https://github.com/lofcz/SimplexRpgEngine/wiki/min)
-* [lerp](https://github.com/lofcz/SimplexRpgEngine/wiki/lerp)
 * [clamp](https://github.com/lofcz/SimplexRpgEngine/wiki/clamp)
 
 ### Misc

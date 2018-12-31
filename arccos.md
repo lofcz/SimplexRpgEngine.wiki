@@ -3,12 +3,12 @@ _Desc_
 
 ### Syntax:
 ```csharp
-arccos(value)
+arccos(x)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    `double` value    | The value to arccos |
+|    `double` x    | The value to arccos |
 
 **Returns:** `double`
 

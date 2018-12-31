@@ -1,5 +1,5 @@
 # sqrt
-_Returns the square root of val. Val cannot be a negative value._
+_Returns the square root of value. Value cannot be a negative value._
 
 ### Syntax:
 ```csharp

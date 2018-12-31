@@ -18,7 +18,7 @@ Desc
 
 ### Example:
 ```csharp
-degtorad(5); //0,087267
+degtorad(5); //return 0,087267
 ```
 Desc about code.
 

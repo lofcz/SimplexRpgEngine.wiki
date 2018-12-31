@@ -1,5 +1,5 @@
 # random
-_Returns random number from 0 to n_
+_Returns a random number from 0 to n_
 
 ### Syntax:
 ```csharp

@@ -8,7 +8,7 @@ mouse_check_button_pressed(button)
 
 | Argument | Description|
 |----------|------------|
-| `button` | The mouse button to being checked if is pressed |
+| `MouseButtons` button | The mouse button to being checked if is pressed |
 
 **Returns:** `bool`
 

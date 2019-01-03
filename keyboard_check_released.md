@@ -24,4 +24,4 @@ if (keyboard_check_released(Keys.A))
 ```
 When you use this code you can very clearly see that when you held down key A and then after some time release that key the object will move 20 pixels to the left side.
 
-Back to [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)
+Back to [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)

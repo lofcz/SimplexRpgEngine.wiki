@@ -21,7 +21,7 @@ if (mouse_check_button_released(MouseButtons.mb_left))
 {
     room_restart();
 }
-``
+```
 This code will restart your room when you release mouse.
 
 Back to [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)

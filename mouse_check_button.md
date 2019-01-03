@@ -8,7 +8,7 @@ mouse_check_button(button)
 
 | Argument | Description|
 |----------|------------|
-| `button` | The mouse button to being checked if is held down |
+| `MouseButtons` button | The mouse button to being checked if is held down |
 
 **Returns:** `bool`
 

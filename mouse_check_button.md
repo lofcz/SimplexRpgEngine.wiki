@@ -3,17 +3,17 @@ _Returns if mouse is being pressed and held down_
 
 ### Syntax:
 ```csharp
-mouse_check_button(mouse_button)
+mouse_check_button(button)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `mouse_button` | The mouse button to being checked if is held down |
+| `button` | The mouse button to being checked if is held down |
 
-**Returns:** `boolean`
+**Returns:** `bool`
 
 ### Description:
-This function will check if mouse button is being held down, it will return true or false. It's usefull when you are making shooting game and much more.
+This function will check if mouse button is being held down, it will return `true` or `false`. It's usefull when you are making shooting game and much more.
 
 ### Example:
 ```csharp

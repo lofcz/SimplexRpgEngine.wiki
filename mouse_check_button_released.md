@@ -8,7 +8,7 @@ mouse_check_button_released(button)
 
 | Argument | Description|
 |----------|------------|
-| `button` | The mouse button to being checked if is released |
+| `MouseButtons` button | The mouse button to being checked if is released |
 
 **Returns:** `bool`
 

@@ -3,17 +3,17 @@ _Returns if mouse is being pressed_
 
 ### Syntax:
 ```csharp
-mouse_check_button_pressed(mouse_button)
+mouse_check_button_pressed(button)
 ```
 
 | Argument | Description|
 |----------|------------|
-| `mouse_button` | The mouse button to being checked if is pressed |
+| `button` | The mouse button to being checked if is pressed |
 
-**Returns:** `boolean`
+**Returns:** `bool`
 
 ### Description:
-This function is like mouse_check_button but this will run code only once when you press mouse button.
+This function is like `mouse_check_button()` but this will run code only once when you press mouse button.
 
 ### Example:
 ```csharp

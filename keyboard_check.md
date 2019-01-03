@@ -17,7 +17,8 @@ This function will check if you held down your selected key and then run code ev
 
 ### Example:
 ```csharp
-if (keyboard_check(Keys.D)){
+if (keyboard_check(Keys.D))
+{
     Position.X += 10;
 }
 ```

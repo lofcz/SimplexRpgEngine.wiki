@@ -24,4 +24,4 @@ if (keyboard_check_pressed(Keys.R))
 ```
 This code will restart room when press key R.
 
-Back to [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)
+Back to [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)

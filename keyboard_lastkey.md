@@ -8,7 +8,7 @@ variable with last used key, you can use that for debugging and much more.
 
 ### Example:
 ```csharp
-Debug.WriteLine(keyboard_lastkey);
+show_debug_message(keyboard_lastkey.ToString());
 ```
 This code will write your last used key.
 

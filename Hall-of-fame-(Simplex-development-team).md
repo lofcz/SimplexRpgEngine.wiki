@@ -8,6 +8,11 @@ CEO, programmer, mastermind behind the project
 
 Author of many entries in manual of Simplex3
 
+### Cryo Eagle
+<img src="https://i.postimg.cc/zBWF4y1T/41976529-489138101601199-6364417341056352256-n.jpg" width="128" height="128"></img> 
+
+Author of over 100 entries in manual of Simplex3, code contributor. 
+
 
 ### Vašek "Václav" Valenta
 <img src="https://s3.postimg.cc/cfi2s5oub/image.jpg" width="128" height="128"></img>

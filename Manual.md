@@ -12,4 +12,5 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)
 * [Debug](https://github.com/lofcz/SimplexRpgEngine/wiki/Debug)
 * [Rooms](https://github.com/lofcz/SimplexRpgEngine/wiki/Rooms)
+* [Audio](https://github.com/lofcz/SimplexRpgEngine/wiki/Audio)
 * Particles

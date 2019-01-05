@@ -22,4 +22,5 @@ This function will find furthest object from given position
 GameObject furthestObj = instance_furthest(Position, typeof(oObjectToFind), false);
 ```
 This code will find furthest object named `oObjectToFind` and save it to local variable `GameObject` furthestObj.
+
 Back to [Instances](https://github.com/lofcz/SimplexRpgEngine/wiki/Instances)

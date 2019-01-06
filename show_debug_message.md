@@ -17,8 +17,8 @@ This function will show message in debug output when is called, so it's perfect 
 
 ### Example:
 ```csharp
-show_message_ext("Hello im your window","Window Bob", MessageBoxButtons.YesNoCancel);
+show_debug_message("Hello world from debug output !");
 ```
-The above code will popup message „Hello im your window“ and set caption of window „Window Bob“ and show buttons Yes, No, Cancel.
+The above code will show message in debug output „Hello world from debug output !“.
 
 Back to [Debug](https://github.com/lofcz/SimplexRpgEngine/wiki/Debug)

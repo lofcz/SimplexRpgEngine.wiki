@@ -17,7 +17,7 @@ This function will return currently using volume power for text synthetize to sp
 
 ### Example:
 ```csharp
-int Vol = synth_get_volume(); 
+int vol = synth_get_volume(); 
 ```
 This above code will show you your currently used volume power.
 

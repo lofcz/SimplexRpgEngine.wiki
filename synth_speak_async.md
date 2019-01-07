@@ -10,7 +10,7 @@ synth_speak_async(text)
 |----------|-------------|
 | `string` text | The string to synthetize |
 
-**Returns:** N/A
+**Returns:** `void`
 
 
 

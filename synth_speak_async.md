@@ -20,7 +20,7 @@ This function synthetize text to speech, it's like `synth_speak();` but this don
 
 ### Example:
 ```csharp
-synth_speak("Hello, im really speaking."); 
+synth_speak_async("Hello, im really speaking."); 
 ```
 This above code will say „Hello, im really speaking“
 

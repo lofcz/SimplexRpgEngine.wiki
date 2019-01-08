@@ -1,5 +1,5 @@
 # floor
-_This function will everytime round down._
+_This function will round an input decimal down._
 
 ### Syntax:
 ```csharp
@@ -13,7 +13,7 @@ floor(val)
 **Returns:** `int`
 
 ### Description:
-This function will round your number down, it's similar like `round();` but this will everytime round down.
+This function will round an input decimal down, it is similar to `round();` but instead will always round down compared to the nearest whole number.
 
 ### Example:
 ```csharp

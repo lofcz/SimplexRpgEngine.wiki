@@ -25,4 +25,4 @@ move_towards_point(new Vector2(2, 0), 4);
 ```
 The above code will move GameObject to left upper corner.
 
-Back to [Movements](https://github.com/lofcz/SimplexRpgEngine/wiki/Movements)
+Back to [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)

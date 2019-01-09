@@ -1,4 +1,4 @@
-# round
+# lerp
 _This function will return a percentage of the sum of two inputs_
 
 ### Syntax:
@@ -17,7 +17,13 @@ Lerp(float a, float b, float amt)
 ### Description:
 This function will return a value which is the stated percentage of the sum of two input float values. It can be used to predict movement in a within a program.
 
-### Example:
+### Example 1:
+```csharp
+float tax = lerp(income, -expenses, 0.1)
+```
+This will set float tax to ten percent of net income in a game of finances for example.
+
+### Example 2:
 ```csharp
 float xFuture = lerp(x, x+hspeed, room_speed/2)
 ```

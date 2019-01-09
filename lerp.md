@@ -15,7 +15,7 @@ lerp(float a, float b, float amt)
 **Returns:** `float`
 
 ### Description:
-This function will return a value which is the stated percentage of the sum of two input float values. It can be used to predict movement in a within a program.
+This function will return a value which is the stated percentage of the sum of two input float values. It can be used to predict movement within a program.
 
 ### Example 1:
 ```csharp

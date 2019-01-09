@@ -19,7 +19,7 @@ This function will return the closest middle value from an unlimited list of inp
 
 ### Example:
 ```csharp
-median(15, 22, 66); //return 22
+var medianValue = median(15, 22, 66); //return 22
 ```
 This function will find the middle of values 15, 22, 66, and will return 22 because this value is the closest middle of all 3 values.
 

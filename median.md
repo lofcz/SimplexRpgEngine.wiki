@@ -21,6 +21,6 @@ This function will return the closest middle value from an unlimited list of inp
 ```csharp
 var medianValue = median(15, 22, 66); //return 22
 ```
-This function will find the middle of values 15, 22, 66, and will return 22 because this value is the closest middle of all 3 values.
+This function will find the closest middle value of 15, 22, and 66, and will set var medianValue to 22 because this value is the closest middle of all 3 values.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

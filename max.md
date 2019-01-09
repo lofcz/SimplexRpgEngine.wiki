@@ -1,5 +1,5 @@
 # max
-_This function returns the highest value from an array._
+_This function returns the highest value from a list of inputs._
 
 ### Syntax:
 ```csharp
@@ -14,11 +14,11 @@ max(item1, item2..)
 **Returns:** `T`
 
 ### Description:
-This function will find the highest value from an array. 
+This function will find the highest value from a list of inputs. 
 
 ### Example:
 ```csharp
-var maxValue = array1(5, 33, 40, 99, 10); //return 99
+var maxValue = max(5, 33, 40, 99, 10); //return 99
 ```
 This code will set var maxValue to the highest value in array1, of course it will return 99.
 

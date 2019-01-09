@@ -1,5 +1,5 @@
 # sqrt
-_Returns the square root of value. Value cannot be a negative value._
+_Returns the square root of the input value. Value cannot be a negative value._
 
 ### Syntax:
 ```csharp
@@ -13,13 +13,13 @@ sqrt(x)
 **Returns:** `double`
 
 ### Description:
-When you multiplies number by itself like 5 * 5 = 25 you can make it reverse with sqrt because it will find the root value.
+Takes the square root of an input and returns it. The input value cannot be a negative value and should be checked before obtaining the square root by using the `sign()` function.
 
 
 ### Example:
 ```csharp
-sqrt(25); //return 5
+var squareRootValue = sqrt(25); //return 5
 ```
-This code will find root number from value 25, of course it will return 5.
+This code will set var squareRootValue to the squareroot of 25 which is 5.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

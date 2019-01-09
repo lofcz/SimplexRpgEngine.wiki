@@ -14,7 +14,7 @@ max(item1, item2..)
 **Returns:** `T`
 
 ### Description:
-This function will find the highest value from a list of inputs. 
+This function will return the highest value from a list of inputs. 
 
 ### Example:
 ```csharp

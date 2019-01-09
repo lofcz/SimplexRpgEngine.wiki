@@ -3,7 +3,7 @@ _This function will return a percentage of the sum of two inputs_
 
 ### Syntax:
 ```csharp
-Lerp(float a, float b, float amt)
+lerp(float a, float b, float amt)
 ```
 
 | Argument | Description|
@@ -12,7 +12,7 @@ Lerp(float a, float b, float amt)
 |    `float` b    | The second number to add |
 |    `float` amt    | The percentage to return |
 
-**Returns:** `int`
+**Returns:** `float`
 
 ### Description:
 This function will return a value which is the stated percentage of the sum of two input float values. It can be used to predict movement in a within a program.

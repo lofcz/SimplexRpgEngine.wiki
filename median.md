@@ -1,5 +1,5 @@
 # median
-_Returns middle number from input values_
+_Returns the closest middle number from input values_
 
 ### Syntax:
 ```csharp
@@ -15,13 +15,12 @@ median(item1, item2, item3..);
 **Returns:** T
 
 ### Description:
-This function will return middle value from input, you can have as many arguments as you require the function will find 
-closest argument to middle.
+This function will return the closest middle value from an unlimited list of inputs.
 
 ### Example:
 ```csharp
 median(15, 22, 66); //return 22
 ```
-This function will find the middle of values 15, 22, 66, of course it will return 22 because this value is closest to middle.
+This function will find the middle of values 15, 22, 66, and will return 22 because this value is the closest middle of all 3 values.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

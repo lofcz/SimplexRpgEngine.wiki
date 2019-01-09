@@ -29,4 +29,4 @@ float xFuture = lerp(x, x+hspeed, room_speed/2)
 ```
 This code will set float xFuture to the predicted x position of an object after half a second of gameplay. This can be useful for online games to reduce visual lag as well as for smarter enemy AI.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [interpolations](https://github.com/lofcz/SimplexRpgEngine/wiki/interpolations)

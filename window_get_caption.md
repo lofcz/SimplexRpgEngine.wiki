@@ -19,4 +19,4 @@ show_debug_message(win_caption);
 ```
 The above code will return caption of currently using window.
 
-Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)
+Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

@@ -8,7 +8,7 @@ window_set_colour(c)
 
 | Argument | Description|
 |----------|------------|
-| `COlor` c | Custom colour of window |
+| `Color` c | Custom colour of window |
 
 **Returns:** `void`
 

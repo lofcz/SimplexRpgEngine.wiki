@@ -14,8 +14,8 @@ Return X position of window where is this code running.
 
 ### Example:
 ```csharp
-int win_X = window_get_x();
-show_debug_message(win_X.ToString());
+int win_y = window_get_x();
+show_debug_message(win_y.ToString());
 ```
 The above code will save X position to `int` win_X.
 

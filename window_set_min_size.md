@@ -3,9 +3,12 @@ _Sets window min size_
 
 ### Syntax:
 ```csharp
-window_set_min_size()
+window_set_min_size(size)
 ```
 
+| Argument | Description |
+|----------|-------------|
+| `Size` size | What size should be set |
 
 **Returns:** `void`
 

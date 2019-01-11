@@ -12,6 +12,7 @@ window_has_focus()
 Returns if window is focused, can be used for pausing game when minimalizing the window.
 
 ### Example:
+``` csharp
 bool focus = window_has_focus();
 show_debug_message(focus.ToString());
 ```

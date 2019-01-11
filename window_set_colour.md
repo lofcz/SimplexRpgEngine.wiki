@@ -21,4 +21,5 @@ window_set_colour(new Microsoft.Xna.Framework.Color(80, 100, 100));
 ```
 
 The above code will set window color to RGBA 80, 100, 100.
+
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

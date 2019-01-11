@@ -10,7 +10,7 @@ window_get_x();
 **Returns:** `int`
 
 ### Description:
-Return X position of window
+Return X position of window where is this code running.
 
 ### Example:
 ```csharp

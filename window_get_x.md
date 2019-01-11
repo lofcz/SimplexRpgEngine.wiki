@@ -1,0 +1,22 @@
+# window_center
+_Returns X position of window_
+
+### Syntax:
+```csharp
+window_get_x();
+```
+
+
+**Returns:** `int`
+
+### Description:
+Return X position of window
+
+### Example:
+```csharp
+int win_X = window_get_x();
+show_debug_message(win_X.ToString());
+```
+The above code will save X position to `int` win_X.
+
+Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

@@ -3,9 +3,12 @@ _Sets window max size_
 
 ### Syntax:
 ```csharp
-window_set_max_size()
+window_set_max_size(size)
 ```
 
+| Argument | Description |
+|----------|-------------|
+| `Size` size | What size should be set |
 
 **Returns:** `void`
 

@@ -1,4 +1,4 @@
-# room_goto_previous
+# room_restart
 _Restart currently used room_
 
 ### Syntax:

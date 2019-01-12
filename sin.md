@@ -14,7 +14,7 @@ sin(x)
 
 ### Description:
 In a right angled triangle `sin(x)` = Opposite / Hypotenuse.
-If you want to use degrees instead of radians. use function `dsin()`.
+If you want to use degrees instead of radians use function `dsin()`.
 
 ### Example:
 ```csharp

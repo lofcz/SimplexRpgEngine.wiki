@@ -1,5 +1,5 @@
 # sin
-_Desc_
+Returns the sine of value in radians
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,18 @@ sin(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to sin |
+|    `double` x    | The angle in radians to sin |
 
 **Returns:** `double`
 
 ### Description:
-Desc
+In a right angled triangle sin(x) = Opposite / Hypotenuse.
 
 
 ### Example:
 ```csharp
-sin(5); //return -0,958924
+value = sin(pi);
 ```
-Desc about code.
+This will set value to 0
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

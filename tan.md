@@ -16,7 +16,7 @@ tan(x)
 In a right angled triangle `tan(x)` = Opposite / Adjacent.
 If you want to use degrees instead of radians use function `dtan()`.
 
-_This function will accept any number excpept pi/2 plus multiples of pi. In that case the function return error due to returning infinity._
+_This function will accept any number excpept pi/2 plus-minus multiples of pi. In that case the function return error due to returning infinity._
 
 ### Example:
 ```csharp

@@ -8,7 +8,7 @@ sin(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The angle in radians to sin |
+|    `double` x    | The angle in radians to sine |
 
 **Returns:** `double`
 

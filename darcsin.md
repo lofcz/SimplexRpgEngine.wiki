@@ -13,7 +13,7 @@ darcsin(x)
 **Returns:** `double`
 
 ### Description:
-This function returns the inverse sine of x in degrees. Any value other than between -1 and 1 returns NaN. If you want to return radians instead of degrees use function `arcsin()`.
+This function returns the inverse sine of `x` in degrees. Any value other than between -1 and 1 returns NaN. If you want to return radians instead of degrees use function `arcsin()`.
 
 
 ### Example:
@@ -21,13 +21,13 @@ This function returns the inverse sine of x in degrees. Any value other than bet
 double value;
 value = darcsin(-1);
 ```
-This code will set value to 90.
+This code will set `value` to -88.99.
 
 ### Example 2:
 ```csharp
 double value;
 value = darcsin(5);
 ```
-This code will set value to NaN.
+This code will set `value` to NaN.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

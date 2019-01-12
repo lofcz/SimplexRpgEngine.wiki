@@ -19,14 +19,14 @@ If you want to use radians instead of degrees use function `sin()`.
 ### Example:
 ```csharp
 double value;
-value = dsin(90)
+value = dsin(90);
 ```
 This code will set `value` to 1.
 
 ### Example:
 ```csharp
 double value;
-value = dsin(-245)
+value = dsin(-245);
 ```
 This code will set `value` to 0,906308.
 

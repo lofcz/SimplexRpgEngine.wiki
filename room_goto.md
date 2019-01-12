@@ -13,7 +13,7 @@ room_goto(room)
 **Returns:** `void`
 
 ### Description:
-This function is for making more levels and more complex games where will be more rooms, this function is able to go in specified room.
+This function is for making more levels and more complex games where will be more rooms, this function is able to move player to another level.
 
 ### Example:
 ```csharp

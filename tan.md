@@ -20,7 +20,6 @@ _This function will accept any number excpept pi/2 plus multiples of pi. In that
 
 ### Example:
 ```csharp
-double x;
 double value;
 value = tan(5);
 ```

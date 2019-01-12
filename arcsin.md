@@ -1,5 +1,5 @@
 # arcsin
-Returns the inverse sine of value
+Returns the inverse sine of value in radians
 
 ### Syntax:
 ```csharp

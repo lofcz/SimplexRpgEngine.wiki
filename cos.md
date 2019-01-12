@@ -13,7 +13,7 @@ cos(x)
 **Returns:** `double`
 
 ### Description:
-In a right angled triangle `sin(x)` = Adjacent / Hypotenuse.
+In a right angled triangle `cos(x)` = Adjacent / Hypotenuse.
 If you want to use degrees instead of radians use function `dcos()`.
 
 ### Example:

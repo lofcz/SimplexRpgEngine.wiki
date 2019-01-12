@@ -18,8 +18,13 @@ In a right angled triangle sin(x) = Opposite / Hypotenuse.
 
 ### Example:
 ```csharp
-value = sin(pi);
+double x
+double value
+if (sin(x) > 0){
+    value = 1;
+}
+;
 ```
-This will set value to 0
+This code will set value to 1, if the angle x is between 0 and 180 degrees.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

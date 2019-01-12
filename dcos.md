@@ -19,14 +19,14 @@ If you want to use radians instead of degrees use function `cos()`.
 ### Example:
 ```csharp
 double value;
-value = dcos(-90)
+value = dcos(-90);
 ```
 This code will set `value` to 0.
 
 ### Example:
 ```csharp
 double value;
-value = dcos(320)
+value = dcos(320);
 ```
 This code will set `value` to 0,766045.
 

@@ -20,13 +20,13 @@ This function returns the inverse tangent of x in radians. If you want to return
 double value;
 value = arctan(-1);
 ```
-This code will set value to -0,785398
+This code will set `value` to -0,785398
 
 ### Example 2:
 ```csharp
 double value;
 value = arctan(52);
 ```
-This code will set value to 1,551568
+This code will set `value` to 1,551568
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

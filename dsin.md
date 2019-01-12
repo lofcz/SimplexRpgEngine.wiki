@@ -18,13 +18,17 @@ If you want to use radians instead of degrees use function `sin()`.
 
 ### Example:
 ```csharp
-double x;
 double value;
-if (dsin(x) > 0){
-    value = 1;
-}
+value = dsin(90)
 ```
-This code will set `value` to 1, if the angle `x` is between 0 and 180 degrees.
+This code will set `value` to 1.
+
+### Example:
+```csharp
+double value;
+value = dsin(-245)
+```
+This code will set `value` to 0,906308.
 
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

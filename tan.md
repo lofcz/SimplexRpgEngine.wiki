@@ -24,6 +24,6 @@ double x;
 double value;
 value = tan(5);
 ```
-This code will set value to -3,380515.
+This code will set `value` to -3,380515.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

@@ -14,7 +14,7 @@ cos(x)
 
 ### Description:
 In a right angled triangle `sin(x)` = Adjacent / Hypotenuse.
-If you want to use degrees instead of radians. use function `dcos()`.
+If you want to use degrees instead of radians use function `dcos()`.
 
 ### Example:
 ```csharp

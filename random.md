@@ -8,7 +8,7 @@ random(n)
 
 | Argument | Description|
 |----------|------------|
-| `double` n | The upper range from which the random number will be selected. |
+| `double` n | The upper range from which the random number will be selected |
 
 **Returns:** `double`
 

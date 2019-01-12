@@ -13,7 +13,7 @@ arcsin(x)
 **Returns:** `double`
 
 ### Description:
-This function returns the inverse sine of x in radians. Any value other than between -1 and 1 returns NaN. If you want to return degrees instead of radians. use function `radtodeg()`.
+This function returns the inverse sine of x in radians. Any value other than between -1 and 1 returns NaN. If you want to return degrees instead of radians. use function `darcsin()`.
 
 ### Example:
 ```csharp

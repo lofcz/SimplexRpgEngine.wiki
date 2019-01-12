@@ -1,5 +1,5 @@
 # cos
-_Desc_
+Returns the cosine of value in radians
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,22 @@ cos(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to cos |
+|    `double` x    | The angle in radians to cosine |
 
 **Returns:** `double`
 
 ### Description:
-Desc
-
+In a right angled triangle `sin(x)` = Adjacent / Hypotenuse.
+If you want to use degrees instead of radians. use function `dcos()`.
 
 ### Example:
 ```csharp
-cos(5); //return 0,283663
+double x;
+double value;
+if (cos(x) == 1){
+    value = 1;
+}
 ```
-Desc about code.
+This code will set `value` to 1, if the angle `x` is 0 or pi radians.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

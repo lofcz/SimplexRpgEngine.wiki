@@ -24,7 +24,7 @@ This function will draw specified circle in game.
 
 ### Example:
 ```csharp
-synth_speak_async("Hello, im really speaking."); 
+draw_circle(Position,20,true);
 ```
 Above code will draw primitive circle with radius 20px.
 

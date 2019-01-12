@@ -18,8 +18,8 @@ In a right angled triangle sin(x) = Opposite / Hypotenuse.
 
 ### Example:
 ```csharp
-double x
-double value
+double x;
+double value;
 if (sin(x) > 0){
     value = 1;
 }

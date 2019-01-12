@@ -23,7 +23,6 @@ double value
 if (sin(x) > 0){
     value = 1;
 }
-;
 ```
 This code will set value to 1, if the angle x is between 0 and 180 degrees.
 

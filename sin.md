@@ -13,7 +13,7 @@ sin(x)
 **Returns:** `double`
 
 ### Description:
-In a right angled triangle sin(x) = Opposite / Hypotenuse.
+In a right angled triangle `sin(x)` = Opposite / Hypotenuse.
 
 
 ### Example:
@@ -24,6 +24,6 @@ if (sin(x) > 0){
     value = 1;
 }
 ```
-This code will set value to 1, if the angle x is between 0 and 180 degrees.
+This code will set `value` to 1, if the angle `x` is between 0 and 180 degrees.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

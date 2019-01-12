@@ -13,7 +13,7 @@ arctan(x)
 **Returns:** `double`
 
 ### Description:
-This function returns the inverse tangent of x in radians. If you want to return degrees instead of radians use function `darctan()`.
+This function returns the inverse tangent of `x` in radians. If you want to return degrees instead of radians use function `darctan()`.
 
 ### Example:
 ```csharp

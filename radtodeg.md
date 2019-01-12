@@ -1,5 +1,5 @@
 # radtodeg
-_Desc_
+Converts given value in radians to degrees.
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,18 @@ radtodeg(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to radtodeg |
+|    `double` x    | The angle in radians |
 
 **Returns:** `double`
 
 ### Description:
-Desc
-
+This function converts given `x` in radians to degrees.
 
 ### Example:
 ```csharp
-radtodeg(5); //return 286,478913
+double value;
+value = radtodeg(-0.628);
 ```
-Desc about code.
+This function will set `value` to -35,98175.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

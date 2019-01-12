@@ -28,4 +28,4 @@ synth_speak_async("Hello, im really speaking.");
 ```
 Above code will draw primitive circle with radius 20px.
 
-Back to [Synth](https://github.com/lofcz/SimplexRpgEngine/wiki/synth)
+Back to [Shapes](https://github.com/lofcz/SimplexRpgEngine/wiki/shapes)

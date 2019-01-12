@@ -19,7 +19,7 @@ _**NOTE:**_  _This function will return the same value every time the game is ru
 
 ### Example:
 ```csharp
-direction = random(360);
+double direction = random(360);
 ```
 This code will return random direction from angle 0° to angle 360°.
 

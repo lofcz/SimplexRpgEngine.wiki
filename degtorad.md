@@ -1,5 +1,5 @@
 # degtorad
-_Desc_
+Converts given value in degrees to radians.
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,18 @@ degtorad(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to degtorad |
+|    `double` x    | The angle in degrees |
 
 **Returns:** `double`
 
 ### Description:
-Desc
-
+This function converts given `x` in degrees to radians.
 
 ### Example:
 ```csharp
-degtorad(5); //return 0,087267
+double value;
+value = degtorad(90);
 ```
-Desc about code.
+This function will set `value` to 1,570797, which is equal to pi/2.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

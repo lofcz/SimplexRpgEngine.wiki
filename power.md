@@ -34,8 +34,8 @@ This code set `value` to 16.
 ### Example 3:
 ```csharp
 double value;
-value = power(16, -2);
+value = power(16, 0.5);
 ```
-This code set `value` to 0,003907.
+This code set `value` to 4.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

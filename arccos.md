@@ -1,5 +1,5 @@
 # arccos
-Returns the inverse cosine of value in radians
+_Returns the inverse cosine of value in radians_
 
 ### Syntax:
 ```csharp

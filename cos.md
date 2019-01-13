@@ -24,6 +24,6 @@ if (cos(x) == 1){
     value = 1;
 }
 ```
-This code will set `value` to 1, if the angle `x` is 0 or pi radians.
+This code will set `value` to 1, if the angle `x` is equal to 0 or pi radians.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

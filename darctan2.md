@@ -24,7 +24,7 @@ value = darctan2(1, -1);
 ```
 This code set `value` to //NF.
 
-### Example:
+### Example 2:
 ```csharp
 double value;
 value = darctan2(1, 0);

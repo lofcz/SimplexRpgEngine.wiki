@@ -1,5 +1,5 @@
 # exp
-This function will return Euler's Number power n-times 
+_This function will return Euler's Number power n-times_
 
 ### Syntax:
 ```csharp

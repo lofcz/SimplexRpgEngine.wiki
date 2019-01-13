@@ -13,7 +13,7 @@ exp(n)
 **Returns:** `double`
 
 ### Description:
-This is function e power `n`, where e is _Euler's Number_ - approximately 2.718281828 and `n` is the number of times e will multiply itself. So function `exp(3)` is equal to e*e*e.
+This is function e power `n`, where e is _Euler's Number_ - approximately 2.718281828 and `n` is the number of times e will multiply itself.
 
 ### Example:
 ```csharp

@@ -1,5 +1,5 @@
 # arctan2
-__
+_Calculates the inverse tangent and returns an angle in radians_
 
 ### Syntax:
 ```csharp

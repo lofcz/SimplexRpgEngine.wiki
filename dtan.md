@@ -1,5 +1,5 @@
 # dtan
-Returns the tangent of value in degrees
+_Returns the tangent of value in degrees_
 
 ### Syntax:
 ```csharp

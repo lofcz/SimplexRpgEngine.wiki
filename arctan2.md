@@ -14,7 +14,7 @@ arctan2(x, y)
 **Returns:** `double`
 
 ### Description:
-This function returns the inverse tangent of an angle y/x in radians, where `y` is the opposite side of triangle and `x` is the adjacent side of triangle. If you want to return degrees instead of radians use function `darctan2()`.
+This function returns the inverse tangent of y/x in radians, where `y` is the opposite side of triangle and `x` is the adjacent side of triangle. If you want to return degrees instead of radians use function `darctan2()`.
 
 
 ### Example:

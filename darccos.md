@@ -21,7 +21,7 @@ This function returns the inverse cosine of `x` in degrees. Any value other than
 double value;
 value = darccos(0);
 ```
-This code will set `value` to 180.
+This code will set `value` to 90.
 
 ### Example 2:
 ```csharp

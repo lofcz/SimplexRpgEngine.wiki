@@ -13,7 +13,7 @@ log10(n)
 **Returns:** `double`
 
 ### Description:
-The function asks: "How many times number 10 must be powered by to equal `n`?" For example, function log10(1000) will return 3, Because 10x10x10 = 1000.
+The function asks: "How many times number 10 must be powered by to equal `n`?" For example, function log10(1000) will return 3, because 10x10x10 = 1000.
 
 ### Example:
 ```csharp

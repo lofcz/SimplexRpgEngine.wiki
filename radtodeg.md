@@ -1,5 +1,5 @@
 # radtodeg
-Converts given value in radians to degrees.
+_Converts given value in radians to degrees._
 
 ### Syntax:
 ```csharp

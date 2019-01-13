@@ -1,5 +1,5 @@
 # arctan
-Returns the inverse tangent of value in radians
+_Returns the inverse tangent of value in radians_
 
 ### Syntax:
 ```csharp

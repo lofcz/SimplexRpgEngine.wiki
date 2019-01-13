@@ -1,5 +1,5 @@
 # tan
-Returns the tangent of value in radians
+_Returns the tangent of value in radians_
 
 ### Syntax:
 ```csharp

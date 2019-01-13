@@ -8,7 +8,7 @@ log2(n)
 
 | Argument | Description|
 |----------|------------|
-|    `double` n    | The value to log2 |
+|    `double` n    | The input value |
 
 **Returns:** `double`
 

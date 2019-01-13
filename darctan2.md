@@ -1,5 +1,5 @@
 # darctan2
-Calculate the inverse tangent and returns an angle in degrees
+_Calculate the inverse tangent and returns an angle in degrees_
 
 ### Syntax:
 ```csharp

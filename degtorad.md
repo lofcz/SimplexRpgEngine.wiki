@@ -1,5 +1,5 @@
 # degtorad
-Converts given value in degrees to radians.
+_Converts given value in degrees to radians._
 
 ### Syntax:
 ```csharp

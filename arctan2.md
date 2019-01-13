@@ -1,9 +1,9 @@
 # arctan2
-_Calculate the inverse tangent and returns an angle in radians_
+__
 
 ### Syntax:
 ```csharp
-arctan2(x, y)
+arctan2(x, n)
 ```
 
 | Argument | Description|
@@ -24,7 +24,7 @@ value = arctan2(1, -1);
 ```
 This code set `value` to 2,356195.
 
-### Example:
+### Example 2:
 ```csharp
 double value;
 value = arctan2(1, 0);

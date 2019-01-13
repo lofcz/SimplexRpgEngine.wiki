@@ -1,5 +1,5 @@
 # darcsin
-Returns the inverse sine of value in degrees
+_Returns the inverse sine of value in degrees_
 
 ### Syntax:
 ```csharp

@@ -36,6 +36,6 @@ This code set `value` to 16.
 double value;
 value = power(10, -2);
 ```
-This code set `value` to 0.01.
+This code set `value` to 0,01.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

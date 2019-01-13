@@ -13,14 +13,14 @@ log2(n)
 **Returns:** `double`
 
 ### Description:
-The function asks: "How many times number 2 must be powered by to equal `n`?" For example, function log2(4) will return 2. Because 2 multiplied **2** times is equal to 4.
+The function asks: "How many times number 2 must be powered by to equal `n`?" For example, function log2(4) will return 2. Because 2x2 = 4.
 
 ### Example:
 ```csharp
 double value;
 value = log2(16);
 ```
-This code will set `value` to 4, beacuse 2 multiplied **4** times is equal to `16`.
+This code will set `value` to 4, beacuse 2x2x2x2 = 16.
 
 ### Example 2:
 ```csharp

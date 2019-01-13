@@ -1,5 +1,5 @@
 # darctan
-Returns the inverse tangent of value in degrees
+_Returns the inverse tangent of value in degrees_
 
 ### Syntax:
 ```csharp

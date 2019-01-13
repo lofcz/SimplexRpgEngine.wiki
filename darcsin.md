@@ -21,7 +21,7 @@ This function returns the inverse sine of `x` in degrees. Any value other than b
 double value;
 value = darcsin(-1);
 ```
-This code will set `value` to -88.99.
+This code will set `value` to -89,992868.
 
 ### Example 2:
 ```csharp

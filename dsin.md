@@ -1,5 +1,5 @@
 # dsin
-Returns the sine of value in degrees
+_Returns the sine of value in degrees_
 
 ### Syntax:
 ```csharp

@@ -1,5 +1,5 @@
 # darctan
-_Desc_
+Returns the inverse tangent of value in degrees
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,26 @@ darctan(x)
 
 | Argument | Description|
 |----------|------------|
-|    `double` x    | The value to darctan |
+|    `double` x    | The angle in degrees to inverse tangent |
 
 **Returns:** `double`
 
 ### Description:
-Desc
+This function returns the inverse tangent of `x` in degrees. If you want to return radians instead of degrees use function `arctan()`.
 
 
 ### Example:
 ```csharp
-darctan(5); //return 87045,942769
+double value;
+value = darctan(-1);
 ```
-Desc about code.
+This code will set `value` to -44,999999.
+
+### Example 2:
+```csharp
+double value;
+value = darctan(52);
+```
+This code will set `value` to 88,898294.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

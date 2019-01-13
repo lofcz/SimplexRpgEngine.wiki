@@ -1,5 +1,5 @@
 # cos
-Returns the cosine of value in radians
+_Returns the cosine of value in radians_
 
 ### Syntax:
 ```csharp

@@ -13,7 +13,7 @@ ln(n)
 **Returns:** `double`
 
 ### Description:
-Desc
+
 
 ### Example:
 ```csharp

@@ -1,5 +1,5 @@
 # darccos
-Returns the inverse cosine of value in degrees
+_Returns the inverse cosine of value in degrees_
 
 ### Syntax:
 ```csharp

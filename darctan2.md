@@ -22,13 +22,13 @@ This function returns the inverse tangent of y/x in degrees, where `y` is the op
 double value;
 value = darctan2(1, -1);
 ```
-This code set `value` to //NF.
+This code set `value` to 2.356195.
 
 ### Example 2:
 ```csharp
 double value;
 value = darctan2(1, 0);
 ```
-This code set `value` to //NF.
+This code set `value` to 1.570797.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

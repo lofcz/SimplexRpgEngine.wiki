@@ -22,20 +22,20 @@ This function returns the number `x` multiplied by itself `n`-times. For example
 double value;
 value = power(5, 3);
 ```
-This code set `value` to 125.
+This code sets `value` to 125.
 
 ### Example 2:
 ```csharp
 double value;
 value = power(-4, 2);
 ```
-This code set `value` to 16.
+This code sets `value` to 16.
 
 ### Example 3:
 ```csharp
 double value;
 value = power(10, -2);
 ```
-This code set `value` to 0,01.
+This code sets `value` to 0.01.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

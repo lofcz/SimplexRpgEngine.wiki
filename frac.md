@@ -13,7 +13,7 @@ frac(n)
 **Returns:** `double`
 
 ### Description:
-This function will return fractional part of n - that is the part behind the decimal dot.
+This function will return fractional part of `n` — that is the part behind the decimal dot.
 
 ### Example:
 ```csharp

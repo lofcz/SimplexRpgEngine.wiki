@@ -16,7 +16,7 @@ irandom_range(n1, n2)
 ### Description:
 This function will return a random number from your selected lower range number to your selected upper range, it is similar to `random_range`, but this will return a whole number rather than a decimal.
 
-_**NOTE:**_  _This function will return the same value every time the game is run due to the fact that SimplexRpgEngine generates the same initial random seed every time to make debugging code a far easier task. To avoid this behavior, use `randomize()` at the start of your game._
+_**NOTE:**_  _This function will return the same value every time the game is run due to the fact that SimplexRpgEngine generates the same initial random seed every time to make debugging code a far easier task. To avoid this behavior, use [`randomize()`](https://github.com/lofcz/SimplexRpgEngine/wiki/randomize) at the start of your game._
 
 ### Example:
 ```csharp

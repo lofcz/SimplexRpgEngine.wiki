@@ -24,4 +24,10 @@ lengthdir_x(5,50); //return 3,213939
 ```
 This function returns 3.213939, so the x coordinate of that point in a distance `5` and in the dircetion `50`, is x + `3,213939`
 
+### Example 2:
+```csharp
+instance_create(x + lengthdir_x(32, 90), y + lengthdir_y(32, 90), oTree);
+```
+This function will create object `oTree` at distance `32` in direction `90`.
+
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

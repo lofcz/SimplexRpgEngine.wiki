@@ -1,5 +1,5 @@
 # lengthdir_x
-_Desc_
+_Returns the horizontal x-component of the vector_
 
 ### Syntax:
 ```csharp
@@ -14,13 +14,14 @@ lengthdir_x(len, dir)
 **Returns:** `double`
 
 ### Description:
-Desc
+This function returns the x-component of the given vector. Imagine a circle around your starting position and then imagine a point anywhere on that circle. This point is in a distance `len` from starting position and in a direction `dir`. This function will return the relative positon of an x coordinate from your starting position.
 
+_This function, when used with `lengthdir_y`, gets the position of that point on the circle to be used in code by the instance._
 
 ### Example:
 ```csharp
 lengthdir_x(5,50); //return 3,213939
 ```
-Desc about code.
+This function returns 3.213939, so the x coordinates of that point in a distance `5` and in the dircetion `50`, is x + `3,213939`
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

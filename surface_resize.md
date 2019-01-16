@@ -23,4 +23,4 @@ surface_resize(ref surf, 2048, 2048);
 ```
 This code will recreate the surface called `surf` and set width and height to 2048.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

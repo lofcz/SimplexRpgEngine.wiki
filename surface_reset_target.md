@@ -19,4 +19,4 @@ surface_reset_target();
 ```
 This code exits drawing to surfaces and sets all drawing back to the default screen.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

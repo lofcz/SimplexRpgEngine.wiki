@@ -22,4 +22,4 @@ RenderTarget2D surf = surface_create(1024, 1024);
 ```
 This code will create a new surface that is 1024 pixels wide and 1024 pixels high and assign the index variable `surf`.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

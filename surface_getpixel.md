@@ -12,7 +12,7 @@ surface_getpixel(surface_id, x, y)
 |    `int` x    | The x position on the surface |
 |    `int` y    | The y position on the surface |
 
-**Returns:** `color`
+**Returns:** `Color`
 
 ### Description:
 This function returns the color of a specific pixel from a surface, using the coordinates `x, y`.

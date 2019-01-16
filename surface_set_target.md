@@ -21,4 +21,4 @@ surface_set_target(surf);
 ```
 This code will set all further drawing to the surface called `surf`.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

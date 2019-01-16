@@ -22,6 +22,6 @@ _This function, when used with `lengthdir_y`, gets the position of that point on
 ```csharp
 lengthdir_x(5,50); //return 3,213939
 ```
-This function returns 3.213939, so the x coordinate of that point in a distance `5` and in the dircetion `50`, is x + `3,213939`
+This function returns 3.213939, so the x coordinate of that point in a distance `5` and in the dircetion `50`, is x + `3,213939`.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

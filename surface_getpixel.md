@@ -21,8 +21,8 @@ _Note: This function is extremely slow and may cause a pause in your game._
 
 ### Example:
 ```csharp
-surface_getpixel(surf, 128, 128);
+Color col = surface_getpixel(surf, 128, 128);
 ```
-This will return the colour of the pixel at coordinates (128,128) of the surface called "surf".
+This will return the colour of the pixel at coordinates (128,128) of the surface called `surf` and save it to variable `col`.
 
 Back to [surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

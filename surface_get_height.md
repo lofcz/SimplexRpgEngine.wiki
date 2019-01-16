@@ -21,4 +21,4 @@ int value = surface_get_height(surf);
 ```
 This code sets `value` as the height of the surface called `surf`.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [surfaces](https://github.com/lofcz/SimplexRpgEngine/wiki/Surfaces)

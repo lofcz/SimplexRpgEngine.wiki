@@ -1,4 +1,4 @@
-# mouse_check_button
+# mouse_button
 _Read only variable used to check if a button is currently pressed down_
 
 ### Syntax:
@@ -13,7 +13,7 @@ This read-only variable can be used to check if during a step a button is being 
 
 ### Example:
 ```csharp
-if (mouse_button = Left))
+if (mouse_button == Left))
 {
     var shoot = 1;
 }

@@ -6,7 +6,7 @@ _Sets the drawing target back to the default screen_
 surface_reset_target()
 ```
 
-**Returns:** `N/A`
+**Returns:** `void`
 
 ### Description:
 After you draw all the things you need, simply use this function to set all further drawing back to the screen.

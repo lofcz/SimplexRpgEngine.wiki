@@ -10,7 +10,7 @@ surface_free(surface_id)
 |----------|------------|
 |    `RenderTarget2D` surface_id    | The ID of the surface |
 
-**Returns:** `N/A`
+**Returns:** `void`
 
 ### Description:
 When you are finished with using surface, you can free it from your memory by deleting it.

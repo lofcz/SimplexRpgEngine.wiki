@@ -1,4 +1,4 @@
-# surface_free
+# surface_save
 _Saves a surface in a png format_
 
 ### Syntax:

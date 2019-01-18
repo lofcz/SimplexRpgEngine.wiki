@@ -10,7 +10,7 @@ surface_set_target(surface_id)
 |----------|------------|
 |    `RenderTarget2D` surface_id    | The ID of the surface |
 
-**Returns:** `N/A`
+**Returns:** `void`
 
 ### Description:
 This function set all further drawing to the target surface. When u want to quit drawing to the current surface, use function `surface_reset_target`.

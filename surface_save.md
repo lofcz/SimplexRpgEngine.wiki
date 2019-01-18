@@ -3,7 +3,7 @@ _Saves a surface in a png format_
 
 ### Syntax:
 ```csharp
-surface_save(surface_id, fname, format)
+surface_save(surface_id, fname)
 ```
 
 | Argument | Description|

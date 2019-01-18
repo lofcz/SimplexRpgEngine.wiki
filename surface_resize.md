@@ -12,7 +12,7 @@ surface_resize(surface_id, w, h)
 |    `int` w    | The height of the surface |
 |    `int` h    | The height of the surface |
 
-**Returns:** `N/A`
+**Returns:** `void`
 
 ### Description:
 This function will resize a surface to the given dimensions. The `surface_id` is the name of the surface you created before and its necessary to add a keyword `ref` before the `surface_id`. This function simply destroys the current surface and recreates it with the same handle (`surface_id`) with the new dimensions.

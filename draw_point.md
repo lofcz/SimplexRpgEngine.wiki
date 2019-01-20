@@ -14,7 +14,7 @@ draw_point(posX, posY)
 **Returns:** `void`
 
 ### Description:
-This function draw single point.
+This function draws single point.
 
 ### Example:
 ```csharp

@@ -1,5 +1,5 @@
 # shader_set
-_Creates a shader_
+_Set a shader for drawing_
 
 ### Syntax:
 ```csharp
@@ -8,17 +8,19 @@ shader_set(shader)
 
 | Argument | Description|
 |----------|------------|
-|    `Effect` shader    | Desc |
+|    `Effect` shader    | Index of the shader |
 
 **Returns:** `void`
 
 ### Description:
-Desc
+This function set the drawing target to the given shader. You can end shader use with function [shader_reset](https://github.com/lofcz/SimplexRpgEngine/wiki/shader_reset).
+
 
 ### Example:
 ```csharp
-shader_set(shader);
+Effect Shader0;
+shader_set(Shader0);
 ```
-Desc
+All further drawings will be done in the `Shader0`
 
 Back to [shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)

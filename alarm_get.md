@@ -17,7 +17,7 @@ SimplexEngine have 16 implemented alarms that can be used for this function, thi
 
 ### Example:
 ```csharp
-alarm_get(3, 120);
+alarm_get(3);
 ```
 Above code will return `false` if alarm 3 is currently not running or `true` if alarm 3 is running.
 

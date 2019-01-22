@@ -1,0 +1,4 @@
+- [shader_set](https://github.com/lofcz/SimplexRpgEngine/wiki/shader_set)
+- [shader_reset](https://github.com/lofcz/SimplexRpgEngine/wiki/shader_reset)
+- [shader_set_uniform_float](https://github.com/lofcz/SimplexRpgEngine/wiki/shader_set_uniform_float)
+- [shader_get](https://github.com/lofcz/SimplexRpgEngine/wiki/shader_get)

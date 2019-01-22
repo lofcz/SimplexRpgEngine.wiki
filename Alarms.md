@@ -3,5 +3,5 @@ Alarm functions are for timed events to the game. The engine is using 60 frames 
 # Sections
 - [alarm_set](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_set)
 - [alarm_get](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_get)
-- [alarm_get_running](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_get)
-- [alarm_set_running](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_set)
+- [alarm_get_running](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_get_running)
+- [alarm_set_running](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_set_running)

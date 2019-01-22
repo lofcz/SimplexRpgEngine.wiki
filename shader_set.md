@@ -21,6 +21,6 @@ This function set the drawing target to the given shader. You can end shader use
 Effect Shader0;
 shader_set(Shader0);
 ```
-All further drawings will be done in the `Shader0`
+All further drawings will be done in the `Shader0`.
 
 Back to [shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)

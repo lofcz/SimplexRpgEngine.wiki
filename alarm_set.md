@@ -23,4 +23,4 @@ alarm_set(5, 120);
 ```
 This code will turn on alarm 5, and then run EvtAlarm5 after 120 frames.
 
-Back to [Mouse](https://github.com/lofcz/SimplexRpgEngine/wiki/Mouse)
+Back to [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/alarms)

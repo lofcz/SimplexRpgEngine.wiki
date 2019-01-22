@@ -15,3 +15,4 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Audio](https://github.com/lofcz/SimplexRpgEngine/wiki/Audio)
 * [Particles](https://github.com/lofcz/SimplexRpgEngine/wiki/Particles)
 * [Shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)
+* [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/Alarms)

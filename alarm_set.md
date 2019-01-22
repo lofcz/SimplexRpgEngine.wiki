@@ -21,6 +21,6 @@ SimplexEngine for a better game optimization using this function for checking on
 alarm_set(5, true);
 alarm_set(5, 120);
 ```
-This code will turn on alarm 5, and then run EvtAlarm5 after 120 frames.
+This code will turn on alarm 5, and then run `EvtAlarm5` after 120 frames.
 
 Back to [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/alarms)

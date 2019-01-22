@@ -1,4 +1,4 @@
-# alarm_set
+# alarm_set_running
 _Sets alarm running_
 
 ### Syntax:

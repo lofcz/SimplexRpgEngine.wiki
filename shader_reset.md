@@ -13,8 +13,7 @@ When you are done drawing in the shader, use this function to reset the draw tar
 
 ### Example:
 ```csharp
-Effect Shader0;
-shader_set(Shader0);
+shader_set(shader_get("Shader0"));
 //Drawing
 shader_reset();
 ```

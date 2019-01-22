@@ -14,12 +14,12 @@ shader_set_uniform_float(uniformName, value)
 **Returns:** `void`
 
 ### Description:
-Desc
+Desc.
 
 ### Example:
 ```csharp
 shader_set_uniform_float(uniformName, value);
 ```
-Desc
+Desc.
 
 Back to [shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)

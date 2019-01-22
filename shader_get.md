@@ -13,12 +13,12 @@ shader_get(name)
 **Returns:** `Effect`
 
 ### Description:
-Desc
+Desc.
 
 ### Example:
 ```csharp
 shader_get(name);
 ```
-Desc
+Desc.
 
 Back to [shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)

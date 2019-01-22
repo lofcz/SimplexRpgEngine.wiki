@@ -18,8 +18,7 @@ This function set the drawing target to the given shader. You can end shader use
 
 ### Example:
 ```csharp
-Effect Shader0;
-shader_set(Shader0);
+shader_set(shader_get("Shader0"));
 ```
 All further drawings will be done in the `Shader0`.
 

@@ -14,7 +14,7 @@ lengthdir_y(len, dir)
 **Returns:** `double`
 
 ### Description:
-This function returns the y-component of the given vector. Imagine a circle around your starting position and then imagine a point anywhere on that circle. This point is in a distance `len` from starting position and in a direction `dir`. This function will return the relative positon of an y coordinate from your starting position.
+This function returns the y-component of the given vector. Imagine a circle around your starting position and then imagine a point anywhere on that circle. This point is in a distance `len` from starting position and in a direction `dir`. This function will return the relative positon of a y coordinate from your starting position.
 
 _This function, when used with `lengthdir_x`, gets the position of that point on the circle to be used in code by the instance._
 

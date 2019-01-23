@@ -1,5 +1,5 @@
 # alarm_set_running
-_Sets alarm running_
+_Sets indicated alarm running_
 
 ### Syntax:
 ```csharp
@@ -14,7 +14,7 @@ alarm_set_running(index, running)
 **Returns:** `void`
 
 ### Description:
-SimplexEngine for a better game optimization using this function for checking only turned on alarms. There are implemented 16 alarms that can be used.
+This function turns off or on an indicated alarm. There are implemented 16 alarms that can be used in this. It is especially useful when you must pause an alarm halfway through its timing down without setting it to -1 and then restarting the alarm.
 
 ### Example:
 ```csharp

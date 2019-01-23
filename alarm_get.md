@@ -1,5 +1,5 @@
 # alarm_get
-_Returns if the defined alarm is running_
+_Returns if the defined alarm is currently running_
 
 ### Syntax:
 ```csharp
@@ -13,7 +13,7 @@ alarm_get(index)
 **Returns:** `bool`
 
 ### Description:
-SimplexEngine have 16 implemented alarms that can be used for this function, this function will return if the defined alarm is currently running or not.
+SimplexEngine has 16 implemented alarms that this function can be used for. This function will return wether the defined alarm is currently running or not with either true or false.
 
 ### Example:
 ```csharp

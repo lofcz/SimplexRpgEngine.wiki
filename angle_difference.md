@@ -1,5 +1,5 @@
 # angle_difference
-_returns the pixel distance between two points based upon either two vector points or 2 sets of X-Y input points._
+_returns the difference between two angles within -180 and 180 return values._
 
 ### Syntax:
 ```csharp
@@ -16,7 +16,7 @@ angle_difference(double src, double dest)
 ### Description:
 This function will return the difference between two input angles within -180 and 180. It is used to gather information to know which direction to rotate in the quickest way to get to a specific direction.
 
-### X-Y Example 2:
+### Example:
 ```csharp
 var driftAngle = angle_difference(direction, image_angle);
 direction -= min(abs(image_angle), 15) * sign(driftAngle);

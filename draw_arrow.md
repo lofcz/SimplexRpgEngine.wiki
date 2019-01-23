@@ -21,6 +21,6 @@ This function will draw basic arrow to the game.
 ```csharp
 draw_arrow(Position, new Vector2(Position.X,Position.Y+200), 20);
 ```
-Above code will draw arrow with direction to down side with lenght 200px and size 20px.
+Above code will draw arrow with a downward direction with a 200px length and size of 20px.
 
 Back to [Shapes](https://github.com/lofcz/SimplexRpgEngine/wiki/shapes)

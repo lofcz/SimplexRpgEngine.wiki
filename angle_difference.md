@@ -8,8 +8,8 @@ angle_difference(double src, double dest)
 ### Vector
 | Argument | Description |
 |----------|-------------|
-| `double` src | First angle |
-| `double` dest | Subtractive angle |
+| `double` src | Current angle |
+| `double` dest | Desired angle |
 
 **Returns:** `double`
 

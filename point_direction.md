@@ -37,4 +37,4 @@ var direction = point_direction(x,y,100,200);
 ```
 Above code will set an objects direction to whatever angle its current x and y position is relative to the position [100,200] by pixel positions.
 
-Back to [Shapes](https://github.com/lofcz/SimplexRpgEngine/wiki/shapes)
+Back to [Vectors](https://github.com/lofcz/SimplexRpgEngine/wiki/vectors)

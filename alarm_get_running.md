@@ -1,5 +1,5 @@
 # alarm_get_running
-_Returns if the alarm is running_
+_Returns whether the indicated alarm is currently running_
 
 ### Syntax:
 ```csharp
@@ -13,12 +13,12 @@ alarm_get_running(index)
 **Returns:** `bool`
 
 ### Description:
-This function will return `bool` if the choosen alarm is turned on/off.
+This function will return `bool` if the chosen alarm is turned on/off.
 
 ### Example:
 ```csharp
 alarm_get_running(3);
 ```
-Above code will return `false` if alarm 3 is off or true if alarm 3 is on.
+The above code will return `false` if alarm 3 is off or `true` if alarm 3 is on.
 
 Back to [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/alarms)

@@ -18,8 +18,8 @@ This function will return the difference between two input angles within -180 an
 
 ### X-Y Example 2:
 ```csharp
-var driftangle = angle_difference(direction, image_angle);
-direction -= min(abs(image_angle), 15) * sign(drift_angle);
+var driftAngle = angle_difference(direction, image_angle);
+direction -= min(abs(image_angle), 15) * sign(driftAngle);
 ```
 Above code will rotate an object's image angle towards its nearest current direction by an incremental method.
 

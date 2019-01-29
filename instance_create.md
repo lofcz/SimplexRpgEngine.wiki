@@ -15,15 +15,15 @@ instance_create(position, obj, layer)
 **Returns:** `GameObject`
 
 ### Description:
-This function will create GameObject to your choosen layer and position. For example you can create shooting object when press left mouse button.
+This function will create a game instance on a specified layer and at a specified position. 
 
 ### Example:
 ```csharp
 if (mouse_check_button_pressed(MouseButtons.Left))
 {
-    instance_create(Position, typeof(oPlayer), "Object layer 1");
+    instance_create(new Vector2(200,15), typeof(oPlayer), "Object layer 1");
 }
 ```
-This will create object oPlayer ( need to be located in resources folder ) on Object layer 1 in position where is object with this code.
+This will create instance oPlayer (must be located in the resources folder) on layer "Object layer 1" in the specified position (200, 15).
 
 Back to [Instances](https://github.com/lofcz/SimplexRpgEngine/wiki/Instances)

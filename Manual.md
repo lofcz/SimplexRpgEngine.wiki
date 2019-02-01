@@ -16,3 +16,4 @@ This is the Coding Manual for reference on how to use SGML. The categories are a
 * [Particles](https://github.com/lofcz/SimplexRpgEngine/wiki/Particles)
 * [Shaders](https://github.com/lofcz/SimplexRpgEngine/wiki/Shaders)
 * [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/Alarms)
+* [Motion Planning](https://github.com/lofcz/SimplexRpgEngine/wiki/Motion-Planning)

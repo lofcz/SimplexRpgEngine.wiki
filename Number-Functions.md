@@ -55,5 +55,7 @@
 * [log2](https://github.com/lofcz/SimplexRpgEngine/wiki/log2)
 * [log10](https://github.com/lofcz/SimplexRpgEngine/wiki/log10)
 * [logn](https://github.com/lofcz/SimplexRpgEngine/wiki/logn)
+* [logn](https://github.com/lofcz/SimplexRpgEngine/wiki/is_prime)
+* [logn](https://github.com/lofcz/SimplexRpgEngine/wiki/primes_smaller)
 
 Back to [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)

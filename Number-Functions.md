@@ -11,6 +11,7 @@
 * [irandom_range](https://github.com/lofcz/SimplexRpgEngine/wiki/irandom_range)
 * [random_get_seed](https://github.com/lofcz/SimplexRpgEngine/wiki/random_get_seed)
 * [randomize](https://github.com/lofcz/SimplexRpgEngine/wiki/randomize)
+* [irandom_weighted](https://github.com/lofcz/SimplexRpgEngine/wiki/irandom_weighted)
 
 ### Trig
 * [arccos](https://github.com/lofcz/SimplexRpgEngine/wiki/arccos)
@@ -50,6 +51,7 @@
 * [exp](https://github.com/lofcz/SimplexRpgEngine/wiki/exp)
 * [ln](https://github.com/lofcz/SimplexRpgEngine/wiki/ln)
 * [power](https://github.com/lofcz/SimplexRpgEngine/wiki/power)
+* [next_pow2](https://github.com/lofcz/SimplexRpgEngine/wiki/next_pow2)
 * [sqr](https://github.com/lofcz/SimplexRpgEngine/wiki/sqr)
 * [sqrt](https://github.com/lofcz/SimplexRpgEngine/wiki/sqrt)
 * [log2](https://github.com/lofcz/SimplexRpgEngine/wiki/log2)
@@ -57,5 +59,13 @@
 * [logn](https://github.com/lofcz/SimplexRpgEngine/wiki/logn)
 * [is_prime](https://github.com/lofcz/SimplexRpgEngine/wiki/is_prime)
 * [primes_smaller](https://github.com/lofcz/SimplexRpgEngine/wiki/primes_smaller)
+* [permutations](https://github.com/lofcz/SimplexRpgEngine/wiki/permutations)
+* [factorial](https://github.com/lofcz/SimplexRpgEngine/wiki/factorial)
+* [factorial_stirling](https://github.com/lofcz/SimplexRpgEngine/wiki/factorial_stirling)
+* [fibonacci](https://github.com/lofcz/SimplexRpgEngine/wiki/fibonacci)
+* [lcm](https://github.com/lofcz/SimplexRpgEngine/wiki/lcm)
+* [gcd](https://github.com/lofcz/SimplexRpgEngine/wiki/gcd)
+* [boxstep](https://github.com/lofcz/SimplexRpgEngine/wiki/boxstep)
+* [smoothstep](https://github.com/lofcz/SimplexRpgEngine/wiki/smoothstep)
 
 Back to [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)

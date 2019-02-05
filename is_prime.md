@@ -21,7 +21,7 @@ bool value = is_prime(25);
 ```
 25 is not prime - it is divisible by 5. This function will set `value` to 0.
 
-### Example:
+### Example 2:
 ```csharp
 int value = 0;
 if (is_prime(13)){

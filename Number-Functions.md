@@ -67,5 +67,6 @@
 * [gcd](https://github.com/lofcz/SimplexRpgEngine/wiki/gcd)
 * [boxstep](https://github.com/lofcz/SimplexRpgEngine/wiki/boxstep)
 * [smoothstep](https://github.com/lofcz/SimplexRpgEngine/wiki/smoothstep)
+* [line_get_slope](https://github.com/lofcz/SimplexRpgEngine/wiki/line_get_slope)
 
 Back to [Maths](https://github.com/lofcz/SimplexRpgEngine/wiki/Maths)

@@ -23,4 +23,5 @@ Simplex renders all shapes using so called vertices, which are in a form of an a
 - [draw_triangle](https://github.com/lofcz/SimplexRpgEngine/wiki/draw_triangle)
 - [draw_triangle_color](https://github.com/lofcz/SimplexRpgEngine/wiki/draw_triangle_color)
 - [draw_path](https://github.com/lofcz/SimplexRpgEngine/wiki/draw_path)
+
 Back to [Drawing](https://github.com/lofcz/SimplexRpgEngine/wiki/Drawing)

@@ -7,5 +7,5 @@ Motion planning allows objects to find the fastest and shortest path to another 
 * [mp_grid_set_cell](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_set_cell)
 * [mp_grid_path](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_path)
 * [mp_grid_draw](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_draw)
-* [draw_path](https://github.com/lofcz/SimplexRpgEngine/wiki/draw_path)
 * [mp_grid_create](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_create)
+* [intercept_course](https://github.com/lofcz/SimplexRpgEngine/wiki/intercept_course)

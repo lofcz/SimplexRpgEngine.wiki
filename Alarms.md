@@ -1,4 +1,4 @@
-Alarm functions are for timed events to the game. The engine is using 60 frames per second and actually, alarms in SimplexEngine are based on how many frames to wait you give them. In the SimplexEngine are implemented 16 alarm events, because SimplexEngine is open source, people can make there more alarms by their choice.
+Alarm functions are used for timed events within game. Alarms in the SimplexEngine are based on how many frames to wait based on what was given them (The SimplexEngine runs on 60fps). SimplexEngine, currently has 16 implemented alarm events, however due to SimplexEngine being open sourced, people can make more alarms.
 
 # Alarm functions
 - [alarm_set](https://github.com/lofcz/SimplexRpgEngine/wiki/alarm_set)

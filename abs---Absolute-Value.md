@@ -1,4 +1,4 @@
-# abs
+# abs - Absolute Value
 _Returns the absolute value of a given value_
 
 ### Syntax:

@@ -2,6 +2,7 @@ Motion planning allows objects to find the fastest and shortest path to another 
 
 # Motion planning functions
 
+# Grid (a*)
 * [mp_grid_clear](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_clear)
 * [mp_grid_set_instance](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_set_instance)
 * [mp_grid_set_cell](https://github.com/lofcz/SimplexRpgEngine/wiki/mp_grid_set_cell)

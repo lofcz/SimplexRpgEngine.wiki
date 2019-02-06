@@ -19,6 +19,6 @@ Fibonacci's sequence is an infinite row of numbers. Each number is the sum of th
 ```csharp
 int value = fibonacci(6);
 ```
-0, 1, 1, 2, 3, 5, **8**. This function will return the number in sequnce on the 6th position (counting from 0). So this function will set `value` to 8
+0, 1, 1, 2, 3, 5, **8**. This function will return the number in sequnce on the 6th position (counting from 0). So this function will set `value` to 8.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

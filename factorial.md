@@ -22,7 +22,7 @@ The factorial of a positive integer n, denoted by n!, is the product of all posi
 ```csharp
 int value = factorial(6);
 ```
-<img src="https://latex.codecogs.com/gif.latex?6!&space;=&space;6&space;\cdot&space;5&space;\cdot&space;4&space;\cdot&space;3&space;\cdot&space;2&space;\cdot&space;1&space;=&space;5040" title="6! = 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 5040" />
+<img src="https://latex.codecogs.com/gif.latex?6!&space;=&space;6&space;\cdot&space;5&space;\cdot&space;4&space;\cdot&space;3&space;\cdot&space;2&space;\cdot&space;1&space;=&space;720" title="6! = 6 \cdot 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 = 720" />
   
 This Function will set `value` to 720.
 

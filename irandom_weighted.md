@@ -3,12 +3,12 @@ _Randomly selects a position based on the given probability._
 
 ### Syntax:
 ```csharp
-irandom_weighted(params int[])
+irandom_weighted(params int[] p)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    params int[]    | Chances for the specific positions |
+|    `params int[]` p  | Chances for the specific positions |
 
 **Returns:** int
 

@@ -14,7 +14,7 @@ lcm(n,x)
 **Returns:** `int`
 
 ### Description:
-Least common multiple of two numbers is the smallest positive integer that is divisible by both a and b. For exapmle: What is the least common multiple of 4 and 6?
+The least common multiple of two numbers is the smallest positive integer that is divisible by both a and b. For exapmle: What is the least common multiple of 4 and 6?
 
 Multiples of 4 are:
 

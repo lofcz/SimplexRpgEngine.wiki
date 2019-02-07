@@ -26,6 +26,6 @@ This function has 30% chance to return **0**, 30% to return **1** and 40% to ret
 ```csharp
 int value = irandom_weighted(1,999);
 ```
-In this function there is only 0.1% chance to return **0** and 99,9 chance to return **1** .
+In this function there is only 0.1% chance to return **0** and 99,9 chance to return **1**.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

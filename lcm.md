@@ -8,8 +8,8 @@ lcm(n,x)
 
 | Argument | Description|
 |----------|------------|
-|    `int` n    | 1st number |
-|    `int` x    | 2nd number |
+|    `int` n    | First number |
+|    `int` x    | The other number |
 
 **Returns:** `int`
 

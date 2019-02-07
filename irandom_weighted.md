@@ -9,7 +9,7 @@ irandom_weighted(n1, n2...)
 | Argument | Description|
 |----------|------------|
 |    int n1    | Chance to the first position |
-|    int n2, n3, n4...    | Chances for the other position |
+|    int n2, n3, n4...    | Chances for the other positions |
 
 **Returns:** int
 

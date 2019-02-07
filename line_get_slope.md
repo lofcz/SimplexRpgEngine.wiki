@@ -8,8 +8,8 @@ line_get_slope(pos1, pos2)
 
 | Argument | Description|
 |----------|------------|
-|    Vector2 pos1    | First position of the line |
-|    Vector2 pos2    | The other position of the line |
+|    `Vector2` pos1    | First position of the line |
+|    `Vector2` pos2    | The other position of the line |
 
 **Returns:** float
 

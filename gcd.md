@@ -3,7 +3,7 @@ _This function returns the greatest common divisor of the given numbers_
 
 ### Syntax:
 ```csharp
-gcd(n,x)
+gcd(n, x)
 ```
 
 | Argument | Description|

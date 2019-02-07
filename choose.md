@@ -3,13 +3,12 @@ _Randomly choose given parameter_
 
 ### Syntax:
 ```csharp
-choose(item1, item2..)
+choose(params T[] items)
 ```
 
 | Argument | Description|
 |----------|------------|
-|    item1    | The first variable to choose from |
-|    item2, item3, item 4...    | Other variables to choose from |
+|    `params T[]` items    | The variables to choose from |
 
 **Returns:** T
 

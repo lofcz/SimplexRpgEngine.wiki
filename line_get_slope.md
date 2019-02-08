@@ -18,8 +18,8 @@ A slope is a number that describes steepness of the line. The slope is calculate
 
 ### Example:
 ```csharp
-image_angle = choose(0, 90, 180, 270);
+float value = line_get_slope(new Vector2(16, 16), new Vector2(32, 32));
 ```
-This code will set an object's image_angle to one of four angles (in this case 0, 90, 180, or 270 degrees) on random when the event is called.
+This code will set `value` to 1.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

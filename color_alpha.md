@@ -23,4 +23,7 @@ NONE OF THESE ARE WRITTEN YET
 * draw_get_valign
 * draw_get_halign
 
+# Creating Colors
+* merge_color
+
 Back to [Drawing](https://github.com/lofcz/SimplexRpgEngine/wiki/Drawing)

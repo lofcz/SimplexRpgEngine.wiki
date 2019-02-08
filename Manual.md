@@ -18,4 +18,5 @@ This is the Coding Reference Manual on how to use SGML. The categories are as fo
 * [Alarms](https://github.com/lofcz/SimplexRpgEngine/wiki/Alarms)
 * [Motion Planning](https://github.com/lofcz/SimplexRpgEngine/wiki/Motion-Planning)
 * [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)
+* [Video](https://github.com/lofcz/SimplexRpgEngine/wiki/Video)
 * [Misc](https://github.com/lofcz/SimplexRpgEngine/wiki/Misc)

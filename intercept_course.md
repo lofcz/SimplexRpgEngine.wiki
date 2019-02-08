@@ -1,4 +1,4 @@
-# lengthdir_x
+# intercept_course
 _Returns the motion direction for the object to hit the target object_
 
 ### Syntax:

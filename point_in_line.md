@@ -21,7 +21,7 @@ This function check if point with coordinates `x`, `y` is on given line. The lin
 
 ### Example:
 ```csharp
-point_in_line(new Vector2(0, 0), new Vector2(16,16), 8, 8);
+point_in_line(new Vector2(0, 0), new Vector2(20, 20), 10, 10);
 ```
 This function returns true.
 

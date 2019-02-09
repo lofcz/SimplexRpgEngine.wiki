@@ -9,3 +9,6 @@
 * [line_intersects_rectangle_rotate](https://github.com/lofcz/SimplexRpgEngine/wiki/line_intersects_rectangle_rotate)
 * [line_intersets_line_point](https://github.com/lofcz/SimplexRpgEngine/wiki/line_intersets_line_point)
 * [point_in_line](https://github.com/lofcz/SimplexRpgEngine/wiki/point_in_line)
+* [point_in_circle](https://github.com/lofcz/SimplexRpgEngine/wiki/point_in_circle)
+* [convex_hull](https://github.com/lofcz/SimplexRpgEngine/wiki/convex_hull)
+* [MakeHullPresorted](https://github.com/lofcz/SimplexRpgEngine/wiki/MakeHullPresorted)

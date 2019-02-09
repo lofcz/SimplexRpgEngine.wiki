@@ -21,14 +21,14 @@ This function returns a list of all positions - in `Vector2` format - where the 
 ```csharp
 List<Vector2> list = new List<Vector2>();
 
-Vector2 p1t1 = new Vector2(Position.X, Position.Y);
-Vector2 p2t1 = new Vector2(Position.X + 16, Position.Y + 16);
-Vector2 p3t1 = new Vector2(Position.X, Position.Y + 16);
+Vector2 p1t1 = new Vector2(0, 0);
+Vector2 p2t1 = new Vector2(16, 16);
+Vector2 p3t1 = new Vector2(0, 16);
 Triangle t1 = new Triangle(p1t1, p2t1, p3t1);
 
-Vector2 p1t2 = new Vector2(Position.X + 16, Position.Y + 16);
-Vector2 p2t2 = new Vector2(Position.X + 32, Position.Y + 32);
-Vector2 p3t2 = new Vector2(Position.X + 32, Position.Y + 16);
+Vector2 p1t2 = new Vector2(16, 16);
+Vector2 p2t2 = new Vector2(32, 32);
+Vector2 p3t2 = new Vector2(32, 16);
 Triangle t2 = new Triangle(p1t2, p2t2, p3t2);
 
 list = triangle_in_triangle_all(t1, t2);

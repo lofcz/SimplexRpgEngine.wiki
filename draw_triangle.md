@@ -4,23 +4,48 @@ _Draws triangle with specified options_
 ### Syntax:
 ```csharp
 draw_triangle(t, outline, angle)
-draw_triangle(x1, y1, x2, y2, x3, y3, outline, angle)
 ```
 
 | Argument | Description |
 |----------|-------------|
 | `Triangle` t | Positions of triangle corners  |
 | `bool` outline | Set outline on or off |
-| `double` or `float` x1 | The X coordinate of the first corner |
-| `double` or `float` y1 | The Y coordinate of the first corner |
-| `double` or `float` x1 | The X coordinate of the second corner |
-| `double` or `float` y1 | The Y coordinate of the second corner |
-| `double` or `float` x1 | The X coordinate of the third corner |
-| `double` or `float` y1 | The Y coordinate of the third corner |
-| `double` or `float` angle | Rotating triangle, not required |
+| `float` angle | Rotating triangle, not required |
 **Returns:** `void`
 
 
+```csharp
+draw_triangle(x1, y1, x2, y2, x3, y3, outline, angle)
+```
+
+| Argument | Description |
+|----------|-------------|
+| `float` x1 | The X coordinate of the first corner |
+| `float` y1 | The Y coordinate of the first corner |
+| `float` x2 | The X coordinate of the second corner |
+| `float` y2 | The Y coordinate of the second corner |
+| `float` x3 | The X coordinate of the third corner |
+| `float` y3 | The Y coordinate of the third corner |
+| `bool` outline | Set outline on or off |
+| `double` angle | Rotating triangle, not required |
+**Returns:** `void`
+
+
+```csharp
+draw_triangle(x1, y1, x2, y2, x3, y3, outline, angle)
+```
+
+| Argument | Description |
+|----------|-------------|
+| `double` x1 | The X coordinate of the first corner |
+| `double` y1 | The Y coordinate of the first corner |
+| `double` x2 | The X coordinate of the second corner |
+| `double` y2 | The Y coordinate of the second corner |
+| `double` x3 | The X coordinate of the third corner |
+| `double` y3 | The Y coordinate of the third corner |
+| `bool` outline | Set outline on or off |
+| `double` angle | Rotating triangle, not required |
+**Returns:** `void`
 
 ### Description:
 This function will draw simple triangle in game.

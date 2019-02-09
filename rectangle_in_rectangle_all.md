@@ -35,6 +35,6 @@ RotatedRectangle r2 = new RotatedRectangle(p1r2, p2r2, p3r2, p4r2);
 
 list = rectangle_in_rectangle_all(r1, r2);
 ```
-This function will save //TODO to `list`.
+This function will save positions: _8, 16_ and _16, 8_ to `list`.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

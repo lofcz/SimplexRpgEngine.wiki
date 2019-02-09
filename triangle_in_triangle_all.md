@@ -22,8 +22,8 @@ This function returns a list of all positions - in `Vector2` format - where the 
 List<Vector2> list = new List<Vector2>();
 
 Vector2 p1t1 = new Vector2(0, 0);
-Vector2 p2t1 = new Vector2(16, 16);
-Vector2 p3t1 = new Vector2(0, 16);
+Vector2 p2t1 = new Vector2(0, 16);
+Vector2 p3t1 = new Vector2(16, 16);
 Triangle t1 = new Triangle(p1t1, p2t1, p3t1);
 
 Vector2 p1t2 = new Vector2(16, 16);
@@ -33,6 +33,6 @@ Triangle t2 = new Triangle(p1t2, p2t2, p3t2);
 
 list = triangle_in_triangle_all(t1, t2);
 ```
-This function will save //TODO to `list`.
+This function will save position `16, 16` to `list`.
 
 Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)

@@ -8,7 +8,7 @@ rectangle_in_rectangle_all(r1, r2)
 
 | Argument | Description|
 |----------|------------|
-|    `RotatedRectangle` r1   | First rectangle |
+|    `RotatedRectangle` r1   | The first rectangle |
 |    `RotatedRectangle` r2   | The other rectangle |
 
 **Returns:** `list <Vector2>`

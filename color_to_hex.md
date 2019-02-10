@@ -22,4 +22,4 @@ string col = color_to_hex(Color.Red);
 ```
 This function will set `col` to **"#ff0000ff"**.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Color And Alpha](https://github.com/lofcz/SimplexRpgEngine/wiki/color_alpha)

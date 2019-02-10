@@ -20,7 +20,7 @@ This function returns whether or not an object is currently in line with a grid 
 ```csharp
 if (place_snapped(16,16) == 0) 
    {
-   move_snap(16,16);
+   move_snap((16,16));
    }
 ```
 The above code will check if the current object is in line with a 16x16 cell grid, and if not, it will snap it to the 16x16 cell grid.

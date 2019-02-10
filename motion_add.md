@@ -8,8 +8,8 @@ motion_add(dir, speed)
 
 | Argument | Description |
 |----------|-------------|
-| `double` dir | Direction to move |
-| `double` speed | Speed for object |
+| `double` dir | Relative direction to move |
+| `double` speed | Relative speed for object |
 
 **Returns:** `void`
 

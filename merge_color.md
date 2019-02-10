@@ -24,4 +24,4 @@ Color col = merge_color(Color.Red, Color.Blue, 0.5);
 ```
 This function will set `col` to _127 0 127 255_, which is a violet.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Color And Alpha](https://github.com/lofcz/SimplexRpgEngine/wiki/color_alpha)

@@ -24,4 +24,4 @@ Color col = color_from_hsl(0, 100, 50);
 ```
 This function will set `col` to _255 0 0 255_, which is a red.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Color And Alpha](https://github.com/lofcz/SimplexRpgEngine/wiki/color_alpha)

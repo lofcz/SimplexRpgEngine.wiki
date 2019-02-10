@@ -1,5 +1,5 @@
 # move_wrap
-_Moves object in a given relative direction at a given relative speed_
+_Wraps the screen both horizontally and or vertically_
 
 ### Syntax:
 ```csharp

@@ -1,5 +1,5 @@
 # motion_set
-_Desc_
+_Sets a game objects direction and speed of movement_
 
 ### Syntax:
 ```csharp
@@ -17,12 +17,12 @@ motion_set(dir, speed)
 
 
 ### Description:
-This function will move with your GameObject to given direction with given speed.
+This function will move with your GameObject in given direction at given speed. Speed is measured as pixels per step or call.
 
 ### Example:
 ```csharp
 motion_set(270, 5);
 ```
-The above code will move GameObject to left side with speed 5.
+The above code will move the current GameObject downwards at a speed of 5 pixels per inch.
 
 Back to [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)

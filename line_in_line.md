@@ -31,4 +31,4 @@ if (pos.HasValue)
 ```
 This function will set `point` to _5, 5_.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

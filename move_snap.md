@@ -18,7 +18,7 @@ Snaps the GameObject to the nearest specified grid cell. It is commonly used to 
 
 ### Example:
 ```csharp
-move_snap((32,32));
+move_snap(new Vector2(32,32));
 ```
 The above code will snap `GameObject` to the nearest 32x32 grid cell.
 

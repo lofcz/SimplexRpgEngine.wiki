@@ -8,7 +8,7 @@ triangle_in_triangle_all(t1, t2)
 
 | Argument | Description|
 |----------|------------|
-|    `Triangle` t1   | First triangle |
+|    `Triangle` t1   | The first triangle |
 |    `Triangle` t2   | The other triangle |
 
 **Returns:** `list <Vector2>`

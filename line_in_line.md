@@ -3,7 +3,7 @@ _Returns the point where the two given lines intersect_
 
 ### Syntax:
 ```csharp
-line_in_line(p1, p2, p3, p4)
+line_in_line(p1, p2, p3, p4, tolerance)
 ```
 
 | Argument | Description|
@@ -12,6 +12,7 @@ line_in_line(p1, p2, p3, p4)
 |    `Vector2` p2   | The other point of the first line |
 |    `Vector2` p3   | The first point of the other line|
 |    `Vector2` p4   | The other point of the other line |
+|    `double` tolerance | Tolerance of the positions difference - default = 0.001, not required|
 
 **Returns:** `Vector2?`
 

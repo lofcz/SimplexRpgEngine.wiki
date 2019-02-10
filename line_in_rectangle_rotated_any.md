@@ -35,4 +35,4 @@ if (pos.HasValue)
 ```
 This function will randomly set `point` to _8, 8_ or to _24, 24_.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

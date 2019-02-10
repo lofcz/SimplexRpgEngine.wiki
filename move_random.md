@@ -8,7 +8,7 @@ move_random(cellSize)
 
 | Argument | Description |
 |----------|-------------|
-| `vector` cellSize | x and y grid to snap to |
+| `vector` cellSize | x and y grid cell to snap to |
 
 **Returns:** `void`
 
@@ -16,7 +16,7 @@ move_random(cellSize)
 
 
 ### Description:
-This function will move your GameObject to a random location in the room snapped to a grid based upon the vector size specified in the input. (0,0) will be a no-snap grid. This function is very useful when it comes to spawning enemies randomly or creating particle effects.
+This function will move your GameObject to a random location in the room and then snap to the nearest grid cell based upon the vector size specified in the input. (0,0) will be a no-snap grid. This function is very useful when it comes to spawning enemies randomly or creating particle effects.
 
 ### Example:
 ```csharp

@@ -16,7 +16,7 @@ point_in_circle(point, pos, rad)
 
 ### Description:
 
-This function check if point on position `point` is within a given circle. The circle is determined by center postion `pos` and by the radius `rad`.
+This function checks if the point on position `point` is within a given circle. The circle is determined by center position `pos` and by the radius `rad`.
 
 ### Example:
 ```csharp

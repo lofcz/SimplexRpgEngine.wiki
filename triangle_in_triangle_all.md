@@ -35,4 +35,4 @@ list = triangle_in_triangle_all(t1, t2);
 ```
 This function will save position `16, 16` to `list`.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

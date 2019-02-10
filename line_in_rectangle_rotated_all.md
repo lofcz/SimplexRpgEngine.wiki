@@ -29,4 +29,4 @@ list = line_in_rectangle_rotated_all(new Vector2(0, 0), new Vector2(64, 64), r);
 ```
 This function will save positions: _8, 8_ and _24, 24_ to `list`.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

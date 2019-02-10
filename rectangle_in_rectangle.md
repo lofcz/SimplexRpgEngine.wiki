@@ -22,4 +22,4 @@ rectangle_in_rectangle(new Rectangle(0, 0, 10, 10), new Rectangle(5, 5, 10, 10))
 ```
 This function returns true.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

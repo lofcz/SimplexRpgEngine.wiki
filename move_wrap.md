@@ -16,7 +16,7 @@ move_wrap(hor, ver, margin)
 
 
 ### Description:
-This function allows from screen wrapping which allows the player to go off one side of the room and appear coming on the other side of the room, either horizontally or vertically. It also features a specified margin which allows the player to have to go further before it will swap them to the other side of the room.
+This function creates screen wrapping which allows the player to go off one side of the room and appear coming on the other side of the room, both horizontally or vertically. It also features a specified margin which allows the player to have to go further before it will swap them to the other side of the room.
 
 ### Example:
 ```csharp

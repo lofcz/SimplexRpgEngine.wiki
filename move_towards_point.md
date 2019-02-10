@@ -1,5 +1,5 @@
 # move_towards_point
-_Move object to given position_
+_Move object towards a given position at a rate of pixels per step_
 
 ### Syntax:
 ```csharp

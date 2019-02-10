@@ -24,6 +24,9 @@ NONE OF THESE ARE WRITTEN YET
 * draw_get_halign
 
 # Creating Colors
-* merge_color
+* [merge_color](https://github.com/lofcz/SimplexRpgEngine/wiki/merge_color)
+* [color_from_hsl](https://github.com/lofcz/SimplexRpgEngine/wiki/color_from_hsl)
+* [color_from_hex](https://github.com/lofcz/SimplexRpgEngine/wiki/color_from_hex)
+* [color_to_hex](https://github.com/lofcz/SimplexRpgEngine/wiki/color_to_hex)
 
 Back to [Drawing](https://github.com/lofcz/SimplexRpgEngine/wiki/Drawing)

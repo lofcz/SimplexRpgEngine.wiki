@@ -13,3 +13,5 @@
 * [point_in_circle](https://github.com/lofcz/SimplexRpgEngine/wiki/point_in_circle)
 * [convex_hull](https://github.com/lofcz/SimplexRpgEngine/wiki/convex_hull)
 * [MakeHullPresorted](https://github.com/lofcz/SimplexRpgEngine/wiki/MakeHullPresorted)
+
+Back to [Manual](https://github.com/lofcz/SimplexRpgEngine/wiki/Manual)

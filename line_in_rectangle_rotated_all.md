@@ -21,8 +21,8 @@ This function returns a list of all positions - in `Vector2` format - where the 
 ```csharp
 Vector2 p1 = new Vector2(8, 8);
 Vector2 p2 = new Vector2(8, 24);
-Vector2 p3 = new Vector2(24, 8);
-Vector2 p4 = new Vector2(24, 24);
+Vector2 p3 = new Vector2(24, 24);
+Vector2 p4 = new Vector2(24, 8);
 RotatedRectangle r = new RotatedRectangle(p1, p2, p3, p4);
 
 list = line_in_rectangle_rotated_all(new Vector2(0, 0), new Vector2(64, 64), r);

@@ -18,7 +18,7 @@ This function returns the color in the standard Color format from `value` in the
 
 ### Example:
 ```csharp
-Color c = color_from_hex("#FF0000");
+Color col = color_from_hex("#FF0000");
 ```
 This function will set `col` to _255 0 0 255_, which is a red.
 

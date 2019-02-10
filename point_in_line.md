@@ -8,7 +8,7 @@ point_in_line(p1, p2, x, y)
 
 | Argument | Description|
 |----------|------------|
-|    `Vector2` p1   | First point of the line|
+|    `Vector2` p1   | The first point of the line|
 |    `Vector2` p2   | The other point of the line |
 |    `double` x   | The x coordinate of the point |
 |    `double` y   | The y coordinate of the point |

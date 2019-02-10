@@ -1,5 +1,5 @@
 # motion_add
-_Move object in a given relative direction with given relative speed_
+_Moves object in a given relative direction at a given relative speed_
 
 ### Syntax:
 ```csharp

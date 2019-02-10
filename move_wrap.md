@@ -1,4 +1,4 @@
-# motion_add
+# move_wrap
 _Moves object in a given relative direction at a given relative speed_
 
 ### Syntax:

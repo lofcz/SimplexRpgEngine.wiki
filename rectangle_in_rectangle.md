@@ -8,7 +8,7 @@ rectangle_in_rectangle(r1, r2)
 
 | Argument | Description|
 |----------|------------|
-|    `Rectangle` r1   | First rectangle |
+|    `Rectangle` r1   | The first rectangle |
 |    `Rectangle` r2   | The other rectangle |
 
 **Returns:** `bool`

@@ -14,7 +14,7 @@ rectangle_in_rectangle(r1, r2)
 **Returns:** `bool`
 
 ### Description:
-This function checks if two given rectangles intersect in at least one position.
+This function checks if the two given rectangles intersect in at least one position.
 
 ### Example:
 ```csharp

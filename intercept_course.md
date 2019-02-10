@@ -26,4 +26,4 @@ double value = intercept_course(Position, new Vector2(Position.X + 512, Position
 ```
 This function will set value to 30,000016.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

@@ -14,13 +14,13 @@ move_snap(cellSize)
 
 
 ### Description:
-Snaps the GameObject to the nearest grid cell, it's used for placing objects in room when player is in sandbox mode, there are much more ways how to use that.
+Snaps the GameObject to the nearest specified grid cell. It is commonly used to keep objects within set positions to avoid improper collisions or for placing items to ensure they do not get stuck in another object.
 
 ### Example:
 ```csharp
-move_snap(Code);
+move_snap((32,32));
 ```
-The above code will snap `GameObject`.
+The above code will snap `GameObject` to the nearest 32x32 grid cell.
 
 
 Back to [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)

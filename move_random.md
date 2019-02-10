@@ -1,4 +1,4 @@
-# motion_set
+# move_random
 _Sets a game objects position to a random position snapped to a defined grid_
 
 ### Syntax:

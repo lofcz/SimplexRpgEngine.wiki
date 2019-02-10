@@ -25,4 +25,4 @@ point_in_line(new Vector2(0, 0), new Vector2(20, 20), 10, 10);
 ```
 This function returns true.
 
-Back to [number_functions](https://github.com/lofcz/SimplexRpgEngine/wiki/number-functions)
+Back to [Raycasting](https://github.com/lofcz/SimplexRpgEngine/wiki/Raycasting)

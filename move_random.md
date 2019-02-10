@@ -20,7 +20,7 @@ This function will move your GameObject to a random location in the room and the
 
 ### Example:
 ```csharp
-move_random((32,32));
+move_random(new Vector2(32,32));
 ```
 The above code will move the current GameObject to a random position snapped to a 32x32 grid.
 

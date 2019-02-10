@@ -1,5 +1,5 @@
 # motion_add
-_Move with object to given direction with given speed_
+_Move object in a given direction with set speed_
 
 ### Syntax:
 ```csharp
@@ -15,12 +15,12 @@ motion_add(dir, speed)
 
 
 ### Description:
-Move with object to given direction with given speed.
+This function sets a direction and speed for the object in which it is called. Speed is defined as pixels per call or step.
 
 ### Example:
 ```csharp
-motion_add(270, 4);
+motion_add(180, 4);
 ```
-The above code will move `GameObject` to left side with speed 4.
+The above code will move `GameObject` to the left at a speed of 4 pixels per inch.
 
 Back to [Movement](https://github.com/lofcz/SimplexRpgEngine/wiki/Movement)

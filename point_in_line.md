@@ -17,7 +17,7 @@ point_in_line(p1, p2, x, y)
 
 ### Description:
 
-This function check if point with coordinates `x`, `y` is on given line. The line is determined by two different points - `p1` and `p2`.
+This function checks if the point with coordinates `x`, `y` is on the given line. The line is determined by two different points - `p1` and `p2`.
 
 ### Example:
 ```csharp

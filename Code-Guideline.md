@@ -64,12 +64,34 @@ interface ISomething
 ```
 
 ## SGML Commands
-_Always use snake case for naming sgml commands, preserve namespaces in naming_
+_Always use snake case for naming sgml commands, preserve namespaces in naming._
 ```csharp
 public int library_sum(int a, int b)
 {
-      return a + b; 
+     return a + b; 
 }
 ```
+
+## Classes
+_Always name your properties with a camel case, starting with a capital letter_
+```csharp
+public class MyClass
+{
+
+}
+```
+
+## Properties
+_Always name your properties with a camel case, starting with a capital letter_
+```csharp
+public class MyClass
+{
+     public int PropertyA;
+     public int PropertyB;
+}
+```
+
+
+
 
 

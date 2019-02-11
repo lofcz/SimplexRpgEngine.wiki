@@ -1,4 +1,10 @@
-# Raycasting Functions
+<p align="center">
+  <img src="http://stagl.cz/imageHosting/simplex/intersection.png"/>
+</p>
+
+Often there is a need to check for collisions between objects in events such as _step_ or _draw_. For that, functions below were designed. They allow to check whether two shapes overlap and if so, to obtain exact points of contact. Often, multiple variants of a specific function exist providing various levels of detail. To achieve a good performance it is wise to use only as detailed variant as needed. For example, in case you'd like to know whether two rectangles overlap, is is not necessary to call `rectangle_in_rectangle_all` which returns a `List<Vector2>` of colliding points but takes quite a few CPU cycles to compute. 
+
+# Intersection Functions
 
 * [intercept_course](https://github.com/lofcz/SimplexRpgEngine/wiki/intercept_course)
 * [triangle_in_triangle_all](https://github.com/lofcz/SimplexRpgEngine/wiki/triangle_in_triangle_all)

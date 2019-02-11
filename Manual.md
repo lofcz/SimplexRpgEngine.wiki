@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="http://stagl.cz/imageHosting/simplex/manual.png"/>
+</p>
+
+
 This is the Coding Reference Manual on how to use SGML. The categories are as follows:
 
 * [Strings](https://github.com/lofcz/SimplexRpgEngine/wiki/Strings)

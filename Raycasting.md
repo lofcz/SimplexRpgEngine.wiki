@@ -1,4 +1,4 @@
-### Raycasting
+# Raycasting Functions
 
 * [intercept_course](https://github.com/lofcz/SimplexRpgEngine/wiki/intercept_course)
 * [triangle_in_triangle_all](https://github.com/lofcz/SimplexRpgEngine/wiki/triangle_in_triangle_all)

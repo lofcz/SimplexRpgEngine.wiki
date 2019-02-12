@@ -10,12 +10,12 @@ window_center()
 **Returns:** `void`
 
 ### Description:
-Align window to center of screen.
+This function will align the game window to the center of the screen. This is very useful for keeping a clean window position and should generally be used upon startup.
 
 ### Example:
 ```csharp
 window_center();
 ```
-The above code will align window to center.
+The above code will align the game window to the center of the screen.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

@@ -9,7 +9,7 @@ io_clear()
 **Returns:** N/A
 
 ### Description
-This function will set all keyboard and mouse states to 0. If you are currently using keyboard or mouse it should return false to these actions and you must release them and press again for them to work again.
+This function will set all keyboard and mouse states to 0. If you are currently using a keyboard or mouse it should return false to these actions and you must release them and press them again for them to work again.
 
 ### Example:
 ```csharp

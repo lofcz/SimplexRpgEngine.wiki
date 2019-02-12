@@ -1,5 +1,5 @@
 # window_set_min_size
-_Sets window min size_
+_Sets window minimum size_
 
 ### Syntax:
 ```csharp
@@ -8,17 +8,17 @@ window_set_min_size(size)
 
 | Argument | Description |
 |----------|-------------|
-| `Size` size | What size should be set |
+| `Size` size | What min size should be set |
 
 **Returns:** `void`
 
 ### Description:
-This function allow you to set min size of window.
+This function allows you to set the min size of the game window. It is very useful for not allowing an application window to be any smaller than the current graphics.
 
 ### Example:
 ```csharp
-window_set_min_size(new Size(200,200));
+window_set_min_size(new Size(100,200));
 ```
-The above code will sets minimum window size to width 200px and height 200px.
+The above code will sets minimum window size to width 100px and height 200px.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

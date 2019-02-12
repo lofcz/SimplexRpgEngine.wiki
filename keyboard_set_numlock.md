@@ -13,7 +13,7 @@ keyboard_set_numlock(set)
 **Returns:** `bool`
 
 ### Description:
-With this function can be turned on or off numlock, if input is `true` then it will turn numlock on, if input is `false` it will turn numlock off.
+This function allows the user to turn on or off the numlock. Inputting false will set the numlock off, inputting true will turn numlock on.
 
 ### Example:
 ```csharp

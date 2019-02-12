@@ -10,13 +10,13 @@ window_mouse_get_x()
 **Returns:** `int`
 
 ### Description:
-Returns mouse X position, can be used for objects that follows mouse.
+Returns the mouse's X position. This function can be used for positioning objects at the location of the mouse or checking if the mouse is over an object.
 
 ### Example:
 ```csharp
 int mouse_x = window_mouse_get_x();
 show_debug_message(mouse_x.ToString());
 ```
-The above code will return X positoon of mouse of currently using window.
+The above code will return the X position of the mouse in the current window.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

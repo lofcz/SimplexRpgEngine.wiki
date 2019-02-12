@@ -1,5 +1,5 @@
 # mouse_button
-_Read only variable used to check if a button is currently pressed down_
+_Read only variable used to check if a mouse button is currently pressed down_
 
 ### Syntax:
 ```csharp

@@ -1,5 +1,5 @@
 # window_set_caption
-_This will set window caption_
+_This will set the window caption_
 
 ### Syntax:
 ```csharp
@@ -13,13 +13,13 @@ window_set_caption(caption)
 **Returns:** `void`
 
 ### Description:
-This will set window caption in the room where is this code used.
+This will set the window caption of the current window.
 
 ### Example:
 ```csharp
-window_set_caption("My name is window");
+window_set_caption("Options");
 ```
 
-The above code will set the caption of window to „My name is window“.
+The above code will set the caption of the window to "Options".
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

@@ -13,7 +13,7 @@ keyboard_check(key)
 **Returns:** `bool`
 
 ### Description:
-This function will check if a specified key is currently held down and then runs the code if so each step the key is held down. It is useful for controlling characters with keys such as the W, A, S, D pattern or the arrow keys. The input variable to check is written as is shown in the [keys page](https://github.com/lofcz/SimplexRpgEngine/wiki/keys)
+This function will check if a specified key is currently held down and then runs the code if so each step the key is held down. It is useful for controlling characters with keys such as the W, A, S, D pattern or the arrow keys.
 
 ### Example:
 ```csharp

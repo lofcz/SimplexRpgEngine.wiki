@@ -9,7 +9,7 @@ keyboard_get_numlock()
 **Returns:** `bool`
 
 ### Description:
-Returns true if numlock is turned ON, if numlock is off it will return false.
+Returns true if numlock is turned on. If numlock is off it will return false.
 
 ### Example:
 ```csharp
@@ -18,6 +18,6 @@ if (keyboard_get_numlock())
     Position.X += 5;
 }
 ```
-This code will move game object when numlock is turned ON.
+This code will move game object when numlock is turned on.
 
 Back to [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)

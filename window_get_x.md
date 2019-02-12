@@ -1,4 +1,4 @@
-# window_center
+# window_get_x
 _Returns X position of window_
 
 ### Syntax:

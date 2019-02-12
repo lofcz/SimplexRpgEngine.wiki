@@ -13,13 +13,13 @@ window_set_size(size)
 **Returns:** `void`
 
 ### Description:
-This will set custom window size, so you have 100% controll about what size to set.
+This function will set the current game window size the input width and height pixel dimensions.
 
 ### Example:
 ```csharp
 window_set_size(new Size(400,400));
 ```
 
-The above code will set window size to width 400px and height 400px.
+The above code will set the window size to width 400px and height 400px.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

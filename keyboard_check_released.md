@@ -1,5 +1,5 @@
 # keyboard_check_released
-_Returns if key is released_
+_Returns if a keyboard key is being released_
 
 ### Syntax:
 ```csharp
@@ -8,12 +8,12 @@ keyboard_check_released(Keys key)
 
 | Argument | Description|
 |----------|------------|
-| `Keys` key | The key to being checked if is released |
+| `Keys` key | The keyboard button being checked if released |
 
 **Returns:** `bool`
 
 ### Description:
-This function is checking if selected key is released.
+This function will check if a specified key is being currently released and will run a function if so. This checks specifically the initial release, not the steps after while not pressing down the key.
 
 ### Example:
 ```csharp
@@ -22,6 +22,6 @@ if (keyboard_check_released(Keys.A))
     Position.X -= 20;
 }
 ```
-When you use this code you can very clearly see that when is held down key A and then after some time released that key the object will move 20 pixels to the left side.
+The above code checks if the A key is released and if so moves the object 20 pixels to the left.
 
 Back to [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)

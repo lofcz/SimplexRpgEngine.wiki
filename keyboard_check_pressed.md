@@ -1,5 +1,5 @@
 # keyboard_check_pressed
-_Returns if key is being pressed_
+_Returns if a keyboard key is being pressed_
 
 ### Syntax:
 ```csharp
@@ -8,12 +8,12 @@ keyboard_check_pressed(key)
 
 | Argument | Description|
 |----------|------------|
-| `Keys` key | The key button to being checked if is pressed |
+| `Keys` key | The keyboard button being checked if pressed |
 
 **Returns:** `bool`
 
 ### Description:
-This function will check if is pressed selected key and then it will run code once time, for example you can use that for restarting game with key R and there are much more options for make game feel more comfortable.
+This function will check if a specified key is being currently pressed and will run a function if so. This checks specifically the initial press, not the steps after while holding down the key.
 
 ### Example:
 ```csharp
@@ -22,6 +22,6 @@ if (keyboard_check_pressed(Keys.R))
     room_restart();
 }
 ```
-This code will restart room when press key R.
+This code will restart the game room when the user presses the R key.
 
 Back to [Keyboard](https://github.com/lofcz/SimplexRpgEngine/wiki/Keyboard)

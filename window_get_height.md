@@ -10,13 +10,13 @@ window_get_height()
 **Returns:** `int`
 
 ### Description:
-Returns window height from window where is object currently using this code.
+Returns current window height.
 
 ### Example:
 ```csharp
 int win_height = window_get_height();
 show_debug_message(win_height.ToString());
 ```
-The above code will return height of currently using window.
+The above code will set int win_height to the height of the current game window.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

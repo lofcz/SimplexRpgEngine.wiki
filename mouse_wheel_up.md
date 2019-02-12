@@ -1,5 +1,5 @@
 # mouse_wheel_up
-_Returns true if mouse wheel is being rotated upward_
+_Returns true if the mouse wheel is being rotated upward_
 
 ### Syntax:
 ```csharp
@@ -9,7 +9,7 @@ mouse_wheel_up()
 **Returns:** `bool`
 
 ### Description:
-Returns `true` if mouse wheel is being rotated upward, when rotating downward it will return `false`.
+Returns `true` if the mouse wheel is being rotated upward. When rotating downward or not being rotated at all it will return `false`.
 
 ### Example:
 ```csharp

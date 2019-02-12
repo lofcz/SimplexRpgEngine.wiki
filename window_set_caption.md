@@ -1,5 +1,5 @@
 # window_set_caption
-_This will set the window caption_
+_This will set the window caption to an input string_
 
 ### Syntax:
 ```csharp

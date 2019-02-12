@@ -1,4 +1,4 @@
-# keyboard_lastkey
+# keyboard_lastchar
 _variable with last used keyboard char_
 
 **Returns:** `char`

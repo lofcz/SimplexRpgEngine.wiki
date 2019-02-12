@@ -9,7 +9,7 @@ mouse_wheel_down()
 **Returns:** `bool`
 
 ### Description:
-Returns `true` if mouse wheel is being rotated downward, when rotating upward it will return `false`.
+Returns `true` if the mouse wheel is being rotated downward. When rotating upward or not being rotated at all it will return `false`.
 
 ### Example:
 ```csharp

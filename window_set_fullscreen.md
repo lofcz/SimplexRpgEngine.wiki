@@ -1,5 +1,5 @@
 # window_set_fullscreen
-_You can choose between fullscreen turn on or off_
+_Sets the window to fullscreen or windowed mode_
 
 ### Syntax:
 ```csharp
@@ -8,18 +8,18 @@ window_set_fullscreen(full)
 
 | Argument | Description|
 |----------|------------|
-| `bool` full | `true` will set window to fullscren, `false` will minimaze window |
+| `bool` full | `true` will set the window to fullscreen, `false` will set the window in windowed mode |
 
 **Returns:** `void`
 
 ### Description:
-You can choose between fullscreen turn on or off, `true` will set window to fullscren, `false` will minimaze window. NOTE that game is still in windowed mode.
+This function sets the state of the window to either fullscreen (true) or windowed mode (false).
 
 ### Example:
 ```csharp
 window_set_fullscreen(true);
 ```
 
-The above code will set window to fullscreen.
+The above code will set the game window to fullscreen.
 
 Back to [window-functions](https://github.com/lofcz/SimplexRpgEngine/wiki/window-functions)

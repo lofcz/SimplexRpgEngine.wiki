@@ -15,7 +15,7 @@ Return the X position (left side window position) of the current window.
 ### Example:
 ```csharp
 int win_x = window_get_x();
-show_debug_message(win_y.ToString());
+show_debug_message(win_x.ToString());
 ```
 The above code will set `int` win_x to the current x position of the window.
 
